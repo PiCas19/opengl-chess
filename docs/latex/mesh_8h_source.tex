@@ -1,0 +1,48 @@
+\doxysection{mesh.\+h}
+\hypertarget{mesh_8h_source}{}\label{mesh_8h_source}\index{engine/include/mesh.h@{engine/include/mesh.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}renderable.h"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}engine\_exports.h"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_material}{Material}};}
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_vertex}{Vertex}};}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{class\ }ENG\_API\ \mbox{\hyperlink{class_mesh_aaecd7c3d63dd540a9401dca4b3fccad5}{Mesh}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}},\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_renderable}{Renderable}}\ \{}
+\DoxyCodeLine{00024\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00031\ \ \ \ \mbox{\hyperlink{class_mesh_aaecd7c3d63dd540a9401dca4b3fccad5}{Mesh}}(\textcolor{keyword}{const}\ std::string\&\ name,\ std::shared\_ptr<Material>\ material);}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00036\ \ \ \ \mbox{\hyperlink{class_mesh_aaecd7c3d63dd540a9401dca4b3fccad5}{\string~Mesh}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00041\ \ \ \ \mbox{\hyperlink{class_mesh_a800d3e0bbd1fe3cdbe650eefd795d5fa}{Mesh}}(\mbox{\hyperlink{class_mesh_aaecd7c3d63dd540a9401dca4b3fccad5}{Mesh}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00046\ \ \ \ \mbox{\hyperlink{class_mesh_aaecd7c3d63dd540a9401dca4b3fccad5}{Mesh}}\&\ operator=(\mbox{\hyperlink{class_mesh_aaecd7c3d63dd540a9401dca4b3fccad5}{Mesh}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00051\ \ \ \ \mbox{\hyperlink{class_mesh_aaecd7c3d63dd540a9401dca4b3fccad5}{Mesh}}(const\ \mbox{\hyperlink{class_mesh_aaecd7c3d63dd540a9401dca4b3fccad5}{Mesh}}\&)\ =\ delete;}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00056\ \ \ \ \mbox{\hyperlink{class_mesh_aaecd7c3d63dd540a9401dca4b3fccad5}{Mesh}}\&\ operator=(const\ \mbox{\hyperlink{class_mesh_aaecd7c3d63dd540a9401dca4b3fccad5}{Mesh}}\&)\ =\ delete;}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00064\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_mesh_aff9ab79bed9b7c54b603c7e8876d9071}{addVertex}}(\mbox{\hyperlink{class_vertex}{Vertex}}*\ vertex,\ \textcolor{keywordtype}{int}\ lod);}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00072\ \ \ \ const\ std::vector<\mbox{\hyperlink{class_vertex}{Vertex}}*>\&\ \mbox{\hyperlink{class_mesh_a38c66a3ecab8f2ce9e2baf144720daf3}{getVerticesByLOD}}(\textcolor{keywordtype}{int}\ lod)\ const;}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00082\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_mesh_ad6cb356d5541a1b60b48ff36059fc63b}{render}}(const\ glm::mat4\&\ view,\ \textcolor{keywordtype}{void}*\ data)\ override;}
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00091\ \ \ \ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}*\ \mbox{\hyperlink{class_mesh_af06081fe5d04a1aaf2ce705e1fafbbca}{clone}}()\ const\ override;}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00098\ \ \ \ inline\ std::shared\_ptr<\mbox{\hyperlink{class_material}{Material}}>\ \mbox{\hyperlink{class_mesh_a3ce8c183470dd9479be7883110a3ca7a}{getMaterial}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ material;\ \};}
+\DoxyCodeLine{00099\ }
+\DoxyCodeLine{00106\ \ \ \ glm::vec4\ getColorById(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id})\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00107\ }
+\DoxyCodeLine{00108\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00109\ \ \ \ std::shared\_ptr<Material>\ material;\ }
+\DoxyCodeLine{00110\ \ \ \ std::vector<std::vector<Vertex*>>\ vertices;\ }
+\DoxyCodeLine{00111\ \ \ \ \textcolor{keywordtype}{int}\ lod;\ }
+\DoxyCodeLine{00112\ \};}
+
+\end{DoxyCode}

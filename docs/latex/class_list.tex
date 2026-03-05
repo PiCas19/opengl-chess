@@ -1,0 +1,286 @@
+\doxysection{List Class Reference}
+\hypertarget{class_list}{}\label{class_list}\index{List@{List}}
+
+
+A container for managing and rendering a collection of scene graph nodes.  
+
+
+
+
+{\ttfamily \#include $<$list.\+h$>$}
+
+
+
+Inheritance diagram for List\+:
+% FIG 0
+
+
+Collaboration diagram for List\+:
+% FIG 1
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_list_1_1_impl}{Impl}}
+\begin{DoxyCompactList}\small\item\em Internal implementation of the {\ttfamily \doxylink{class_list}{List}} class using the Pimpl idiom. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_list_a64d878a92d11f7c63c70cbe4e7dd4176}\label{class_list_a64d878a92d11f7c63c70cbe4e7dd4176} 
+{\bfseries List} ()
+\begin{DoxyCompactList}\small\item\em Constructs an empty \doxylink{class_list}{List}. \end{DoxyCompactList}\item 
+\Hypertarget{class_list_a70aecf37bd9d779a394e4d50377fbf5f}\label{class_list_a70aecf37bd9d779a394e4d50377fbf5f} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+List} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_list}{List} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_list_a1bcac9840662eb79b57a2df2d09988c8}{List}} (\mbox{\hyperlink{class_list}{List}} \&\&) noexcept
+\begin{DoxyCompactList}\small\item\em Move constructor (default). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_list}{List}} \& \mbox{\hyperlink{class_list_acfbb34374fbfb25a75d0d4f838917da2}{operator=}} (\mbox{\hyperlink{class_list}{List}} \&\&) noexcept
+\begin{DoxyCompactList}\small\item\em Move assignment operator (default). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_list_a82eaec32ca0f08446a9beb1d61b7682a}{add\+Entry}} (\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}node)
+\begin{DoxyCompactList}\small\item\em Adds a node to the list. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_list_a247c8e1438b60468f60f7905e90031d3}{remove\+Entry}} (int id)
+\begin{DoxyCompactList}\small\item\em Removes a node from the list by its ID. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_list_a227d95dcd1a6657f5e22508f3ea729ca}{render}} (const glm\+::mat4 \&transform, void \texorpdfstring{$\ast$}{*}data) override
+\begin{DoxyCompactList}\small\item\em Renders all nodes in the list. \end{DoxyCompactList}\item 
+\Hypertarget{class_list_a3fad6292bd5126eeb437317383338cea}\label{class_list_a3fad6292bd5126eeb437317383338cea} 
+void {\bfseries clear} ()
+\begin{DoxyCompactList}\small\item\em Clears all nodes from the list. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_list_a4727f34cdb54bfbc10e103f2438ab1a7}{get\+Object}} (int index) const
+\begin{DoxyCompactList}\small\item\em Retrieves a node by its index in the list. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_list_a03c3eb9c929ccf30bc5d21b4a92b7a7f}{get\+Object\+By\+Id}} (int id) const
+\begin{DoxyCompactList}\small\item\em Retrieves a node by its ID. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_list_a897588e882a76c15a05d192e58bfad31}{get\+Object\+By\+Name}} (const std\+::string \&name) const
+\begin{DoxyCompactList}\small\item\em Retrieves a node by its name. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{class_list_ac822c247036ef99f3a87288640cea51e}{get\+Objects\+By\+Name\+Containing}} (const std\+::string \&name) const
+\begin{DoxyCompactList}\small\item\em Retrieves all nodes whose names contain a specific substring. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_list_a978a17052ac750de4e2a8caac18ba3cd}{size}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the number of nodes in the list. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_object}{Object}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor for the \doxylink{class_object}{Object} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_object_ab60845eb4ea161252a187106da1e0d0c}{Object}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Constructs an \doxylink{class_object}{Object} with a specified name. \end{DoxyCompactList}\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Object} ()=default
+\begin{DoxyCompactList}\small\item\em Virtual destructor for the \doxylink{class_object}{Object} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_object_aa20df9b729a0fa3161fbaf981d7cac95}{Object}} (const \mbox{\hyperlink{class_object}{Object}} \&)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_object}{Object}} \& \mbox{\hyperlink{class_object_a952b21b70315bbd70333893926c5ca16}{operator=}} (const \mbox{\hyperlink{class_object}{Object}} \&)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy assignment operator. \end{DoxyCompactList}\item 
+{\bfseries Object} (\mbox{\hyperlink{class_object}{Object}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move constructor (default). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_object}{Object}} \& {\bfseries operator=} (\mbox{\hyperlink{class_object}{Object}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move assignment operator (default). \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_object_ace6903473ab7ca31cd6817a0d7b2aa2e}{get\+Id}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the unique ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_object_acb9b466607cb80beaaa30ece2f7f570a}{get\+Name}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_object_a488db73f551e91c1c982c14b17527ca8}{set\+Name}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_renderable}{Renderable}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{class_renderable_a2103eed2f7f54bca8ba1001907b367a9}{\texorpdfstring{$\sim$}{\string~}\+Renderable}} ()=default
+\begin{DoxyCompactList}\small\item\em Virtual destructor for the \doxylink{class_renderable}{Renderable} interface. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+A container for managing and rendering a collection of scene graph nodes. 
+
+The {\ttfamily \doxylink{class_list}{List}} class provides functionality to store, manage, and render multiple {\ttfamily \doxylink{class_node}{Node}} objects. It supports operations such as adding, removing, and searching for nodes by ID or name.
+
+This class inherits from {\ttfamily \doxylink{class_object}{Object}} and {\ttfamily \doxylink{class_renderable}{Renderable}}, allowing it to integrate seamlessly into the scene graph and rendering pipeline.
+
+\begin{DoxyAuthor}{Authors}
+Luca Del Curto, Mattia Christen, Pierpaolo Casati 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_list_a1bcac9840662eb79b57a2df2d09988c8}\index{List@{List}!List@{List}}
+\index{List@{List}!List@{List}}
+\doxysubsubsection{\texorpdfstring{List()}{List()}}
+{\footnotesize\ttfamily \label{class_list_a1bcac9840662eb79b57a2df2d09988c8} 
+List\+::\+List (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_list}{List}} \&\&}]{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+Move constructor (default). 
+
+Transfers ownership of the internal data from another {\ttfamily \doxylink{class_list}{List}}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & The {\ttfamily \doxylink{class_list}{List}} to move from. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_list_a82eaec32ca0f08446a9beb1d61b7682a}\index{List@{List}!addEntry@{addEntry}}
+\index{addEntry@{addEntry}!List@{List}}
+\doxysubsubsection{\texorpdfstring{addEntry()}{addEntry()}}
+{\footnotesize\ttfamily \label{class_list_a82eaec32ca0f08446a9beb1d61b7682a} 
+void List\+::add\+Entry (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}}]{node}{}\end{DoxyParamCaption})}
+
+
+
+Adds a node to the list. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em node} & The node to add. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_list_a4727f34cdb54bfbc10e103f2438ab1a7}\index{List@{List}!getObject@{getObject}}
+\index{getObject@{getObject}!List@{List}}
+\doxysubsubsection{\texorpdfstring{getObject()}{getObject()}}
+{\footnotesize\ttfamily \label{class_list_a4727f34cdb54bfbc10e103f2438ab1a7} 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} List\+::get\+Object (\begin{DoxyParamCaption}\item[{int}]{index}{}\end{DoxyParamCaption}) const}
+
+
+
+Retrieves a node by its index in the list. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em index} & The index of the node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the node, or nullptr if the index is out of range. 
+\end{DoxyReturn}
+\Hypertarget{class_list_a03c3eb9c929ccf30bc5d21b4a92b7a7f}\index{List@{List}!getObjectById@{getObjectById}}
+\index{getObjectById@{getObjectById}!List@{List}}
+\doxysubsubsection{\texorpdfstring{getObjectById()}{getObjectById()}}
+{\footnotesize\ttfamily \label{class_list_a03c3eb9c929ccf30bc5d21b4a92b7a7f} 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} List\+::get\+Object\+By\+Id (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption}) const}
+
+
+
+Retrieves a node by its ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The ID of the node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the node, or nullptr if no node with the given ID exists. 
+\end{DoxyReturn}
+\Hypertarget{class_list_a897588e882a76c15a05d192e58bfad31}\index{List@{List}!getObjectByName@{getObjectByName}}
+\index{getObjectByName@{getObjectByName}!List@{List}}
+\doxysubsubsection{\texorpdfstring{getObjectByName()}{getObjectByName()}}
+{\footnotesize\ttfamily \label{class_list_a897588e882a76c15a05d192e58bfad31} 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} List\+::get\+Object\+By\+Name (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{}\end{DoxyParamCaption}) const}
+
+
+
+Retrieves a node by its name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the node, or nullptr if no node with the given name exists. 
+\end{DoxyReturn}
+\Hypertarget{class_list_ac822c247036ef99f3a87288640cea51e}\index{List@{List}!getObjectsByNameContaining@{getObjectsByNameContaining}}
+\index{getObjectsByNameContaining@{getObjectsByNameContaining}!List@{List}}
+\doxysubsubsection{\texorpdfstring{getObjectsByNameContaining()}{getObjectsByNameContaining()}}
+{\footnotesize\ttfamily \label{class_list_ac822c247036ef99f3a87288640cea51e} 
+std\+::vector$<$ \mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ List\+::get\+Objects\+By\+Name\+Containing (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{}\end{DoxyParamCaption}) const}
+
+
+
+Retrieves all nodes whose names contain a specific substring. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The substring to search for in node names. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A vector of pointers to matching nodes. 
+\end{DoxyReturn}
+\Hypertarget{class_list_acfbb34374fbfb25a75d0d4f838917da2}\index{List@{List}!operator=@{operator=}}
+\index{operator=@{operator=}!List@{List}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \label{class_list_acfbb34374fbfb25a75d0d4f838917da2} 
+\mbox{\hyperlink{class_list}{List}} \& List\+::operator= (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_list}{List}} \&\&}]{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+Move assignment operator (default). 
+
+Transfers ownership of the internal data from another {\ttfamily \doxylink{class_list}{List}}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & The {\ttfamily \doxylink{class_list}{List}} to move from. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A reference to the current {\ttfamily \doxylink{class_list}{List}} instance. 
+\end{DoxyReturn}
+\Hypertarget{class_list_a247c8e1438b60468f60f7905e90031d3}\index{List@{List}!removeEntry@{removeEntry}}
+\index{removeEntry@{removeEntry}!List@{List}}
+\doxysubsubsection{\texorpdfstring{removeEntry()}{removeEntry()}}
+{\footnotesize\ttfamily \label{class_list_a247c8e1438b60468f60f7905e90031d3} 
+bool List\+::remove\+Entry (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption})}
+
+
+
+Removes a node from the list by its ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The ID of the node to remove. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the node was successfully removed, false otherwise. 
+\end{DoxyReturn}
+\Hypertarget{class_list_a227d95dcd1a6657f5e22508f3ea729ca}\index{List@{List}!render@{render}}
+\index{render@{render}!List@{List}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily \label{class_list_a227d95dcd1a6657f5e22508f3ea729ca} 
+void List\+::render (\begin{DoxyParamCaption}\item[{const glm\+::mat4 \&}]{transform}{, }\item[{void \texorpdfstring{$\ast$}{*}}]{data}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Renders all nodes in the list. 
+
+This method iterates through all nodes in the list and calls their {\ttfamily render} methods.
+
+
+\begin{DoxyParams}{Parameters}
+{\em transform} & The transformation matrix to apply. \\
+\hline
+{\em data} & Optional additional rendering data. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{class_renderable_a22a17713365b4d6b1cae67eaa91f28e1}{Renderable}}.
+
+\Hypertarget{class_list_a978a17052ac750de4e2a8caac18ba3cd}\index{List@{List}!size@{size}}
+\index{size@{size}!List@{List}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily \label{class_list_a978a17052ac750de4e2a8caac18ba3cd} 
+int List\+::size (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Retrieves the number of nodes in the list. 
+
+\begin{DoxyReturn}{Returns}
+The number of nodes. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/include/list.\+h\item 
+engine/src/list.\+cpp\end{DoxyCompactItemize}

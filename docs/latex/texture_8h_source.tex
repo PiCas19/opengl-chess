@@ -1,0 +1,38 @@
+\doxysection{texture.\+h}
+\hypertarget{texture_8h_source}{}\label{texture_8h_source}\index{engine/include/texture.h@{engine/include/texture.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}object.h"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}engine\_exports.h"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00022\ \textcolor{keyword}{class\ }ENG\_API\ \mbox{\hyperlink{class_texture_a23a5db9257ff41b2a4f47f83d232a2c5}{Texture}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}}\ \{}
+\DoxyCodeLine{00023\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00029\ \ \ \ \mbox{\hyperlink{class_texture_a23a5db9257ff41b2a4f47f83d232a2c5}{Texture}}(\textcolor{keyword}{const}\ std::string\&\ name);}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00034\ \ \ \ \mbox{\hyperlink{class_texture_a23a5db9257ff41b2a4f47f83d232a2c5}{\string~Texture}}();}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00045\ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_texture_a745c0bbc482567ae408b3e186576cdb4}{load}}(\textcolor{keyword}{const}\ std::string\&\ filePath);}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00052\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_texture_a748d71958ea79bd873debeaf29d605fa}{apply}}();}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00059\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_texture_a2c2b502138a1a1786c4bf74016620885}{getWidth}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ width;\ \}}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00066\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_texture_a23c3c1315267a5521d824982bb8d208c}{getHeight}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ height;\ \}}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00073\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_texture_ae14ba9e863e68d48719ca0fe0bdea02a}{getTextureId}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ textureId;\ \}}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00083\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_texture_a68e73d6b3c30050ef410240b2de32fea}{setSize}}(\textcolor{keywordtype}{int}\ w,\ \textcolor{keywordtype}{int}\ h)\ \{\ width\ =\ w;\ height\ =\ h;\ \}}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00085\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00086\ \ \ \ std::string\ filePath;\ }
+\DoxyCodeLine{00087\ \ \ \ \textcolor{keywordtype}{int}\ width;\ }
+\DoxyCodeLine{00088\ \ \ \ \textcolor{keywordtype}{int}\ height;\ }
+\DoxyCodeLine{00089\ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ textureId;\ }
+\DoxyCodeLine{00090\ \};}
+
+\end{DoxyCode}

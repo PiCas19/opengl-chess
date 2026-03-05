@@ -1,0 +1,33 @@
+\doxysection{vertex.\+h}
+\hypertarget{vertex_8h_source}{}\label{vertex_8h_source}\index{engine/include/vertex.h@{engine/include/vertex.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}engine\_exports.h"{}}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00018\ \textcolor{keyword}{class\ }ENG\_API\ \mbox{\hyperlink{class_vertex_a2fae59794b0fe6951f54d3c643306655}{Vertex}}\ \{}
+\DoxyCodeLine{00019\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00026\ \ \ \ \ \mbox{\hyperlink{class_vertex_a2fae59794b0fe6951f54d3c643306655}{Vertex}}(\textcolor{keyword}{const}\ glm::vec3\&\ position,\ \textcolor{keyword}{const}\ glm::vec3\&\ normal);}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00031\ \ \ \ \ \mbox{\hyperlink{class_vertex_a3e4594fa3f6e12663e1ab5593bdc2f30}{\string~Vertex}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00036\ \ \ \ \ \mbox{\hyperlink{class_vertex_a7ad76cd37b3d06ea24212d122763ac0a}{Vertex}}(\mbox{\hyperlink{class_vertex_a2fae59794b0fe6951f54d3c643306655}{Vertex}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00043\ \ \ \ \ \mbox{\hyperlink{class_vertex_a2fae59794b0fe6951f54d3c643306655}{Vertex}}\&\ operator=(\mbox{\hyperlink{class_vertex_a2fae59794b0fe6951f54d3c643306655}{Vertex}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00050\ \ \ \ \ inline\ glm::vec3\ \mbox{\hyperlink{class_vertex_a654b4cc607a0215cab5fad50eeff1685}{getPosition}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ position;\ \}}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00057\ \ \ \ \ \textcolor{keyword}{inline}\ glm::vec3\ \mbox{\hyperlink{class_vertex_a9a7980cd9d0ae7f5ec4c4d5b83c3ce6f}{getNormal}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ normal;\ \}}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keyword}{inline}\ glm::vec2\ \mbox{\hyperlink{class_vertex_a5749ce522b060a717508d3404c5219c7}{getTextureCoordinates}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ textureCoordinates;\ \}}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_vertex_a87b0a978b314430ebffa636f14a5938b}{setTextureCoordinates}}(\textcolor{keyword}{const}\ glm::vec2\&\ textCoord)\ \{\ textureCoordinates\ =\ textCoord;\ \}}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00073\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00074\ \ \ \ \ glm::vec3\ position;\ }
+\DoxyCodeLine{00075\ \ \ \ \ glm::vec3\ normal;\ }
+\DoxyCodeLine{00076\ \ \ \ \ glm::vec2\ textureCoordinates;\ }
+\DoxyCodeLine{00077\ \};}
+
+\end{DoxyCode}

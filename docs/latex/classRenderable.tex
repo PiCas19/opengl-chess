@@ -1,0 +1,78 @@
+\doxysection{Renderable Class Reference}
+\hypertarget{classRenderable}{}\label{classRenderable}\index{Renderable@{Renderable}}
+
+
+Represents an interface for objects that can be rendered in the scene.  
+
+
+
+
+{\ttfamily \#include $<$renderable.\+h$>$}
+
+
+
+Inheritance diagram for Renderable\+:
+% FIG 0
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{classRenderable_a2103eed2f7f54bca8ba1001907b367a9}{\texorpdfstring{$\sim$}{\string~}\+Renderable}} ()=default
+\begin{DoxyCompactList}\small\item\em Virtual destructor for the \doxylink{classRenderable}{Renderable} interface. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classRenderable_a22a17713365b4d6b1cae67eaa91f28e1}{render}} (const glm\+::mat4 \&view, void \texorpdfstring{$\ast$}{*}data)=0
+\begin{DoxyCompactList}\small\item\em Renders the object in the scene. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents an interface for objects that can be rendered in the scene. 
+
+Classes that inherit from {\ttfamily \doxylink{classRenderable}{Renderable}} must implement the {\ttfamily render} method, defining how the object is drawn in the scene using a provided view matrix.
+
+This interface ensures that all renderable objects in the engine adhere to a consistent rendering mechanism.
+
+\begin{DoxyAuthor}{Authors}
+Luca Del Curto, Mattia Christen, Pierpaolo Casati 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classRenderable_a2103eed2f7f54bca8ba1001907b367a9}\label{classRenderable_a2103eed2f7f54bca8ba1001907b367a9} 
+\index{Renderable@{Renderable}!````~Renderable@{\texorpdfstring{$\sim$}{\string~}Renderable}}
+\index{````~Renderable@{\texorpdfstring{$\sim$}{\string~}Renderable}!Renderable@{Renderable}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Renderable()}{\string~Renderable()}}
+{\footnotesize\ttfamily virtual Renderable\+::\texorpdfstring{$\sim$}{\string~}\+Renderable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+Virtual destructor for the \doxylink{classRenderable}{Renderable} interface. 
+
+Ensures proper cleanup of derived classes. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classRenderable_a22a17713365b4d6b1cae67eaa91f28e1}\label{classRenderable_a22a17713365b4d6b1cae67eaa91f28e1} 
+\index{Renderable@{Renderable}!render@{render}}
+\index{render@{render}!Renderable@{Renderable}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily virtual void Renderable\+::render (\begin{DoxyParamCaption}\item[{const glm\+::mat4 \&}]{view,  }\item[{void \texorpdfstring{$\ast$}{*}}]{data }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Renders the object in the scene. 
+
+This method must be implemented by derived classes to define how the object should be drawn.
+
+
+\begin{DoxyParams}{Parameters}
+{\em view} & The view matrix used for rendering. \\
+\hline
+{\em data} & Optional additional data that can be used during rendering. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classList_a227d95dcd1a6657f5e22508f3ea729ca}{List}}, \mbox{\hyperlink{classDirectionalLight_af564a2294fa2f54dfbca4eba50e698af}{Directional\+Light}}, \mbox{\hyperlink{classOmnidirectionalLight_a37ec88714517bfd17b157232f28390c8}{Omnidirectional\+Light}}, \mbox{\hyperlink{classMesh_ad6cb356d5541a1b60b48ff36059fc63b}{Mesh}}, \mbox{\hyperlink{classShadow_ad4817f7e532dfa9884c258852b5b9249}{Shadow}}, \mbox{\hyperlink{classLight_a33bea912798195632f581304983b9a52}{Light}}, and \mbox{\hyperlink{classSpotLight_a157e4aa602f8af93bf95d6d8043a8561}{Spot\+Light}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+engine/include/renderable.\+h\end{DoxyCompactItemize}

@@ -1,0 +1,41 @@
+\doxysection{shadow.\+h}
+\hypertarget{shadow_8h_source}{}\label{shadow_8h_source}\index{engine/include/shadow.h@{engine/include/shadow.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}renderable.h"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <GL/freeglut.h>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}node.h"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}mesh.h"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}vertex.h"{}}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}engine\_exports.h"{}}}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{class\ }ENG\_API\ \mbox{\hyperlink{class_shadow_abe852b53f2d0c7ff7b87b918f359c207}{Shadow}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}},\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_renderable}{Renderable}}\ \{}
+\DoxyCodeLine{00024\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00030\ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{class_shadow_abe852b53f2d0c7ff7b87b918f359c207}{Shadow}}(\mbox{\hyperlink{class_mesh}{Mesh}}*\ mesh);}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00035\ \ \ \ \mbox{\hyperlink{class_shadow_a6f43de5b62d790e242f4e27d03ecf664}{\string~Shadow}}()\ \textcolor{keyword}{override}\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00040\ \ \ \ \mbox{\hyperlink{class_shadow_a706e430ac3495f5fc2636404b1864a3b}{Shadow}}(\mbox{\hyperlink{class_shadow_abe852b53f2d0c7ff7b87b918f359c207}{Shadow}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00045\ \ \ \ \mbox{\hyperlink{class_shadow_abe852b53f2d0c7ff7b87b918f359c207}{Shadow}}\&\ operator=(\mbox{\hyperlink{class_shadow_abe852b53f2d0c7ff7b87b918f359c207}{Shadow}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00052\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_shadow_a754934ea8ee84547698c78c7ad2cd7c0}{addVertex}}(\mbox{\hyperlink{class_vertex}{Vertex}}*\ v);}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00059\ \ \ \ std::vector<\mbox{\hyperlink{class_vertex}{Vertex}}*>\ \mbox{\hyperlink{class_shadow_a035528574a1c584579df6f9e83ced27d}{getVerticesByLOD}}()\ const;}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00069\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_shadow_ad4817f7e532dfa9884c258852b5b9249}{render}}(const\ glm::mat4\&\ view,\ \textcolor{keywordtype}{void}*\ data)\ override;}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00078\ \ \ \ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}*\ \mbox{\hyperlink{class_shadow_aa134dac01efc3024fc01e45955c912e9}{clone}}()\ const\ override;}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00080\ private:}
+\DoxyCodeLine{00081\ \ \ \ \mbox{\hyperlink{class_mesh}{Mesh}}*\ meshToShadow\ =\ \textcolor{keywordtype}{nullptr};\ }
+\DoxyCodeLine{00082\ \ \ \ std::vector<\mbox{\hyperlink{class_vertex}{Vertex}}*>\ vertices;\ }
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00089\ \ \ \ \textcolor{keywordtype}{float}\ getDeepestPoint()\ const;}
+\DoxyCodeLine{00090\ \};}
+
+\end{DoxyCode}

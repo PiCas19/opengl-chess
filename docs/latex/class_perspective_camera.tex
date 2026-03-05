@@ -1,0 +1,286 @@
+\doxysection{Perspective\+Camera Class Reference}
+\hypertarget{class_perspective_camera}{}\label{class_perspective_camera}\index{PerspectiveCamera@{PerspectiveCamera}}
+
+
+Represents a camera using a perspective projection in the scene graph.  
+
+
+
+
+{\ttfamily \#include $<$camera\+\_\+perspective.\+h$>$}
+
+
+
+Inheritance diagram for Perspective\+Camera\+:
+% FIG 0
+
+
+Collaboration diagram for Perspective\+Camera\+:
+% FIG 1
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_perspective_camera_a8ae644224e841cf2f546ef243617e90a}{Perspective\+Camera}} (float fov, float aspect\+Ratio, float near\+Plane, float far\+Plane)
+\begin{DoxyCompactList}\small\item\em Constructs a \doxylink{class_perspective_camera}{Perspective\+Camera} with specified parameters. \end{DoxyCompactList}\item 
+\Hypertarget{class_perspective_camera_ac29b4184fe9d27358c27128241d5ddd1}\label{class_perspective_camera_ac29b4184fe9d27358c27128241d5ddd1} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Perspective\+Camera} () override=default
+\begin{DoxyCompactList}\small\item\em Default virtual destructor. \end{DoxyCompactList}\item 
+\Hypertarget{class_perspective_camera_a312d2e1a6b662ce2a9d067525c750996}\label{class_perspective_camera_a312d2e1a6b662ce2a9d067525c750996} 
+{\bfseries Perspective\+Camera} (\mbox{\hyperlink{class_perspective_camera}{Perspective\+Camera}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move constructor (default). \end{DoxyCompactList}\item 
+\Hypertarget{class_perspective_camera_a503fa9a575bd8f7cb97c058f6707279a}\label{class_perspective_camera_a503fa9a575bd8f7cb97c058f6707279a} 
+\mbox{\hyperlink{class_perspective_camera}{Perspective\+Camera}} \& {\bfseries operator=} (\mbox{\hyperlink{class_perspective_camera}{Perspective\+Camera}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move assignment operator (default). \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_perspective_camera_a81794f9a76b03bc6c203773830697dee}{get\+Fov}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the field of view (FOV) of the perspective projection. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_perspective_camera_ad1c94e4b4120869e359f875dca685de5}{get\+Aspect\+Ratio}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the aspect ratio of the perspective projection. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_perspective_camera_a8c278e02bd6a824f8ca0184030c25782}{set\+Fov}} (float fov)
+\begin{DoxyCompactList}\small\item\em Sets the field of view (FOV) of the perspective projection. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_perspective_camera_aadb8aa079e80457259b038c8ed1d23b0}{set\+Aspect\+Ratio}} (float aspect\+Ratio)
+\begin{DoxyCompactList}\small\item\em Sets the aspect ratio of the perspective projection. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_perspective_camera_a103ce37be8b7cbda10a95ba042c399a5}{update\+Projection}} () override
+\begin{DoxyCompactList}\small\item\em Updates the perspective projection matrix. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_perspective_camera_aa7267c67603c0545c31e36f0a10a3bc1}{clone}} () const override
+\begin{DoxyCompactList}\small\item\em Clones the current \doxylink{class_perspective_camera}{Perspective\+Camera} object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_camera}{Camera}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_camera_a01f94c3543f56ede7af49dc778f19331}{Camera}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Camera} ()=default
+\begin{DoxyCompactList}\small\item\em Default virtual destructor. \end{DoxyCompactList}\item 
+{\bfseries Camera} (\mbox{\hyperlink{class_camera}{Camera}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move constructor (default). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_camera}{Camera}} \& {\bfseries operator=} (\mbox{\hyperlink{class_camera}{Camera}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move assignment operator (default). \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_camera_a5890b40d92902a1b15624c268aab1c53}{get\+Projection}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the current projection matrix. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_camera_a06c0abe6144c4b19aa68935134d15c5c}{get\+Near\+Plane}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the near clipping plane value. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_camera_ae3582b9b0a37d8d3351f6a1fc5a9b45c}{get\+Far\+Plane}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the far clipping plane value. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_camera_ac6b765e0e691b26bd6dda8744c678167}{get\+Inverse\+Camera\+Mat}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the inverse of the camera matrix. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_a3dc4347422345940f68f3abb6dd1f2c7}{set\+Projection\+Matrix}} (const glm\+::mat4 \&projection\+Matrix)
+\begin{DoxyCompactList}\small\item\em Sets the projection matrix. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_abe0f47f060c64202161071a611937837}{set\+Near\+Plane}} (float near\+Plane)
+\begin{DoxyCompactList}\small\item\em Sets the near clipping plane value. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_a3aeba74f7563e005bde0050a2cfd66c7}{set\+Far\+Plane}} (float far\+Plane)
+\begin{DoxyCompactList}\small\item\em Sets the far clipping plane value. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_node}{Node}}}
+\begin{DoxyCompactItemize}
+\item 
+{\bfseries Node} ()
+\begin{DoxyCompactList}\small\item\em Default constructor for a \doxylink{class_node}{Node}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node_a476462d3fb27971e9f3688d9fc2caa8c}{Node}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Constructs a \doxylink{class_node}{Node} with a specified name. \end{DoxyCompactList}\item 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Node} () override
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_node}{Node} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node_adaef5bb41fe75640fedade02edbc592d}{Node}} (\mbox{\hyperlink{class_node}{Node}} \&\&) noexcept
+\begin{DoxyCompactList}\small\item\em Move constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node}{Node}} \& \mbox{\hyperlink{class_node_a4b2fd6bb6c86aca60ad19a093f338f83}{operator=}} (\mbox{\hyperlink{class_node}{Node}} \&\&) noexcept
+\begin{DoxyCompactList}\small\item\em Move assignment operator. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_node_aedc9761f7ba6b37a57fcd6b52aeac695}{add\+Child}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_node}{Node}} $>$ child)
+\begin{DoxyCompactList}\small\item\em Adds a child node to this node. \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_node}{Node}} $>$ \mbox{\hyperlink{class_node_a55c2ca68850702d76f29561345ee0796}{remove\+Child}} (\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}child)
+\begin{DoxyCompactList}\small\item\em Removes a child node. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_node_a490ac8bf280942aed09daab6aabda29c}{find\+By\+Id}} (int id)
+\begin{DoxyCompactList}\small\item\em Finds a node by its ID in the subtree rooted at this node. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{class_node_a433823ec3e0e383cd2de76273cf01eb7}{find\+By\+Name}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Finds all nodes by name in the subtree rooted at this node. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_node_a3cad655320d50751c43c5cec9356dcf3}{get\+Parent}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the parent node of this node. \end{DoxyCompactList}\item 
+const std\+::vector$<$ std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_node}{Node}} $>$ $>$ \& \mbox{\hyperlink{class_node_ae097b274301f280354ae19c666a4f77d}{get\+Children}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the list of child nodes. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_node_a87c127bd813aa45d5de207f763b17a0b}{get\+Number\+Of\+Children}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the number of child nodes. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_node_aea2a9708735315ca9514eb82c1e6e8d7}{get\+Child\+At}} (int index) const
+\begin{DoxyCompactList}\small\item\em Retrieves a child node at a specified index. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_node_a7ccf08bba6fe48107a0842c720710ac6}{get\+Local\+Matrix}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the local transformation matrix of the node. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_node_a3556d0ec8cd06e589d90f04b348bddd4}{get\+Final\+Matrix}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the final transformation matrix of the node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_node_a7e23fcd1d980e25960c4cc049ad80258}{set\+Parent}} (\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}new\+Parent)
+\begin{DoxyCompactList}\small\item\em Sets the parent node of this node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_node_a15ee91cac4a2f0700cd080e0377a6843}{set\+Local\+Matrix}} (const glm\+::mat4 \&matrix)
+\begin{DoxyCompactList}\small\item\em Sets the local transformation matrix of the node. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_object}{Object}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor for the \doxylink{class_object}{Object} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_object_ab60845eb4ea161252a187106da1e0d0c}{Object}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Constructs an \doxylink{class_object}{Object} with a specified name. \end{DoxyCompactList}\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Object} ()=default
+\begin{DoxyCompactList}\small\item\em Virtual destructor for the \doxylink{class_object}{Object} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_object_aa20df9b729a0fa3161fbaf981d7cac95}{Object}} (const \mbox{\hyperlink{class_object}{Object}} \&)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_object}{Object}} \& \mbox{\hyperlink{class_object_a952b21b70315bbd70333893926c5ca16}{operator=}} (const \mbox{\hyperlink{class_object}{Object}} \&)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy assignment operator. \end{DoxyCompactList}\item 
+{\bfseries Object} (\mbox{\hyperlink{class_object}{Object}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move constructor (default). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_object}{Object}} \& {\bfseries operator=} (\mbox{\hyperlink{class_object}{Object}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move assignment operator (default). \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_object_ace6903473ab7ca31cd6817a0d7b2aa2e}{get\+Id}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the unique ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_object_acb9b466607cb80beaaa30ece2f7f570a}{get\+Name}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_object_a488db73f551e91c1c982c14b17527ca8}{set\+Name}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a camera using a perspective projection in the scene graph. 
+
+This class provides functionality for setting up a perspective projection defined by the field of view (FOV), aspect ratio, near, and far clipping planes.
+
+\begin{DoxyAuthor}{Authors}
+Luca Del Curto, Mattia Christen, Pierpaolo Casati 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_perspective_camera_a8ae644224e841cf2f546ef243617e90a}\index{PerspectiveCamera@{PerspectiveCamera}!PerspectiveCamera@{PerspectiveCamera}}
+\index{PerspectiveCamera@{PerspectiveCamera}!PerspectiveCamera@{PerspectiveCamera}}
+\doxysubsubsection{\texorpdfstring{PerspectiveCamera()}{PerspectiveCamera()}}
+{\footnotesize\ttfamily \label{class_perspective_camera_a8ae644224e841cf2f546ef243617e90a} 
+Perspective\+Camera\+::\+Perspective\+Camera (\begin{DoxyParamCaption}\item[{float}]{fov}{, }\item[{float}]{aspect\+Ratio}{, }\item[{float}]{near\+Plane}{, }\item[{float}]{far\+Plane}{}\end{DoxyParamCaption})}
+
+
+
+Constructs a \doxylink{class_perspective_camera}{Perspective\+Camera} with specified parameters. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em fov} & The field of view in degrees. \\
+\hline
+{\em aspect\+Ratio} & The aspect ratio of the viewport (width/height). \\
+\hline
+{\em near\+Plane} & The near clipping plane distance. \\
+\hline
+{\em far\+Plane} & The far clipping plane distance.\\
+\hline
+\end{DoxyParams}
+Initializes the field of view (FOV), aspect ratio, near clipping plane, and far clipping plane. Automatically updates the projection matrix upon creation.
+
+
+\begin{DoxyParams}{Parameters}
+{\em fov} & The field of view in degrees. \\
+\hline
+{\em aspect\+Ratio} & The aspect ratio of the viewport (width/height). \\
+\hline
+{\em near\+Plane} & The near clipping plane distance. \\
+\hline
+{\em far\+Plane} & The far clipping plane distance. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_perspective_camera_aa7267c67603c0545c31e36f0a10a3bc1}\index{PerspectiveCamera@{PerspectiveCamera}!clone@{clone}}
+\index{clone@{clone}!PerspectiveCamera@{PerspectiveCamera}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily \label{class_perspective_camera_aa7267c67603c0545c31e36f0a10a3bc1} 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} Perspective\+Camera\+::clone (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Clones the current \doxylink{class_perspective_camera}{Perspective\+Camera} object. 
+
+Creates a deep copy of the current camera, including its properties and child nodes.
+
+\begin{DoxyReturn}{Returns}
+A pointer to the newly cloned \doxylink{class_perspective_camera}{Perspective\+Camera} object.
+\end{DoxyReturn}
+Creates a deep copy of the current camera, including its field of view, aspect ratio, near and far clipping planes, local matrix, and child nodes.
+
+\begin{DoxyReturn}{Returns}
+A pointer to the newly cloned \doxylink{class_perspective_camera}{Perspective\+Camera} object. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_camera_a94aed57bd4b7289ac48278f12034bf75}{Camera}}.
+
+\Hypertarget{class_perspective_camera_ad1c94e4b4120869e359f875dca685de5}\index{PerspectiveCamera@{PerspectiveCamera}!getAspectRatio@{getAspectRatio}}
+\index{getAspectRatio@{getAspectRatio}!PerspectiveCamera@{PerspectiveCamera}}
+\doxysubsubsection{\texorpdfstring{getAspectRatio()}{getAspectRatio()}}
+{\footnotesize\ttfamily \label{class_perspective_camera_ad1c94e4b4120869e359f875dca685de5} 
+float Perspective\+Camera\+::get\+Aspect\+Ratio (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the aspect ratio of the perspective projection. 
+
+\begin{DoxyReturn}{Returns}
+The aspect ratio (width/height). 
+\end{DoxyReturn}
+\Hypertarget{class_perspective_camera_a81794f9a76b03bc6c203773830697dee}\index{PerspectiveCamera@{PerspectiveCamera}!getFov@{getFov}}
+\index{getFov@{getFov}!PerspectiveCamera@{PerspectiveCamera}}
+\doxysubsubsection{\texorpdfstring{getFov()}{getFov()}}
+{\footnotesize\ttfamily \label{class_perspective_camera_a81794f9a76b03bc6c203773830697dee} 
+float Perspective\+Camera\+::get\+Fov (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the field of view (FOV) of the perspective projection. 
+
+\begin{DoxyReturn}{Returns}
+The field of view in degrees. 
+\end{DoxyReturn}
+\Hypertarget{class_perspective_camera_aadb8aa079e80457259b038c8ed1d23b0}\index{PerspectiveCamera@{PerspectiveCamera}!setAspectRatio@{setAspectRatio}}
+\index{setAspectRatio@{setAspectRatio}!PerspectiveCamera@{PerspectiveCamera}}
+\doxysubsubsection{\texorpdfstring{setAspectRatio()}{setAspectRatio()}}
+{\footnotesize\ttfamily \label{class_perspective_camera_aadb8aa079e80457259b038c8ed1d23b0} 
+void Perspective\+Camera\+::set\+Aspect\+Ratio (\begin{DoxyParamCaption}\item[{float}]{aspect\+Ratio}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the aspect ratio of the perspective projection. 
+
+Updates the projection matrix after setting the value.
+
+
+\begin{DoxyParams}{Parameters}
+{\em aspect\+Ratio} & The new aspect ratio (width/height). \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_perspective_camera_a8c278e02bd6a824f8ca0184030c25782}\index{PerspectiveCamera@{PerspectiveCamera}!setFov@{setFov}}
+\index{setFov@{setFov}!PerspectiveCamera@{PerspectiveCamera}}
+\doxysubsubsection{\texorpdfstring{setFov()}{setFov()}}
+{\footnotesize\ttfamily \label{class_perspective_camera_a8c278e02bd6a824f8ca0184030c25782} 
+void Perspective\+Camera\+::set\+Fov (\begin{DoxyParamCaption}\item[{float}]{fov}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the field of view (FOV) of the perspective projection. 
+
+Updates the projection matrix after setting the value.
+
+
+\begin{DoxyParams}{Parameters}
+{\em fov} & The new field of view in degrees. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_perspective_camera_a103ce37be8b7cbda10a95ba042c399a5}\index{PerspectiveCamera@{PerspectiveCamera}!updateProjection@{updateProjection}}
+\index{updateProjection@{updateProjection}!PerspectiveCamera@{PerspectiveCamera}}
+\doxysubsubsection{\texorpdfstring{updateProjection()}{updateProjection()}}
+{\footnotesize\ttfamily \label{class_perspective_camera_a103ce37be8b7cbda10a95ba042c399a5} 
+void Perspective\+Camera\+::update\+Projection (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Updates the perspective projection matrix. 
+
+Recomputes the projection matrix based on the current field of view, aspect ratio, and near/far clipping planes.
+
+Recomputes the projection matrix using the current field of view (FOV), aspect ratio, and near/far clipping planes. The computed matrix is then set as the camera\textquotesingle{}s projection matrix. 
+
+Implements \mbox{\hyperlink{class_camera_a318d230c7bc4760aa53a0d2182ae1e04}{Camera}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/include/camera\+\_\+perspective.\+h\item 
+engine/src/camera\+\_\+perspective.\+cpp\end{DoxyCompactItemize}

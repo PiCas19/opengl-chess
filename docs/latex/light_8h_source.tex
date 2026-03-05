@@ -1,0 +1,66 @@
+\doxysection{light.\+h}
+\hypertarget{light_8h_source}{}\label{light_8h_source}\index{engine/include/light.h@{engine/include/light.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}renderable.h"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}node.h"{}}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <glm/gtc/type\_ptr.hpp>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}engine\_exports.h"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{class\ }ENG\_API\ \mbox{\hyperlink{class_light_ac83687c593b84534666787b07802d0de}{Light}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}},\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_renderable}{Renderable}}\ \{}
+\DoxyCodeLine{00022\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00032\ \ \ \ \mbox{\hyperlink{class_light_ac83687c593b84534666787b07802d0de}{Light}}(\textcolor{keyword}{const}\ std::string\&\ name,\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_light_a4f249f9a796eaa43648ae03da8071ec6}{lightNumber}},\ \textcolor{keyword}{const}\ glm::vec4\&\ \mbox{\hyperlink{class_light_abcd118cea5b6bb284d218b1df62bbbce}{ambient}},}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ glm::vec4\&\ \mbox{\hyperlink{class_light_af933e4c1087a91fa621fa9f28ccf3e76}{diffuse}},\ \textcolor{keyword}{const}\ glm::vec4\&\ \mbox{\hyperlink{class_light_a083c715bd3f644581975c3d0192ceebb}{specular}});}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00038\ \ \ \ \mbox{\hyperlink{class_light_a10cffecc930356581d81f13bdc47005d}{\string~Light}}()\ \textcolor{keyword}{override}\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00043\ \ \ \ \mbox{\hyperlink{class_light_acd2c655f302fd9709429de27265f3be6}{Light}}(\mbox{\hyperlink{class_light_ac83687c593b84534666787b07802d0de}{Light}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00048\ \ \ \ \mbox{\hyperlink{class_light_ac83687c593b84534666787b07802d0de}{Light}}\&\ operator=(\mbox{\hyperlink{class_light_ac83687c593b84534666787b07802d0de}{Light}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00055\ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_light_ad718ac25026b144b6cd1366742b18468}{getLightNumber}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_light_a4f249f9a796eaa43648ae03da8071ec6}{lightNumber}};\ \}}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00064\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_light_a703fc07b8d295addef52da637933d490}{getAmbient}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_light_abcd118cea5b6bb284d218b1df62bbbce}{ambient}}\ *\ \mbox{\hyperlink{class_light_a1071eaa556f4bb2a9345fdfba7e6f220}{intensity}};\ \}}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00073\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_light_aedfa0bb5bfbcff9d85edd94911dd3465}{getDiffuse}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_light_af933e4c1087a91fa621fa9f28ccf3e76}{diffuse}}\ *\ \mbox{\hyperlink{class_light_a1071eaa556f4bb2a9345fdfba7e6f220}{intensity}};\ \}}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00082\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_light_a402ffb64a60fa0e9c5c225804e53b3da}{getSpecular}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_light_a083c715bd3f644581975c3d0192ceebb}{specular}}\ *\ \mbox{\hyperlink{class_light_a1071eaa556f4bb2a9345fdfba7e6f220}{intensity}};\ \}}
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00089\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_light_a68adeebbc8b6806213a0a7454251bb02}{getIntensity}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_light_a1071eaa556f4bb2a9345fdfba7e6f220}{intensity}};\ \}}
+\DoxyCodeLine{00090\ }
+\DoxyCodeLine{00096\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_light_a080d4e8507d59c13796d4e73c86f7316}{getConstantAttenuation}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_light_afef6c00a21aa16dc6cc7a7fb1639d2fa}{constantAttenuation}};\ \}}
+\DoxyCodeLine{00097\ }
+\DoxyCodeLine{00103\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_light_a4ea7254b1aa283fe4f16cc4348c51a47}{getLinearAttenuation}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_light_afcb2da592197efae015ae16c1c5bfceb}{linearAttenuation}};\ \}}
+\DoxyCodeLine{00104\ }
+\DoxyCodeLine{00110\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_light_ad39344026d83c8c1f6524916a87430d8}{getQuadraticAttenuation}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_light_a0f24dde11cbbd12d0f0309e189f3640c}{quadraticAttenuation}};\ \}}
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00117\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_a596c148abf3004d3efa0571d7fe94af8}{setConstantAttenuation}}(\textcolor{keywordtype}{float}\ value)\ \{\ \mbox{\hyperlink{class_light_afef6c00a21aa16dc6cc7a7fb1639d2fa}{constantAttenuation}}\ =\ value;\ \}}
+\DoxyCodeLine{00118\ }
+\DoxyCodeLine{00124\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_a1eab8b20dc20f574a0d925f272b85c97}{setLinearAttenuation}}(\textcolor{keywordtype}{float}\ value)\ \{\ \mbox{\hyperlink{class_light_afcb2da592197efae015ae16c1c5bfceb}{linearAttenuation}}\ =\ value;\ \}}
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00131\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_a95603bdcb0e75c1659a02d340048ff1a}{setQuadraticAttenuation}}(\textcolor{keywordtype}{float}\ value)\ \{\ \mbox{\hyperlink{class_light_a0f24dde11cbbd12d0f0309e189f3640c}{quadraticAttenuation}}\ =\ value;\ \}}
+\DoxyCodeLine{00132\ }
+\DoxyCodeLine{00138\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_ae3ccb7dfe5240722923e090f4c47818a}{setIntensity}}(\textcolor{keywordtype}{float}\ value)\ \{\ \mbox{\hyperlink{class_light_a1071eaa556f4bb2a9345fdfba7e6f220}{intensity}}\ =\ value;\ \}}
+\DoxyCodeLine{00139\ }
+\DoxyCodeLine{00145\ \ \ \ \textcolor{keywordtype}{void}\ setEnabled(\textcolor{keywordtype}{bool}\ enable);}
+\DoxyCodeLine{00146\ }
+\DoxyCodeLine{00154\ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ getNextLightNumber();}
+\DoxyCodeLine{00155\ }
+\DoxyCodeLine{00164\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_renderable_a22a17713365b4d6b1cae67eaa91f28e1}{render}}(\textcolor{keyword}{const}\ glm::mat4\&\ view,\ \textcolor{keywordtype}{void}*\ ptr)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00165\ }
+\DoxyCodeLine{00166\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00167\ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_light_a4f249f9a796eaa43648ae03da8071ec6}{lightNumber}};\ }
+\DoxyCodeLine{00168\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_light_abcd118cea5b6bb284d218b1df62bbbce}{ambient}};\ }
+\DoxyCodeLine{00169\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_light_af933e4c1087a91fa621fa9f28ccf3e76}{diffuse}};\ }
+\DoxyCodeLine{00170\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_light_a083c715bd3f644581975c3d0192ceebb}{specular}};\ }
+\DoxyCodeLine{00171\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_light_a1071eaa556f4bb2a9345fdfba7e6f220}{intensity}};\ }
+\DoxyCodeLine{00172\ }
+\DoxyCodeLine{00173\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_light_afef6c00a21aa16dc6cc7a7fb1639d2fa}{constantAttenuation}};\ }
+\DoxyCodeLine{00174\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_light_afcb2da592197efae015ae16c1c5bfceb}{linearAttenuation}};\ }
+\DoxyCodeLine{00175\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_light_a0f24dde11cbbd12d0f0309e189f3640c}{quadraticAttenuation}};\ }
+\DoxyCodeLine{00176\ \};}
+
+\end{DoxyCode}

@@ -1,0 +1,38 @@
+\doxysection{object.\+h}
+\hypertarget{object_8h_source}{}\label{object_8h_source}\index{engine/include/object.h@{engine/include/object.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}engine\_exports.h"{}}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{class\ }ENG\_API\ \mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}}\ \{}
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00026\ \ \ \ \mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}}();}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00033\ \ \ \ \mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}}(\textcolor{keyword}{const}\ std::string\&\ name);}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00038\ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{class_object_a226f2ae2af766b77d83c09a4d766b725}{\string~Object}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00045\ \ \ \ \mbox{\hyperlink{class_object_aa20df9b729a0fa3161fbaf981d7cac95}{Object}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00052\ \ \ \ \mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}}\&\ \mbox{\hyperlink{class_object_a952b21b70315bbd70333893926c5ca16}{operator=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00057\ \ \ \ \mbox{\hyperlink{class_object_ae90e6c293b2bb93ea0837e53eb8af19c}{Object}}(\mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00062\ \ \ \ \mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}}\&\ operator=(\mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00069\ \ \ \ inline\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_object_ace6903473ab7ca31cd6817a0d7b2aa2e}{getId}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ id;\ \}}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00076\ \ \ \ \textcolor{keyword}{inline}\ std::string\ \mbox{\hyperlink{class_object_acb9b466607cb80beaaa30ece2f7f570a}{getName}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ name;\ \}}
+\DoxyCodeLine{00077\ }
+\DoxyCodeLine{00083\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_object_a488db73f551e91c1c982c14b17527ca8}{setName}}(\textcolor{keyword}{const}\ std::string\&\ name)\ \{\ this-\/>name\ =\ name;\ \}}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00085\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00086\ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ counter;\ }
+\DoxyCodeLine{00087\ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ id;\ }
+\DoxyCodeLine{00088\ \ \ \ std::string\ name;\ }
+\DoxyCodeLine{00089\ \};}
+
+\end{DoxyCode}

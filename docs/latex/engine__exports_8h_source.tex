@@ -1,0 +1,25 @@
+\doxysection{engine\+\_\+exports.\+h}
+\hypertarget{engine__exports_8h_source}{}\label{engine__exports_8h_source}\index{engine/include/engine\_exports.h@{engine/include/engine\_exports.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#ifdef\ \_DEBUG}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\ \ \ \ \#define\ LIB\_NAME\ \ \ \ \ \ "{}CG\ Course\ Engine\ G14\ v0.1a\ (debug)"{}\ \ }}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#else}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\ \ \ \ \#define\ LIB\_NAME\ \ \ \ \ \ "{}CG\ Course\ Engine\ G14\ v0.1a"{}\ }}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#define\ LIB\_VERSION\ \ \ 10\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#ifdef\ \_WINDOWS}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\ \ \ \ \#ifdef\ ENGINE\_EXPORTS}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \#define\ ENG\_API\ \_\_declspec(dllexport)}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\ \ \ \ \#else}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ \#define\ ENG\_API\ \_\_declspec(dllimport)}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#endif\ \ \ \ \ \ }}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#pragma\ warning(disable\ :\ 4251)\ }}
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#else\ }}
+\DoxyCodeLine{00018\ \textcolor{preprocessor}{\#define\ ENG\_API}}
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

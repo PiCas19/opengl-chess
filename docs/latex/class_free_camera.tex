@@ -1,0 +1,239 @@
+\doxysection{Free\+Camera Class Reference}
+\hypertarget{class_free_camera}{}\label{class_free_camera}\index{FreeCamera@{FreeCamera}}
+
+
+Implements a free-\/moving camera system for 3D navigation.  
+
+
+
+
+{\ttfamily \#include $<$free\+\_\+camera.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_free_camera_ac6126457c4291cf5b6749fa56a1ab321}{Free\+Camera}} (const glm\+::vec3 \&start\+Pos, const glm\+::vec3 \&start\+Front, const glm\+::vec3 \&up, const glm\+::vec3 \&min\+Bound, const glm\+::vec3 \&max\+Bound, float start\+Yaw, float start\+Pitch, float move\+Speed, float sensitivity)
+\begin{DoxyCompactList}\small\item\em Constructs a \doxylink{class_free_camera}{Free\+Camera} with specified initial settings. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_free_camera_a8706397e002087596fd465451cc0af2d}{set\+Camera}} (\mbox{\hyperlink{class_camera}{Camera}} \texorpdfstring{$\ast$}{*}cam)
+\begin{DoxyCompactList}\small\item\em Associates an external \doxylink{class_camera}{Camera} object with this \doxylink{class_free_camera}{Free\+Camera}. \end{DoxyCompactList}\item 
+\Hypertarget{class_free_camera_a1467dc8ce3af0208f4913158f37abce8}\label{class_free_camera_a1467dc8ce3af0208f4913158f37abce8} 
+void {\bfseries apply\+To\+Camera} ()
+\begin{DoxyCompactList}\small\item\em Applies the \doxylink{class_free_camera}{Free\+Camera}\textquotesingle{}s transformations to the associated \doxylink{class_camera}{Camera} object. \end{DoxyCompactList}\item 
+\Hypertarget{class_free_camera_aeb256b90af8ead49cfa2c7bd0e04754e}\label{class_free_camera_aeb256b90af8ead49cfa2c7bd0e04754e} 
+void {\bfseries move\+Forward} (float delta)
+\item 
+\Hypertarget{class_free_camera_af91e5b713bd71cc6547084d559ae2064}\label{class_free_camera_af91e5b713bd71cc6547084d559ae2064} 
+void {\bfseries move\+Backward} (float delta)
+\item 
+\Hypertarget{class_free_camera_ae1c1d0a5189be24374ed4451c524ffcf}\label{class_free_camera_ae1c1d0a5189be24374ed4451c524ffcf} 
+void {\bfseries move\+Left} (float delta)
+\item 
+\Hypertarget{class_free_camera_aeef40bf4e14e4d85286ddffbbbf38d3a}\label{class_free_camera_aeef40bf4e14e4d85286ddffbbbf38d3a} 
+void {\bfseries move\+Right} (float delta)
+\item 
+\Hypertarget{class_free_camera_af0791269675b4ee842dd3e6396fae413}\label{class_free_camera_af0791269675b4ee842dd3e6396fae413} 
+void {\bfseries move\+Up} (float delta)
+\item 
+\Hypertarget{class_free_camera_a0647f2cc3529ae468d536a9e7e3c205f}\label{class_free_camera_a0647f2cc3529ae468d536a9e7e3c205f} 
+void {\bfseries move\+Down} (float delta)
+\item 
+void \mbox{\hyperlink{class_free_camera_a691aa4d47274bad65efd56525eb310ef}{update\+Movement\+Speed}} (float delta)
+\begin{DoxyCompactList}\small\item\em Updates the movement speed by a specified delta. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_free_camera_ae5f5927b638c13d34229f976563bd4f5}{update\+Rotation\+Speed}} (float delta)
+\begin{DoxyCompactList}\small\item\em Updates the rotation sensitivity by a specified delta. \end{DoxyCompactList}\item 
+\Hypertarget{class_free_camera_a4322611150c07362064ac9e7f8a00991}\label{class_free_camera_a4322611150c07362064ac9e7f8a00991} 
+void {\bfseries rotate\+Yaw} (float delta)
+\item 
+\Hypertarget{class_free_camera_adf158348a6e6e0241151e52e89ac2ee8}\label{class_free_camera_adf158348a6e6e0241151e52e89ac2ee8} 
+void {\bfseries rotate\+Pitch} (float delta)
+\item 
+void \mbox{\hyperlink{class_free_camera_a8db0d79a83590165953f7c4a390aa124}{set\+Move\+Speed}} (float speed)
+\begin{DoxyCompactList}\small\item\em Sets the camera\textquotesingle{}s movement speed. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_free_camera_ad952726fc198c638ea8c92b0ca769567}{set\+Sensitivity}} (float sens)
+\begin{DoxyCompactList}\small\item\em Sets the camera\textquotesingle{}s rotation sensitivity. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_free_camera_acd44df0d5dcdf5dc4d9d38b632d39d68}{get\+Move\+Speed}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the current movement speed. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_free_camera_aaf7d6923d39f837e1d4f787e52360d87}{get\+Sensitivity}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the current rotation sensitivity. \end{DoxyCompactList}\item 
+\Hypertarget{class_free_camera_a451ff8682e6a736ba9b566d325355a2d}\label{class_free_camera_a451ff8682e6a736ba9b566d325355a2d} 
+const glm\+::vec3 \& {\bfseries get\+Position} () const
+\item 
+\Hypertarget{class_free_camera_aaa1a1a0ac928766b4c275be4e8260eca}\label{class_free_camera_aaa1a1a0ac928766b4c275be4e8260eca} 
+const glm\+::vec3 \& {\bfseries get\+Front} () const
+\item 
+\Hypertarget{class_free_camera_a43ac4c94656376a56602dda92be09a74}\label{class_free_camera_a43ac4c94656376a56602dda92be09a74} 
+const glm\+::vec3 \& {\bfseries get\+Up} () const
+\item 
+\Hypertarget{class_free_camera_a36e266b461065c61a28ac0f462f31471}\label{class_free_camera_a36e266b461065c61a28ac0f462f31471} 
+float {\bfseries get\+Yaw} () const
+\item 
+\Hypertarget{class_free_camera_a28feb132caf7f67a2f04841246c87ad8}\label{class_free_camera_a28feb132caf7f67a2f04841246c87ad8} 
+float {\bfseries get\+Pitch} () const
+\item 
+glm\+::mat4 \mbox{\hyperlink{class_free_camera_a7340a25f73519f7dce3bfd864f6b903f}{get\+View\+Matrix}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the view matrix of the camera. \end{DoxyCompactList}\item 
+\Hypertarget{class_free_camera_a652b8e82c1d4ec34f13f623da317444e}\label{class_free_camera_a652b8e82c1d4ec34f13f623da317444e} 
+void {\bfseries print\+Info} () const
+\begin{DoxyCompactList}\small\item\em Prints the current camera state (position, orientation, etc.) to the console. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implements a free-\/moving camera system for 3D navigation. 
+
+The \doxylink{class_free_camera}{Free\+Camera} class provides movement, rotation, and boundary constraints for a free camera in a 3D environment. It is designed to integrate with an external \doxylink{class_camera}{Camera} object. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_free_camera_ac6126457c4291cf5b6749fa56a1ab321}\index{FreeCamera@{FreeCamera}!FreeCamera@{FreeCamera}}
+\index{FreeCamera@{FreeCamera}!FreeCamera@{FreeCamera}}
+\doxysubsubsection{\texorpdfstring{FreeCamera()}{FreeCamera()}}
+{\footnotesize\ttfamily \label{class_free_camera_ac6126457c4291cf5b6749fa56a1ab321} 
+Free\+Camera\+::\+Free\+Camera (\begin{DoxyParamCaption}\item[{const glm\+::vec3 \&}]{start\+Pos}{, }\item[{const glm\+::vec3 \&}]{start\+Front}{, }\item[{const glm\+::vec3 \&}]{up}{, }\item[{const glm\+::vec3 \&}]{min\+Bound}{, }\item[{const glm\+::vec3 \&}]{max\+Bound}{, }\item[{float}]{start\+Yaw}{, }\item[{float}]{start\+Pitch}{, }\item[{float}]{move\+Speed}{, }\item[{float}]{sensitivity}{}\end{DoxyParamCaption})}
+
+
+
+Constructs a \doxylink{class_free_camera}{Free\+Camera} with specified initial settings. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em start\+Pos} & Initial position of the camera. \\
+\hline
+{\em start\+Front} & Initial direction the camera is facing. \\
+\hline
+{\em up} & Up vector for the camera orientation. \\
+\hline
+{\em min\+Bound} & Minimum boundary for camera movement. \\
+\hline
+{\em max\+Bound} & Maximum boundary for camera movement. \\
+\hline
+{\em start\+Yaw} & Initial yaw (rotation around Y-\/axis) in degrees. \\
+\hline
+{\em start\+Pitch} & Initial pitch (rotation around X-\/axis) in degrees. \\
+\hline
+{\em move\+Speed} & Initial movement speed of the camera. \\
+\hline
+{\em sensitivity} & Initial sensitivity for rotation controls. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_free_camera_acd44df0d5dcdf5dc4d9d38b632d39d68}\index{FreeCamera@{FreeCamera}!getMoveSpeed@{getMoveSpeed}}
+\index{getMoveSpeed@{getMoveSpeed}!FreeCamera@{FreeCamera}}
+\doxysubsubsection{\texorpdfstring{getMoveSpeed()}{getMoveSpeed()}}
+{\footnotesize\ttfamily \label{class_free_camera_acd44df0d5dcdf5dc4d9d38b632d39d68} 
+float Free\+Camera\+::get\+Move\+Speed (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves the current movement speed. 
+
+\begin{DoxyReturn}{Returns}
+The movement speed. 
+\end{DoxyReturn}
+\Hypertarget{class_free_camera_aaf7d6923d39f837e1d4f787e52360d87}\index{FreeCamera@{FreeCamera}!getSensitivity@{getSensitivity}}
+\index{getSensitivity@{getSensitivity}!FreeCamera@{FreeCamera}}
+\doxysubsubsection{\texorpdfstring{getSensitivity()}{getSensitivity()}}
+{\footnotesize\ttfamily \label{class_free_camera_aaf7d6923d39f837e1d4f787e52360d87} 
+float Free\+Camera\+::get\+Sensitivity (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves the current rotation sensitivity. 
+
+\begin{DoxyReturn}{Returns}
+The rotation sensitivity. 
+\end{DoxyReturn}
+\Hypertarget{class_free_camera_a7340a25f73519f7dce3bfd864f6b903f}\index{FreeCamera@{FreeCamera}!getViewMatrix@{getViewMatrix}}
+\index{getViewMatrix@{getViewMatrix}!FreeCamera@{FreeCamera}}
+\doxysubsubsection{\texorpdfstring{getViewMatrix()}{getViewMatrix()}}
+{\footnotesize\ttfamily \label{class_free_camera_a7340a25f73519f7dce3bfd864f6b903f} 
+glm\+::mat4 Free\+Camera\+::get\+View\+Matrix (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Retrieves the view matrix of the camera. 
+
+\begin{DoxyReturn}{Returns}
+The view matrix as a {\ttfamily glm\+::mat4}. 
+\end{DoxyReturn}
+\Hypertarget{class_free_camera_a8706397e002087596fd465451cc0af2d}\index{FreeCamera@{FreeCamera}!setCamera@{setCamera}}
+\index{setCamera@{setCamera}!FreeCamera@{FreeCamera}}
+\doxysubsubsection{\texorpdfstring{setCamera()}{setCamera()}}
+{\footnotesize\ttfamily \label{class_free_camera_a8706397e002087596fd465451cc0af2d} 
+void Free\+Camera\+::set\+Camera (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_camera}{Camera}} \texorpdfstring{$\ast$}{*}}]{cam}{}\end{DoxyParamCaption})}
+
+
+
+Associates an external \doxylink{class_camera}{Camera} object with this \doxylink{class_free_camera}{Free\+Camera}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em cam} & Pointer to the external \doxylink{class_camera}{Camera} object. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_free_camera_a8db0d79a83590165953f7c4a390aa124}\index{FreeCamera@{FreeCamera}!setMoveSpeed@{setMoveSpeed}}
+\index{setMoveSpeed@{setMoveSpeed}!FreeCamera@{FreeCamera}}
+\doxysubsubsection{\texorpdfstring{setMoveSpeed()}{setMoveSpeed()}}
+{\footnotesize\ttfamily \label{class_free_camera_a8db0d79a83590165953f7c4a390aa124} 
+void Free\+Camera\+::set\+Move\+Speed (\begin{DoxyParamCaption}\item[{float}]{speed}{}\end{DoxyParamCaption})}
+
+
+
+Sets the camera\textquotesingle{}s movement speed. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em speed} & The new movement speed. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_free_camera_ad952726fc198c638ea8c92b0ca769567}\index{FreeCamera@{FreeCamera}!setSensitivity@{setSensitivity}}
+\index{setSensitivity@{setSensitivity}!FreeCamera@{FreeCamera}}
+\doxysubsubsection{\texorpdfstring{setSensitivity()}{setSensitivity()}}
+{\footnotesize\ttfamily \label{class_free_camera_ad952726fc198c638ea8c92b0ca769567} 
+void Free\+Camera\+::set\+Sensitivity (\begin{DoxyParamCaption}\item[{float}]{sens}{}\end{DoxyParamCaption})}
+
+
+
+Sets the camera\textquotesingle{}s rotation sensitivity. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sens} & The new rotation sensitivity. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_free_camera_a691aa4d47274bad65efd56525eb310ef}\index{FreeCamera@{FreeCamera}!updateMovementSpeed@{updateMovementSpeed}}
+\index{updateMovementSpeed@{updateMovementSpeed}!FreeCamera@{FreeCamera}}
+\doxysubsubsection{\texorpdfstring{updateMovementSpeed()}{updateMovementSpeed()}}
+{\footnotesize\ttfamily \label{class_free_camera_a691aa4d47274bad65efd56525eb310ef} 
+void Free\+Camera\+::update\+Movement\+Speed (\begin{DoxyParamCaption}\item[{float}]{delta}{}\end{DoxyParamCaption})}
+
+
+
+Updates the movement speed by a specified delta. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta} & Amount to adjust the movement speed. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_free_camera_ae5f5927b638c13d34229f976563bd4f5}\index{FreeCamera@{FreeCamera}!updateRotationSpeed@{updateRotationSpeed}}
+\index{updateRotationSpeed@{updateRotationSpeed}!FreeCamera@{FreeCamera}}
+\doxysubsubsection{\texorpdfstring{updateRotationSpeed()}{updateRotationSpeed()}}
+{\footnotesize\ttfamily \label{class_free_camera_ae5f5927b638c13d34229f976563bd4f5} 
+void Free\+Camera\+::update\+Rotation\+Speed (\begin{DoxyParamCaption}\item[{float}]{delta}{}\end{DoxyParamCaption})}
+
+
+
+Updates the rotation sensitivity by a specified delta. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta} & Amount to adjust the rotation sensitivity. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+client/include/free\+\_\+camera.\+h\item 
+client/src/free\+\_\+camera.\+cpp\end{DoxyCompactItemize}

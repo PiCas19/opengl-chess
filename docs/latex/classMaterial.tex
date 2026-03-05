@@ -1,0 +1,362 @@
+\doxysection{Material Class Reference}
+\hypertarget{classMaterial}{}\label{classMaterial}\index{Material@{Material}}
+
+
+Represents the material properties of a renderable object, including color, shininess, and textures.  
+
+
+
+
+{\ttfamily \#include $<$material.\+h$>$}
+
+
+
+Inheritance diagram for Material\+:
+% FIG 0
+
+
+Collaboration diagram for Material\+:
+% FIG 1
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMaterial_a137e987401b63eb7c6c27c3e38bc74b5}{Material}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classMaterial_a3fa73dc0e66dd8c7fd0459ca1869191b}{Material}} (const std\+::string \&name, const glm\+::vec4 \&emission, const glm\+::vec4 \&ambient, const glm\+::vec4 \&diffuse, const glm\+::vec4 \&specular, float shininess)
+\begin{DoxyCompactList}\small\item\em Parameterized constructor to initialize material properties. \end{DoxyCompactList}\item 
+\Hypertarget{classMaterial_a6ec18fa60789ef2dc961f5b60623d67b}\label{classMaterial_a6ec18fa60789ef2dc961f5b60623d67b} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Material} () override=default
+\begin{DoxyCompactList}\small\item\em Destructor. \end{DoxyCompactList}\item 
+\Hypertarget{classMaterial_a5f47f88023a460ef7433f233c2eaaf21}\label{classMaterial_a5f47f88023a460ef7433f233c2eaaf21} 
+{\bfseries Material} (const \mbox{\hyperlink{classMaterial}{Material}} \&other)=default
+\begin{DoxyCompactList}\small\item\em Copy constructor. \end{DoxyCompactList}\item 
+\Hypertarget{classMaterial_ac1b1c269515f2f63b449076bdf4e0406}\label{classMaterial_ac1b1c269515f2f63b449076bdf4e0406} 
+{\bfseries Material} (\mbox{\hyperlink{classMaterial}{Material}} \&\&other) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move constructor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMaterial_a9bae5ba626e2311fe89c7b8ee77cc4e8}{set\+Emission}} (const glm\+::vec4 \&emission)
+\begin{DoxyCompactList}\small\item\em Sets the emissive color of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMaterial_a6378c6c5b276abc1ade582cd51f817f4}{set\+Ambient}} (const glm\+::vec4 \&ambient)
+\begin{DoxyCompactList}\small\item\em Sets the ambient color of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMaterial_a1e2f331f2ee9a16dd493780ba07bd14d}{set\+Diffuse}} (const glm\+::vec4 \&diffuse)
+\begin{DoxyCompactList}\small\item\em Sets the diffuse color of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMaterial_a46d384caa1b8cc33ffbac81083fafb1a}{set\+Specular}} (const glm\+::vec4 \&specular)
+\begin{DoxyCompactList}\small\item\em Sets the specular color of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMaterial_a329d0ae8403956a71b1d45b3284f7dd7}{set\+Shininess}} (float shininess)
+\begin{DoxyCompactList}\small\item\em Sets the shininess factor of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMaterial_ade89a3e122338f73aff566e2ad64041f}{set\+Texture}} (std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classTexture}{Texture}} $>$ texture)
+\begin{DoxyCompactList}\small\item\em Sets the texture of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMaterial_a24b7ebf7ebf1236fc96adabade4d014e}{set\+Alpha}} (float alpha)
+\begin{DoxyCompactList}\small\item\em Sets the alpha value (transparency) of the material. \end{DoxyCompactList}\item 
+glm\+::vec4 \mbox{\hyperlink{classMaterial_acf646801c83e539aea24f34ef0e8d61d}{get\+Emission}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the emissive color of the material. \end{DoxyCompactList}\item 
+glm\+::vec4 \mbox{\hyperlink{classMaterial_ae509369adcb34d1ebfddf83ce4686558}{get\+Ambient}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the ambient color of the material. \end{DoxyCompactList}\item 
+glm\+::vec4 \mbox{\hyperlink{classMaterial_adcb356953c10a69c8f5eab119e6eb81f}{get\+Diffuse}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the diffuse color of the material. \end{DoxyCompactList}\item 
+glm\+::vec4 \mbox{\hyperlink{classMaterial_a24321951c4ff9131996c4f04acdb6112}{get\+Specular}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the specular color of the material. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classMaterial_a85d93ae12ca34b523b6913ed259581bb}{get\+Alpha}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the alpha value (transparency) of the material. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classMaterial_ac65754d70c261b6065087fe3ce828872}{get\+Shininess}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the shininess factor of the material. \end{DoxyCompactList}\item 
+std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classTexture}{Texture}} $>$ \mbox{\hyperlink{classMaterial_a7af1e93c438738bc9a9912917808dd05}{get\+Texture}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the texture of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMaterial_a64c624b1d71ebe7374de1903b0c796c6}{apply}} ()
+\begin{DoxyCompactList}\small\item\em Applies the material properties to the rendering pipeline. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classObject}{Object}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classObject_a40860402e64d8008fb42329df7097cdb}{Object}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor for the \doxylink{classObject}{Object} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classObject_ab60845eb4ea161252a187106da1e0d0c}{Object}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Constructs an \doxylink{classObject}{Object} with a specified name. \end{DoxyCompactList}\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Object} ()=default
+\begin{DoxyCompactList}\small\item\em Virtual destructor for the \doxylink{classObject}{Object} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classObject_aa20df9b729a0fa3161fbaf981d7cac95}{Object}} (const \mbox{\hyperlink{classObject}{Object}} \&)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classObject}{Object}} \& \mbox{\hyperlink{classObject_a952b21b70315bbd70333893926c5ca16}{operator=}} (const \mbox{\hyperlink{classObject}{Object}} \&)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy assignment operator. \end{DoxyCompactList}\item 
+{\bfseries Object} (\mbox{\hyperlink{classObject}{Object}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move constructor (default). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classObject}{Object}} \& {\bfseries operator=} (\mbox{\hyperlink{classObject}{Object}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move assignment operator (default). \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{classObject_ace6903473ab7ca31cd6817a0d7b2aa2e}{get\+Id}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the unique ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classObject_acb9b466607cb80beaaa30ece2f7f570a}{get\+Name}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classObject_a488db73f551e91c1c982c14b17527ca8}{set\+Name}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents the material properties of a renderable object, including color, shininess, and textures. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classMaterial_a137e987401b63eb7c6c27c3e38bc74b5}\label{classMaterial_a137e987401b63eb7c6c27c3e38bc74b5} 
+\index{Material@{Material}!Material@{Material}}
+\index{Material@{Material}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{Material()}{Material()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Material\+::\+Material (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Default constructor. 
+
+Default constructor for the \doxylink{classMaterial}{Material} class.
+
+Initializes the material with default values for emission, ambient, diffuse, and specular colors, as well as shininess and no texture. \Hypertarget{classMaterial_a3fa73dc0e66dd8c7fd0459ca1869191b}\label{classMaterial_a3fa73dc0e66dd8c7fd0459ca1869191b} 
+\index{Material@{Material}!Material@{Material}}
+\index{Material@{Material}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{Material()}{Material()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Material\+::\+Material (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name,  }\item[{const glm\+::vec4 \&}]{emission,  }\item[{const glm\+::vec4 \&}]{ambient,  }\item[{const glm\+::vec4 \&}]{diffuse,  }\item[{const glm\+::vec4 \&}]{specular,  }\item[{float}]{shininess }\end{DoxyParamCaption})}
+
+
+
+Parameterized constructor to initialize material properties. 
+
+Constructs a \doxylink{classMaterial}{Material} with specified properties.
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & Name of the material. \\
+\hline
+{\em emission} & Emissive color (RGBA). \\
+\hline
+{\em ambient} & Ambient color (RGBA). \\
+\hline
+{\em diffuse} & Diffuse color (RGBA). \\
+\hline
+{\em specular} & Specular color (RGBA). \\
+\hline
+{\em shininess} & Shininess factor for specular highlights.\\
+\hline
+{\em name} & The name of the material. \\
+\hline
+{\em emission} & The emission color of the material as a 4D vector. \\
+\hline
+{\em ambient} & The ambient color of the material as a 4D vector. \\
+\hline
+{\em diffuse} & The diffuse color of the material as a 4D vector. \\
+\hline
+{\em specular} & The specular color of the material as a 4D vector. \\
+\hline
+{\em shininess} & The shininess factor of the material. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classMaterial_a64c624b1d71ebe7374de1903b0c796c6}\label{classMaterial_a64c624b1d71ebe7374de1903b0c796c6} 
+\index{Material@{Material}!apply@{apply}}
+\index{apply@{apply}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{apply()}{apply()}}
+{\footnotesize\ttfamily void Material\+::apply (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Applies the material properties to the rendering pipeline. 
+
+Applies the material properties in the rendering context.
+
+This method binds the material\textquotesingle{}s texture (if available) and sets the material properties, including emission, ambient, diffuse, and specular colors, as well as shininess, in the current Open\+GL context. \Hypertarget{classMaterial_a85d93ae12ca34b523b6913ed259581bb}\label{classMaterial_a85d93ae12ca34b523b6913ed259581bb} 
+\index{Material@{Material}!getAlpha@{getAlpha}}
+\index{getAlpha@{getAlpha}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{getAlpha()}{getAlpha()}}
+{\footnotesize\ttfamily float Material\+::get\+Alpha (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the alpha value (transparency) of the material. 
+
+\begin{DoxyReturn}{Returns}
+Alpha value for transparency. 
+\end{DoxyReturn}
+\Hypertarget{classMaterial_ae509369adcb34d1ebfddf83ce4686558}\label{classMaterial_ae509369adcb34d1ebfddf83ce4686558} 
+\index{Material@{Material}!getAmbient@{getAmbient}}
+\index{getAmbient@{getAmbient}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{getAmbient()}{getAmbient()}}
+{\footnotesize\ttfamily glm\+::vec4 Material\+::get\+Ambient (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the ambient color of the material. 
+
+\begin{DoxyReturn}{Returns}
+Ambient color (RGBA). 
+\end{DoxyReturn}
+\Hypertarget{classMaterial_adcb356953c10a69c8f5eab119e6eb81f}\label{classMaterial_adcb356953c10a69c8f5eab119e6eb81f} 
+\index{Material@{Material}!getDiffuse@{getDiffuse}}
+\index{getDiffuse@{getDiffuse}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{getDiffuse()}{getDiffuse()}}
+{\footnotesize\ttfamily glm\+::vec4 Material\+::get\+Diffuse (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the diffuse color of the material. 
+
+\begin{DoxyReturn}{Returns}
+Diffuse color (RGBA). 
+\end{DoxyReturn}
+\Hypertarget{classMaterial_acf646801c83e539aea24f34ef0e8d61d}\label{classMaterial_acf646801c83e539aea24f34ef0e8d61d} 
+\index{Material@{Material}!getEmission@{getEmission}}
+\index{getEmission@{getEmission}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{getEmission()}{getEmission()}}
+{\footnotesize\ttfamily glm\+::vec4 Material\+::get\+Emission (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the emissive color of the material. 
+
+\begin{DoxyReturn}{Returns}
+Emissive color (RGBA). 
+\end{DoxyReturn}
+\Hypertarget{classMaterial_ac65754d70c261b6065087fe3ce828872}\label{classMaterial_ac65754d70c261b6065087fe3ce828872} 
+\index{Material@{Material}!getShininess@{getShininess}}
+\index{getShininess@{getShininess}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{getShininess()}{getShininess()}}
+{\footnotesize\ttfamily float Material\+::get\+Shininess (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the shininess factor of the material. 
+
+\begin{DoxyReturn}{Returns}
+Shininess factor for specular highlights. 
+\end{DoxyReturn}
+\Hypertarget{classMaterial_a24321951c4ff9131996c4f04acdb6112}\label{classMaterial_a24321951c4ff9131996c4f04acdb6112} 
+\index{Material@{Material}!getSpecular@{getSpecular}}
+\index{getSpecular@{getSpecular}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{getSpecular()}{getSpecular()}}
+{\footnotesize\ttfamily glm\+::vec4 Material\+::get\+Specular (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the specular color of the material. 
+
+\begin{DoxyReturn}{Returns}
+Specular color (RGBA). 
+\end{DoxyReturn}
+\Hypertarget{classMaterial_a7af1e93c438738bc9a9912917808dd05}\label{classMaterial_a7af1e93c438738bc9a9912917808dd05} 
+\index{Material@{Material}!getTexture@{getTexture}}
+\index{getTexture@{getTexture}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{getTexture()}{getTexture()}}
+{\footnotesize\ttfamily std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classTexture}{Texture}} $>$ Material\+::get\+Texture (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the texture of the material. 
+
+\begin{DoxyReturn}{Returns}
+Shared pointer to the texture. 
+\end{DoxyReturn}
+\Hypertarget{classMaterial_a24b7ebf7ebf1236fc96adabade4d014e}\label{classMaterial_a24b7ebf7ebf1236fc96adabade4d014e} 
+\index{Material@{Material}!setAlpha@{setAlpha}}
+\index{setAlpha@{setAlpha}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{setAlpha()}{setAlpha()}}
+{\footnotesize\ttfamily void Material\+::set\+Alpha (\begin{DoxyParamCaption}\item[{float}]{alpha }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the alpha value (transparency) of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em alpha} & Alpha value for transparency. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classMaterial_a6378c6c5b276abc1ade582cd51f817f4}\label{classMaterial_a6378c6c5b276abc1ade582cd51f817f4} 
+\index{Material@{Material}!setAmbient@{setAmbient}}
+\index{setAmbient@{setAmbient}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{setAmbient()}{setAmbient()}}
+{\footnotesize\ttfamily void Material\+::set\+Ambient (\begin{DoxyParamCaption}\item[{const glm\+::vec4 \&}]{ambient }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the ambient color of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ambient} & Ambient color (RGBA). \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classMaterial_a1e2f331f2ee9a16dd493780ba07bd14d}\label{classMaterial_a1e2f331f2ee9a16dd493780ba07bd14d} 
+\index{Material@{Material}!setDiffuse@{setDiffuse}}
+\index{setDiffuse@{setDiffuse}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{setDiffuse()}{setDiffuse()}}
+{\footnotesize\ttfamily void Material\+::set\+Diffuse (\begin{DoxyParamCaption}\item[{const glm\+::vec4 \&}]{diffuse }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the diffuse color of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em diffuse} & Diffuse color (RGBA). \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classMaterial_a9bae5ba626e2311fe89c7b8ee77cc4e8}\label{classMaterial_a9bae5ba626e2311fe89c7b8ee77cc4e8} 
+\index{Material@{Material}!setEmission@{setEmission}}
+\index{setEmission@{setEmission}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{setEmission()}{setEmission()}}
+{\footnotesize\ttfamily void Material\+::set\+Emission (\begin{DoxyParamCaption}\item[{const glm\+::vec4 \&}]{emission }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the emissive color of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em emission} & Emissive color (RGBA). \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classMaterial_a329d0ae8403956a71b1d45b3284f7dd7}\label{classMaterial_a329d0ae8403956a71b1d45b3284f7dd7} 
+\index{Material@{Material}!setShininess@{setShininess}}
+\index{setShininess@{setShininess}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{setShininess()}{setShininess()}}
+{\footnotesize\ttfamily void Material\+::set\+Shininess (\begin{DoxyParamCaption}\item[{float}]{shininess }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the shininess factor of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em shininess} & Shininess factor for specular highlights. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classMaterial_a46d384caa1b8cc33ffbac81083fafb1a}\label{classMaterial_a46d384caa1b8cc33ffbac81083fafb1a} 
+\index{Material@{Material}!setSpecular@{setSpecular}}
+\index{setSpecular@{setSpecular}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{setSpecular()}{setSpecular()}}
+{\footnotesize\ttfamily void Material\+::set\+Specular (\begin{DoxyParamCaption}\item[{const glm\+::vec4 \&}]{specular }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the specular color of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em specular} & Specular color (RGBA). \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classMaterial_ade89a3e122338f73aff566e2ad64041f}\label{classMaterial_ade89a3e122338f73aff566e2ad64041f} 
+\index{Material@{Material}!setTexture@{setTexture}}
+\index{setTexture@{setTexture}!Material@{Material}}
+\doxysubsubsection{\texorpdfstring{setTexture()}{setTexture()}}
+{\footnotesize\ttfamily void Material\+::set\+Texture (\begin{DoxyParamCaption}\item[{std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classTexture}{Texture}} $>$}]{texture }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the texture of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em texture} & Shared pointer to the texture. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/include/\mbox{\hyperlink{material_8h}{material.\+h}}\item 
+engine/src/material.\+cpp\end{DoxyCompactItemize}

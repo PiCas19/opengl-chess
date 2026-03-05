@@ -1,0 +1,35 @@
+\doxysection{ovo\+\_\+reader.\+h}
+\hypertarget{ovo__reader_8h_source}{}\label{ovo__reader_8h_source}\index{engine/include/ovo\_reader.h@{engine/include/ovo\_reader.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_node}{Node}};}
+\DoxyCodeLine{00008\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_material}{Material}};}
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_vertex}{Vertex}};}
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_texture}{Texture}};}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \textcolor{keyword}{class\ }OvoReader\ \{}
+\DoxyCodeLine{00013\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00014\ \ \ \ OvoReader();}
+\DoxyCodeLine{00015\ \ \ \ \string~OvoReader();}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \ \ \ std::unique\_ptr<Node>\ readFile(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ path);}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00020\ \ \ \ std::unique\_ptr<Node>\ recursiveLoad(FILE*\ dat);}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \ \ \ std::map<std::string,\ std::shared\_ptr<Material>>\ materials;}
+\DoxyCodeLine{00023\ \ \ \ std::vector<Vertex*>\ tempVertices;}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \ \ \ std::string\ getSeparator();}
+\DoxyCodeLine{00026\ \ \ \ std::string\ getTexturesPath();}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \ \ \ std::string\ \_path;}
+\DoxyCodeLine{00029\ \};}
+
+\end{DoxyCode}

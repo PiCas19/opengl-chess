@@ -1,0 +1,85 @@
+\doxysection{free\+\_\+camera.\+h}
+\hypertarget{free__camera_8h_source}{}\label{free__camera_8h_source}\index{client/include/free\_camera.h@{client/include/free\_camera.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_camera}{Camera}};}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_free_camera_ac6126457c4291cf5b6749fa56a1ab321}{FreeCamera}}\ \{}
+\DoxyCodeLine{00017\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00031\ \ \ \ \mbox{\hyperlink{class_free_camera_ac6126457c4291cf5b6749fa56a1ab321}{FreeCamera}}(\textcolor{keyword}{const}\ glm::vec3\&\ startPos,}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ glm::vec3\&\ startFront,}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ glm::vec3\&\ up,}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ glm::vec3\&\ minBound,}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ glm::vec3\&\ maxBound,}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ startYaw,}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ startPitch,}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ moveSpeed,}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ sensitivity);}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00046\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_free_camera_a8706397e002087596fd465451cc0af2d}{setCamera}}(\mbox{\hyperlink{class_camera}{Camera}}*\ cam);}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00051\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_free_camera_a1467dc8ce3af0208f4913158f37abce8}{applyToCamera}}();}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ \ \ \ \textcolor{comment}{//\ Movement\ methods}}
+\DoxyCodeLine{00054\ \ \ \ \textcolor{keywordtype}{void}\ moveForward(\textcolor{keywordtype}{float}\ delta);}
+\DoxyCodeLine{00055\ \ \ \ \textcolor{keywordtype}{void}\ moveBackward(\textcolor{keywordtype}{float}\ delta);}
+\DoxyCodeLine{00056\ \ \ \ \textcolor{keywordtype}{void}\ moveLeft(\textcolor{keywordtype}{float}\ delta);}
+\DoxyCodeLine{00057\ \ \ \ \textcolor{keywordtype}{void}\ moveRight(\textcolor{keywordtype}{float}\ delta);}
+\DoxyCodeLine{00058\ \ \ \ \textcolor{keywordtype}{void}\ moveUp(\textcolor{keywordtype}{float}\ delta);}
+\DoxyCodeLine{00059\ \ \ \ \textcolor{keywordtype}{void}\ moveDown(\textcolor{keywordtype}{float}\ delta);}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00066\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_free_camera_a691aa4d47274bad65efd56525eb310ef}{updateMovementSpeed}}(\textcolor{keywordtype}{float}\ delta);}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00073\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_free_camera_ae5f5927b638c13d34229f976563bd4f5}{updateRotationSpeed}}(\textcolor{keywordtype}{float}\ delta);}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00075\ \ \ \ \textcolor{comment}{//\ Rotation\ methods}}
+\DoxyCodeLine{00076\ \ \ \ \textcolor{keywordtype}{void}\ rotateYaw(\textcolor{keywordtype}{float}\ delta);}
+\DoxyCodeLine{00077\ \ \ \ \textcolor{keywordtype}{void}\ rotatePitch(\textcolor{keywordtype}{float}\ delta);}
+\DoxyCodeLine{00078\ }
+\DoxyCodeLine{00084\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_free_camera_a8db0d79a83590165953f7c4a390aa124}{setMoveSpeed}}(\textcolor{keywordtype}{float}\ speed);}
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00091\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_free_camera_ad952726fc198c638ea8c92b0ca769567}{setSensitivity}}(\textcolor{keywordtype}{float}\ sens);}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00098\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_free_camera_acd44df0d5dcdf5dc4d9d38b632d39d68}{getMoveSpeed}}();}
+\DoxyCodeLine{00099\ }
+\DoxyCodeLine{00105\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_free_camera_aaf7d6923d39f837e1d4f787e52360d87}{getSensitivity}}();}
+\DoxyCodeLine{00106\ }
+\DoxyCodeLine{00107\ \ \ \ \textcolor{comment}{//\ Getters\ for\ camera\ state}}
+\DoxyCodeLine{00108\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keyword}{const}\ glm::vec3\&\ getPosition()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ cameraPos;\ \}}
+\DoxyCodeLine{00109\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keyword}{const}\ glm::vec3\&\ getFront()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ cameraFront;\ \}}
+\DoxyCodeLine{00110\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keyword}{const}\ glm::vec3\&\ getUp()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ cameraUp;\ \}}
+\DoxyCodeLine{00111\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{float}\ getYaw()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ yaw;\ \}}
+\DoxyCodeLine{00112\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{float}\ getPitch()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ pitch;\ \}}
+\DoxyCodeLine{00113\ }
+\DoxyCodeLine{00119\ \ \ \ glm::mat4\ \mbox{\hyperlink{class_free_camera_a7340a25f73519f7dce3bfd864f6b903f}{getViewMatrix}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00120\ }
+\DoxyCodeLine{00124\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_free_camera_a652b8e82c1d4ec34f13f623da317444e}{printInfo}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00126\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00130\ \ \ \ \textcolor{keywordtype}{void}\ updateCameraVectors();}
+\DoxyCodeLine{00131\ }
+\DoxyCodeLine{00135\ \ \ \ \textcolor{keywordtype}{void}\ clampPosition();}
+\DoxyCodeLine{00136\ }
+\DoxyCodeLine{00137\ \ \ \ glm::vec3\ cameraPos;\ \ \ }
+\DoxyCodeLine{00138\ \ \ \ glm::vec3\ cameraFront;\ }
+\DoxyCodeLine{00139\ \ \ \ glm::vec3\ cameraUp;\ \ \ \ }
+\DoxyCodeLine{00140\ \ \ \ glm::vec3\ cameraRight;\ }
+\DoxyCodeLine{00141\ }
+\DoxyCodeLine{00142\ \ \ \ glm::vec3\ minBound;\ }
+\DoxyCodeLine{00143\ \ \ \ glm::vec3\ maxBound;\ }
+\DoxyCodeLine{00144\ }
+\DoxyCodeLine{00145\ \ \ \ \textcolor{keywordtype}{float}\ yaw;\ \ \ }
+\DoxyCodeLine{00146\ \ \ \ \textcolor{keywordtype}{float}\ pitch;\ }
+\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00148\ \ \ \ \textcolor{keywordtype}{float}\ moveSpeed;\ \ \ }
+\DoxyCodeLine{00149\ \ \ \ \textcolor{keywordtype}{float}\ sensitivity;\ }
+\DoxyCodeLine{00150\ }
+\DoxyCodeLine{00151\ \ \ \ \mbox{\hyperlink{class_camera}{Camera}}*\ camera;\ }
+\DoxyCodeLine{00152\ \};}
+
+\end{DoxyCode}

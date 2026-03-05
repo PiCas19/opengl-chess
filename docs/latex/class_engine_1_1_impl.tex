@@ -1,0 +1,117 @@
+\doxysection{Engine\+::Impl Class Reference}
+\hypertarget{class_engine_1_1_impl}{}\label{class_engine_1_1_impl}\index{Engine::Impl@{Engine::Impl}}
+
+
+Collaboration diagram for Engine\+::Impl\+:
+% FIG 0
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_engine_1_1_impl_1_1_text_info}{Text\+Info}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_engine_1_1_impl_a6f0dc11613d19ec7cced10b5605cad30}\label{class_engine_1_1_impl_a6f0dc11613d19ec7cced10b5605cad30} 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} {\bfseries ensure\+Root} ()
+\item 
+\Hypertarget{class_engine_1_1_impl_a269f54fe2ed379e1365a3c0b4fb28d31}\label{class_engine_1_1_impl_a269f54fe2ed379e1365a3c0b4fb28d31} 
+\mbox{\hyperlink{class_camera}{Camera}} \texorpdfstring{$\ast$}{*} {\bfseries get\+Active\+Camera} ()
+\item 
+\Hypertarget{class_engine_1_1_impl_a68aa8069ac4e37dae622d039b7487c5a}\label{class_engine_1_1_impl_a68aa8069ac4e37dae622d039b7487c5a} 
+void {\bfseries render} ()
+\item 
+\Hypertarget{class_engine_1_1_impl_aeb67b88f5c3ead9398159db2424d7f20}\label{class_engine_1_1_impl_aeb67b88f5c3ead9398159db2424d7f20} 
+void {\bfseries render\+Texts} ()
+\item 
+\Hypertarget{class_engine_1_1_impl_ad6b45e5b14089d6a5a87c1074b48d0f9}\label{class_engine_1_1_impl_ad6b45e5b14089d6a5a87c1074b48d0f9} 
+void {\bfseries render\+Frame} ()
+\item 
+\Hypertarget{class_engine_1_1_impl_a5ec4b63b53699552b32dec55b731fdb7}\label{class_engine_1_1_impl_a5ec4b63b53699552b32dec55b731fdb7} 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} {\bfseries get\+Object\+By\+Id} (int id)
+\item 
+\Hypertarget{class_engine_1_1_impl_ad1936d95161421b2fae449bc57140d9e}\label{class_engine_1_1_impl_ad1936d95161421b2fae449bc57140d9e} 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} {\bfseries get\+Object\+By\+Name} (const std\+::string \&name)
+\item 
+\Hypertarget{class_engine_1_1_impl_a7164c50fbdf74e051c89a09976ab519f}\label{class_engine_1_1_impl_a7164c50fbdf74e051c89a09976ab519f} 
+std\+::vector$<$ \mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries get\+Objects\+By\+Name\+Containing} (const std\+::string \&name)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_engine_1_1_impl_a9e204729d34bc7b5ddfeca68667ecdef}\label{class_engine_1_1_impl_a9e204729d34bc7b5ddfeca68667ecdef} 
+bool {\bfseries initialized} = false
+\item 
+\Hypertarget{class_engine_1_1_impl_a69cc0609e47e0eba0b05f4261158d5b4}\label{class_engine_1_1_impl_a69cc0609e47e0eba0b05f4261158d5b4} 
+int {\bfseries window\+Id} = 0
+\item 
+\Hypertarget{class_engine_1_1_impl_ab2cefd8a427ea9843b4e9da08557363d}\label{class_engine_1_1_impl_ab2cefd8a427ea9843b4e9da08557363d} 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_node}{Node}} $>$ {\bfseries scene\+Root}
+\item 
+\Hypertarget{class_engine_1_1_impl_aa707fc3e121976169c6c8118549aec89}\label{class_engine_1_1_impl_aa707fc3e121976169c6c8118549aec89} 
+std\+::vector$<$ \mbox{\hyperlink{class_camera}{Camera}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries cameras}
+\item 
+\Hypertarget{class_engine_1_1_impl_a83ef92fb88f2e31ee3c73052c9544030}\label{class_engine_1_1_impl_a83ef92fb88f2e31ee3c73052c9544030} 
+int {\bfseries active\+Camera\+Index} = 0
+\item 
+\Hypertarget{class_engine_1_1_impl_a873b079f83c694cdb5492575fdce7781}\label{class_engine_1_1_impl_a873b079f83c694cdb5492575fdce7781} 
+\begin{tabbing}
+xx\=xx\=xx\=xx\=xx\=xx\=xx\=xx\=xx\=\kill
+struct \{\\
+\>float {\bfseries r} = 0.0f\\
+\>float {\bfseries g} = 0.0f\\
+\>float {\bfseries b} = 0.0f\\
+\>float {\bfseries a} = 1.0f\\
+\} {\bfseries backgroundColor}\\
+
+\end{tabbing}\item 
+\Hypertarget{class_engine_1_1_impl_ae6ce29b352b0cb9190567d4b6ad45653}\label{class_engine_1_1_impl_ae6ce29b352b0cb9190567d4b6ad45653} 
+glm\+::mat4 {\bfseries perspective} \{ 1.\+0f \}
+\item 
+\Hypertarget{class_engine_1_1_impl_aa0a6abb5ed9331ebee1c0db774586f20}\label{class_engine_1_1_impl_aa0a6abb5ed9331ebee1c0db774586f20} 
+glm\+::mat4 {\bfseries ortho} \{ 1.\+0f \}
+\item 
+\Hypertarget{class_engine_1_1_impl_a82b6ca720ec451af51606f3116e6b0ea}\label{class_engine_1_1_impl_a82b6ca720ec451af51606f3116e6b0ea} 
+\mbox{\hyperlink{class_engine_aa7ab8b342f7e2a267e4dcf5fa32ae486}{Mouse\+Callback}} {\bfseries mouse\+Callback} = nullptr
+\item 
+\Hypertarget{class_engine_1_1_impl_a5d2c0afc2177fec26e09f5eefdeff925}\label{class_engine_1_1_impl_a5d2c0afc2177fec26e09f5eefdeff925} 
+\mbox{\hyperlink{class_engine_a8dd294c28b28a34effdee19ff816e2d6}{Key\+Callback}} {\bfseries key\+Callback} = nullptr
+\item 
+\Hypertarget{class_engine_1_1_impl_a3ab1b68c489897586e577ffe53d6dced}\label{class_engine_1_1_impl_a3ab1b68c489897586e577ffe53d6dced} 
+\mbox{\hyperlink{class_engine_ac8c47ee40a3cada9d365e39d91635a24}{Resize\+Callback}} {\bfseries resize\+Callback} = nullptr
+\item 
+\Hypertarget{class_engine_1_1_impl_a987f3add1ebf43622fa02bd4802858be}\label{class_engine_1_1_impl_a987f3add1ebf43622fa02bd4802858be} 
+\mbox{\hyperlink{class_engine_ada533925b0b2d5f1051ac7988afbf1dc}{Idle\+Callback}} {\bfseries idle\+Callback} = nullptr
+\item 
+\Hypertarget{class_engine_1_1_impl_ab6ac9fb961672ccb700fdb02d65c1356}\label{class_engine_1_1_impl_ab6ac9fb961672ccb700fdb02d65c1356} 
+\mbox{\hyperlink{class_engine_ae63c34fe7bdd52a78acf087cd44a2a7f}{Display\+Callback}} {\bfseries display\+Callback} = nullptr
+\item 
+\Hypertarget{class_engine_1_1_impl_ae257ef9945744f9af745c6e7ee301900}\label{class_engine_1_1_impl_ae257ef9945744f9af745c6e7ee301900} 
+\mbox{\hyperlink{class_list}{List}} {\bfseries render\+List}
+\item 
+\Hypertarget{class_engine_1_1_impl_ac9b1be0fc38b45a50af67c6d0b3175f3}\label{class_engine_1_1_impl_ac9b1be0fc38b45a50af67c6d0b3175f3} 
+\mbox{\hyperlink{class_ovo_reader}{Ovo\+Reader}} {\bfseries reader}
+\item 
+\Hypertarget{class_engine_1_1_impl_a8a6f44fb1131f7c50b9ff0eacecd4b55}\label{class_engine_1_1_impl_a8a6f44fb1131f7c50b9ff0eacecd4b55} 
+bool {\bfseries picking\+Mode} = false
+\item 
+\Hypertarget{class_engine_1_1_impl_af008ad602df1784b8027c11ee9ff5f3c}\label{class_engine_1_1_impl_af008ad602df1784b8027c11ee9ff5f3c} 
+double {\bfseries last\+Time} = 0.\+0
+\item 
+\Hypertarget{class_engine_1_1_impl_afaa689ad6b3a7b868a01e5b39ae55a26}\label{class_engine_1_1_impl_afaa689ad6b3a7b868a01e5b39ae55a26} 
+int {\bfseries frame\+Count} = 0
+\item 
+\Hypertarget{class_engine_1_1_impl_abd5a97fcbc6f24d2837dff88e98feefd}\label{class_engine_1_1_impl_abd5a97fcbc6f24d2837dff88e98feefd} 
+float {\bfseries fps} = 0.\+0f
+\item 
+\Hypertarget{class_engine_1_1_impl_a25ef87d53614a7e96cbd47fe7e898526}\label{class_engine_1_1_impl_a25ef87d53614a7e96cbd47fe7e898526} 
+int {\bfseries next\+Text\+Id} = 1
+\item 
+\Hypertarget{class_engine_1_1_impl_a424cfa6401cea862e8e31bbde6de2f9a}\label{class_engine_1_1_impl_a424cfa6401cea862e8e31bbde6de2f9a} 
+std\+::vector$<$ \mbox{\hyperlink{struct_engine_1_1_impl_1_1_text_info}{Text\+Info}} $>$ {\bfseries texts\+To\+Render}
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+engine/src/engine.\+cpp\end{DoxyCompactItemize}

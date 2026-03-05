@@ -1,0 +1,707 @@
+\doxysection{Engine Class Reference}
+\hypertarget{classEngine}{}\label{classEngine}\index{Engine@{Engine}}
+
+
+The central class managing the game engine lifecycle and components.  
+
+
+
+
+{\ttfamily \#include $<$engine.\+h$>$}
+
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classEngine_1_1Impl}{Impl}}
+\begin{DoxyCompactList}\small\item\em Private implementation of the \doxylink{classEngine}{Engine} class (PIMPL idiom) \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Types}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classEngine_a0e6f229285c81f82e0111eef10758b16}\label{classEngine_a0e6f229285c81f82e0111eef10758b16} 
+enum class \mbox{\hyperlink{classEngine_a0e6f229285c81f82e0111eef10758b16}{Mouse\+Button}} \{ {\bfseries Left}
+, {\bfseries Right}
+, {\bfseries Middle}
+ \}
+\begin{DoxyCompactList}\small\item\em Enum representing mouse buttons. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_a66dcd1cf08e61de878504acc263ecb70}\label{classEngine_a66dcd1cf08e61de878504acc263ecb70} 
+enum class \mbox{\hyperlink{classEngine_a66dcd1cf08e61de878504acc263ecb70}{Key\+Code}} \{ \newline
+{\bfseries None} = 0
+, {\bfseries Esc} = 27
+, {\bfseries Enter} = 13
+, {\bfseries Space} = 32
+, \newline
+{\bfseries Arrow\+Up} = 256
+, {\bfseries Arrow\+Down} = 257
+, {\bfseries Arrow\+Left} = 258
+, {\bfseries Arrow\+Right} = 259
+ \}
+\begin{DoxyCompactList}\small\item\em Enum representing keyboard keys. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_aa7ab8b342f7e2a267e4dcf5fa32ae486}\label{classEngine_aa7ab8b342f7e2a267e4dcf5fa32ae486} 
+using {\bfseries Mouse\+Callback} = std\+::function$<$ void(\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*}selected, \mbox{\hyperlink{classEngine_a0e6f229285c81f82e0111eef10758b16}{Mouse\+Button}} button, bool pressed)$>$
+\item 
+\Hypertarget{classEngine_a8dd294c28b28a34effdee19ff816e2d6}\label{classEngine_a8dd294c28b28a34effdee19ff816e2d6} 
+using {\bfseries Key\+Callback} = std\+::function$<$ void(\mbox{\hyperlink{classEngine_a66dcd1cf08e61de878504acc263ecb70}{Key\+Code}} key, char raw\+Char)$>$
+\item 
+\Hypertarget{classEngine_ac8c47ee40a3cada9d365e39d91635a24}\label{classEngine_ac8c47ee40a3cada9d365e39d91635a24} 
+using {\bfseries Resize\+Callback} = std\+::function$<$ void(int width, int height)$>$
+\item 
+\Hypertarget{classEngine_ada533925b0b2d5f1051ac7988afbf1dc}\label{classEngine_ada533925b0b2d5f1051ac7988afbf1dc} 
+using {\bfseries Idle\+Callback} = std\+::function$<$ void()$>$
+\item 
+\Hypertarget{classEngine_ae63c34fe7bdd52a78acf087cd44a2a7f}\label{classEngine_ae63c34fe7bdd52a78acf087cd44a2a7f} 
+using {\bfseries Display\+Callback} = std\+::function$<$ void()$>$
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classEngine_a8ef7030a089ecb30bbfcb9e43094717a}\label{classEngine_a8ef7030a089ecb30bbfcb9e43094717a} 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Engine} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor for the \doxylink{classEngine}{Engine} class. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_ab9ee0ddff1237cf61eb482bfce9ab480}\label{classEngine_ab9ee0ddff1237cf61eb482bfce9ab480} 
+{\bfseries Engine} (const \mbox{\hyperlink{classEngine}{Engine}} \&)=delete
+\item 
+\Hypertarget{classEngine_ae651c399436c108244d2b88f9c7531c1}\label{classEngine_ae651c399436c108244d2b88f9c7531c1} 
+\mbox{\hyperlink{classEngine}{Engine}} \& {\bfseries operator=} (const \mbox{\hyperlink{classEngine}{Engine}} \&)=delete
+\item 
+bool \mbox{\hyperlink{classEngine_a7edfc6f46f7cd415fd25326a557ddfdc}{initialize}} (const char \texorpdfstring{$\ast$}{*}window\+Title, int window\+Width, int window\+Height)
+\begin{DoxyCompactList}\small\item\em Initializes the engine and creates the application window. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_a4bbccf668c46064559c99a999f7b9932}{shutdown}} ()
+\begin{DoxyCompactList}\small\item\em Shuts down the engine and releases all resources. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_a1a210cf30d6bd330b3649439ecd6d6cc}{run}} ()
+\begin{DoxyCompactList}\small\item\em Starts the main application loop. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_ad2ff110d5a86c1cd60b541d65915ac48}{update}} ()
+\begin{DoxyCompactList}\small\item\em Updates the engine state (e.\+g., input, scene graph). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classEngine_a9337a6211b25f57b0d9dabc11c28a033}{load\+Scene}} (const std\+::string \&filepath)
+\begin{DoxyCompactList}\small\item\em Loads a scene from a file. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classEngine_aca34cbb5a843a4b64364f9141cdbb228}{add\+Node}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classNode}{Node}} $>$ node)
+\begin{DoxyCompactList}\small\item\em Adds a new node to the scene graph. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classEngine_aeecfd92d8df78268af0e2fa7527a3ca2}{add\+Node}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classNode}{Node}} $>$ node, int parent\+Id)
+\begin{DoxyCompactList}\small\item\em Adds a new node as a child of a specific parent by ID. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classEngine_a6a6729d249a1ad2d912702834916bb76}{add\+Node}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classNode}{Node}} $>$ node, const std\+::string \&parent\+Name)
+\begin{DoxyCompactList}\small\item\em Adds a new node as a child of a specific parent by name. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classEngine_a9893f02b32944f2dbfa7128d28f31c0e}{remove\+Node}} (int id)
+\begin{DoxyCompactList}\small\item\em Removes a node from the scene graph by ID. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_ad74209dbe983c030a6402a97734bd88b}{set\+Active\+Camera}} (int index)
+\begin{DoxyCompactList}\small\item\em Sets the active camera by index. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classEngine_ad708e8fb00cfc5b0f8843c4005d24072}{set\+Next\+Camera}} ()
+\begin{DoxyCompactList}\small\item\em Cycles to the next camera and sets it as active. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classCamera}{Camera}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classEngine_a04a1b04bdcad3e4da8ced85d636bae70}{get\+Cameras}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves all cameras in the scene. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_a815d6c2e6a1d1da008e8a98de7327dc0}{set\+Mouse\+Callback}} (Mouse\+Callback callback)
+\begin{DoxyCompactList}\small\item\em Sets the callback for mouse input events. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_ab6f99af8c0c5265ca583c6174f30f9d5}{set\+Key\+Callback}} (Key\+Callback callback)
+\begin{DoxyCompactList}\small\item\em Sets the callback for keyboard input events. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_a8f207821bf6ba312608f57ac804de6c3}{set\+Resize\+Callback}} (Resize\+Callback callback)
+\begin{DoxyCompactList}\small\item\em Sets the callback for window resize events. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_adc07ed1508496e760800372d033eecd3}{set\+Idle\+Callback}} (Idle\+Callback callback)
+\begin{DoxyCompactList}\small\item\em Sets the idle callback, which is called when the engine is idle. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_af9fbbc5dac5c83ccb24160874f5f2637}{set\+Display\+Callback}} (Display\+Callback callback)
+\begin{DoxyCompactList}\small\item\em Sets the callback for rendering display events. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_a54ba46aa434445c82353c6c28b04e4cf}{set\+Background\+Color}} (const glm\+::vec3 \&color)
+\begin{DoxyCompactList}\small\item\em Sets the background color of the rendering context. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classEngine_a6a1113f24420fc2dc62858b0fc1cd498}{add\+Text}} (const std\+::string \&text, const glm\+::vec2 \&position, const glm\+::vec3 \&color, float scale=1.\+0f)
+\begin{DoxyCompactList}\small\item\em Adds text to the screen. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_abe3b3693fa043a32d580fe93606dd854}{update\+Text}} (int text\+Id, const std\+::string \&new\+Text)
+\begin{DoxyCompactList}\small\item\em Updates the content of an existing text object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_a2996412ace7db7212ed0f5cad4e0b11a}{update\+Text\+Position}} (int text\+Id, glm\+::vec2 new\+Pos)
+\begin{DoxyCompactList}\small\item\em Updates the position of an existing text object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_a45883ba66bb6b952abb87929de6ea5b2}{print\+Scene\+Graph}} ()
+\begin{DoxyCompactList}\small\item\em Prints the current scene graph structure to the console. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classEngine_a1c4eac23898981c51b9c46c0bb62616e}{get\+FPS}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the current frames per second (FPS) of the engine. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classCamera}{Camera}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classEngine_a26e2f24ad2b7811da16d9f4bf0ba792e}{get\+Active\+Camera}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the currently active camera. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classEngine_acb7f4b9e9ec812bd9637abaac889e0d0}{get\+Object\+By\+Id}} (int id) const
+\begin{DoxyCompactList}\small\item\em Retrieves an object in the scene by its ID. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classEngine_a20e41e367641f41efc2a3bd23141ffa3}{get\+Object\+By\+Name}} (const std\+::string \&name) const
+\begin{DoxyCompactList}\small\item\em Retrieves an object in the scene by its name. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classEngine_afe99638b261a11bac9368345b725bf85}{get\+Objects\+By\+Name\+Containing}} (const std\+::string \&name) const
+\begin{DoxyCompactList}\small\item\em Retrieves all objects in the scene whose names contain a specific substring. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classEngine}{Engine}} \& \mbox{\hyperlink{classEngine_a4fbdd2df29e30dd08de3c285cee8c128}{get\+Instance}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the singleton instance of the \doxylink{classEngine}{Engine}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classEngine_a8c98683b0a3aa28d8ab72a8bcd0d52f2}\label{classEngine_a8c98683b0a3aa28d8ab72a8bcd0d52f2} 
+{\bfseries Engine} ()
+\begin{DoxyCompactList}\small\item\em Protected constructor to enforce the singleton pattern. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The central class managing the game engine lifecycle and components. 
+
+The \doxylink{classEngine}{Engine} class is implemented as a singleton and provides functionality to manage the scene graph, cameras, input callbacks, and rendering.
+
+\begin{DoxyAuthor}{Authors}
+Luca Del Curto, Mattia Christen, Pierpaolo Casati 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classEngine_aca34cbb5a843a4b64364f9141cdbb228}\label{classEngine_aca34cbb5a843a4b64364f9141cdbb228} 
+\index{Engine@{Engine}!addNode@{addNode}}
+\index{addNode@{addNode}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{addNode()}{addNode()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} Engine\+::add\+Node (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classNode}{Node}} $>$}]{node }\end{DoxyParamCaption})}
+
+
+
+Adds a new node to the scene graph. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em node} & The unique pointer to the node to add. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the added node.
+\end{DoxyReturn}
+Adds a node to the scene graph as a child of the root node. 
+\begin{DoxyParams}{Parameters}
+{\em node} & The node to be added. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the newly added node. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a6a6729d249a1ad2d912702834916bb76}\label{classEngine_a6a6729d249a1ad2d912702834916bb76} 
+\index{Engine@{Engine}!addNode@{addNode}}
+\index{addNode@{addNode}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{addNode()}{addNode()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} Engine\+::add\+Node (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classNode}{Node}} $>$}]{node,  }\item[{const std\+::string \&}]{parent\+Name }\end{DoxyParamCaption})}
+
+
+
+Adds a new node as a child of a specific parent by name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em node} & The unique pointer to the node to add. \\
+\hline
+{\em parent\+Name} & The name of the parent node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the added node.
+\end{DoxyReturn}
+Adds a node to the scene graph as a child of a specified parent node by name. 
+\begin{DoxyParams}{Parameters}
+{\em node} & The node to be added. \\
+\hline
+{\em parent\+Name} & The name of the parent node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the newly added node. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_aeecfd92d8df78268af0e2fa7527a3ca2}\label{classEngine_aeecfd92d8df78268af0e2fa7527a3ca2} 
+\index{Engine@{Engine}!addNode@{addNode}}
+\index{addNode@{addNode}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{addNode()}{addNode()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} Engine\+::add\+Node (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classNode}{Node}} $>$}]{node,  }\item[{int}]{parent\+Id }\end{DoxyParamCaption})}
+
+
+
+Adds a new node as a child of a specific parent by ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em node} & The unique pointer to the node to add. \\
+\hline
+{\em parent\+Id} & The ID of the parent node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the added node.
+\end{DoxyReturn}
+Adds a node to the scene graph as a child of a specified parent node by ID. 
+\begin{DoxyParams}{Parameters}
+{\em node} & The node to be added. \\
+\hline
+{\em parent\+Id} & The ID of the parent node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the newly added node. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a6a1113f24420fc2dc62858b0fc1cd498}\label{classEngine_a6a1113f24420fc2dc62858b0fc1cd498} 
+\index{Engine@{Engine}!addText@{addText}}
+\index{addText@{addText}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{addText()}{addText()}}
+{\footnotesize\ttfamily int Engine\+::add\+Text (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{text,  }\item[{const glm\+::vec2 \&}]{position,  }\item[{const glm\+::vec3 \&}]{color,  }\item[{float}]{scale = {\ttfamily 1.0f} }\end{DoxyParamCaption})}
+
+
+
+Adds text to the screen. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em text} & The text to display. \\
+\hline
+{\em position} & The position of the text on the screen. \\
+\hline
+{\em color} & The color of the text. \\
+\hline
+{\em scale} & The scale of the text (default is 1.\+0). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+An ID for the text object. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a26e2f24ad2b7811da16d9f4bf0ba792e}\label{classEngine_a26e2f24ad2b7811da16d9f4bf0ba792e} 
+\index{Engine@{Engine}!getActiveCamera@{getActiveCamera}}
+\index{getActiveCamera@{getActiveCamera}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{getActiveCamera()}{getActiveCamera()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classCamera}{Camera}} \texorpdfstring{$\ast$}{*} Engine\+::get\+Active\+Camera (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retrieves the currently active camera. 
+
+\begin{DoxyReturn}{Returns}
+A pointer to the active \doxylink{classCamera}{Camera} object. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a04a1b04bdcad3e4da8ced85d636bae70}\label{classEngine_a04a1b04bdcad3e4da8ced85d636bae70} 
+\index{Engine@{Engine}!getCameras@{getCameras}}
+\index{getCameras@{getCameras}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{getCameras()}{getCameras()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classCamera}{Camera}} \texorpdfstring{$\ast$}{*} $>$ Engine\+::get\+Cameras (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Retrieves all cameras in the scene. 
+
+\begin{DoxyReturn}{Returns}
+A vector of pointers to the cameras.
+\end{DoxyReturn}
+Retrieves the list of cameras in the scene. \begin{DoxyReturn}{Returns}
+A vector of pointers to \doxylink{classCamera}{Camera} objects. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a1c4eac23898981c51b9c46c0bb62616e}\label{classEngine_a1c4eac23898981c51b9c46c0bb62616e} 
+\index{Engine@{Engine}!getFPS@{getFPS}}
+\index{getFPS@{getFPS}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{getFPS()}{getFPS()}}
+{\footnotesize\ttfamily float Engine\+::get\+FPS (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retrieves the current frames per second (FPS) of the engine. 
+
+\begin{DoxyReturn}{Returns}
+The FPS as a floating-\/point value.
+\end{DoxyReturn}
+Retrieves the current frames per second (FPS). \begin{DoxyReturn}{Returns}
+The current FPS value. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a4fbdd2df29e30dd08de3c285cee8c128}\label{classEngine_a4fbdd2df29e30dd08de3c285cee8c128} 
+\index{Engine@{Engine}!getInstance@{getInstance}}
+\index{getInstance@{getInstance}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{getInstance()}{getInstance()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classEngine}{Engine}} \& Engine\+::get\+Instance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Retrieves the singleton instance of the \doxylink{classEngine}{Engine}. 
+
+Gets the singleton instance of the \doxylink{classEngine}{Engine}.
+
+\begin{DoxyReturn}{Returns}
+A reference to the \doxylink{classEngine}{Engine} instance.
+
+Reference to the \doxylink{classEngine}{Engine} instance 
+\end{DoxyReturn}
+\Hypertarget{classEngine_acb7f4b9e9ec812bd9637abaac889e0d0}\label{classEngine_acb7f4b9e9ec812bd9637abaac889e0d0} 
+\index{Engine@{Engine}!getObjectById@{getObjectById}}
+\index{getObjectById@{getObjectById}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{getObjectById()}{getObjectById()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} Engine\+::get\+Object\+By\+Id (\begin{DoxyParamCaption}\item[{int}]{id }\end{DoxyParamCaption}) const}
+
+
+
+Retrieves an object in the scene by its ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The ID of the object. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the \doxylink{classNode}{Node} object, or nullptr if not found. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a20e41e367641f41efc2a3bd23141ffa3}\label{classEngine_a20e41e367641f41efc2a3bd23141ffa3} 
+\index{Engine@{Engine}!getObjectByName@{getObjectByName}}
+\index{getObjectByName@{getObjectByName}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{getObjectByName()}{getObjectByName()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} Engine\+::get\+Object\+By\+Name (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name }\end{DoxyParamCaption}) const}
+
+
+
+Retrieves an object in the scene by its name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the object. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the \doxylink{classNode}{Node} object, or nullptr if not found. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_afe99638b261a11bac9368345b725bf85}\label{classEngine_afe99638b261a11bac9368345b725bf85} 
+\index{Engine@{Engine}!getObjectsByNameContaining@{getObjectsByNameContaining}}
+\index{getObjectsByNameContaining@{getObjectsByNameContaining}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{getObjectsByNameContaining()}{getObjectsByNameContaining()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} $>$ Engine\+::get\+Objects\+By\+Name\+Containing (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name }\end{DoxyParamCaption}) const}
+
+
+
+Retrieves all objects in the scene whose names contain a specific substring. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The substring to search for in object names. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A vector of pointers to matching \doxylink{classNode}{Node} objects. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a7edfc6f46f7cd415fd25326a557ddfdc}\label{classEngine_a7edfc6f46f7cd415fd25326a557ddfdc} 
+\index{Engine@{Engine}!initialize@{initialize}}
+\index{initialize@{initialize}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{initialize()}{initialize()}}
+{\footnotesize\ttfamily bool Engine\+::initialize (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{window\+Title,  }\item[{int}]{window\+Width,  }\item[{int}]{window\+Height }\end{DoxyParamCaption})}
+
+
+
+Initializes the engine and creates the application window. 
+
+Initializes the graphics engine.
+
+
+\begin{DoxyParams}{Parameters}
+{\em window\+Title} & The title of the application window. \\
+\hline
+{\em window\+Width} & The width of the application window in pixels. \\
+\hline
+{\em window\+Height} & The height of the application window in pixels. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if initialization was successful, false otherwise.
+\end{DoxyReturn}
+
+\begin{DoxyParams}{Parameters}
+{\em window\+Title} & Title of the window \\
+\hline
+{\em window\+Width} & Width of the window in pixels \\
+\hline
+{\em window\+Height} & Height of the window in pixels \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if initialization was successful, false otherwise 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a9337a6211b25f57b0d9dabc11c28a033}\label{classEngine_a9337a6211b25f57b0d9dabc11c28a033} 
+\index{Engine@{Engine}!loadScene@{loadScene}}
+\index{loadScene@{loadScene}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{loadScene()}{loadScene()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} Engine\+::load\+Scene (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{filepath }\end{DoxyParamCaption})}
+
+
+
+Loads a scene from a file. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em filepath} & The path to the scene file. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the root node of the loaded scene.
+\end{DoxyReturn}
+Loads a scene from a file and sets it as the root of the scene graph. 
+\begin{DoxyParams}{Parameters}
+{\em filepath} & The path to the scene file. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the root node of the loaded scene. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a45883ba66bb6b952abb87929de6ea5b2}\label{classEngine_a45883ba66bb6b952abb87929de6ea5b2} 
+\index{Engine@{Engine}!printSceneGraph@{printSceneGraph}}
+\index{printSceneGraph@{printSceneGraph}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{printSceneGraph()}{printSceneGraph()}}
+{\footnotesize\ttfamily void Engine\+::print\+Scene\+Graph (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Prints the current scene graph structure to the console. 
+
+Prints the entire scene graph to the console. \Hypertarget{classEngine_a9893f02b32944f2dbfa7128d28f31c0e}\label{classEngine_a9893f02b32944f2dbfa7128d28f31c0e} 
+\index{Engine@{Engine}!removeNode@{removeNode}}
+\index{removeNode@{removeNode}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{removeNode()}{removeNode()}}
+{\footnotesize\ttfamily bool Engine\+::remove\+Node (\begin{DoxyParamCaption}\item[{int}]{node\+Id }\end{DoxyParamCaption})}
+
+
+
+Removes a node from the scene graph by ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The ID of the node to remove. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the node was removed successfully, false otherwise.
+\end{DoxyReturn}
+Removes a node from the scene graph. 
+\begin{DoxyParams}{Parameters}
+{\em node\+Id} & The ID of the node to remove. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the node was successfully removed, false otherwise. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a1a210cf30d6bd330b3649439ecd6d6cc}\label{classEngine_a1a210cf30d6bd330b3649439ecd6d6cc} 
+\index{Engine@{Engine}!run@{run}}
+\index{run@{run}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily void Engine\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Starts the main application loop. 
+
+Runs the main engine loop, processing events and updating the scene. \Hypertarget{classEngine_ad74209dbe983c030a6402a97734bd88b}\label{classEngine_ad74209dbe983c030a6402a97734bd88b} 
+\index{Engine@{Engine}!setActiveCamera@{setActiveCamera}}
+\index{setActiveCamera@{setActiveCamera}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{setActiveCamera()}{setActiveCamera()}}
+{\footnotesize\ttfamily void Engine\+::set\+Active\+Camera (\begin{DoxyParamCaption}\item[{int}]{index }\end{DoxyParamCaption})}
+
+
+
+Sets the active camera by index. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em index} & The index of the camera to set as active.\\
+\hline
+\end{DoxyParams}
+Sets the active camera by index. 
+\begin{DoxyParams}{Parameters}
+{\em index} & The index of the camera to activate. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classEngine_a54ba46aa434445c82353c6c28b04e4cf}\label{classEngine_a54ba46aa434445c82353c6c28b04e4cf} 
+\index{Engine@{Engine}!setBackgroundColor@{setBackgroundColor}}
+\index{setBackgroundColor@{setBackgroundColor}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{setBackgroundColor()}{setBackgroundColor()}}
+{\footnotesize\ttfamily void Engine\+::set\+Background\+Color (\begin{DoxyParamCaption}\item[{const glm\+::vec3 \&}]{color }\end{DoxyParamCaption})}
+
+
+
+Sets the background color of the rendering context. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em color} & The background color as an RGB vector.\\
+\hline
+\end{DoxyParams}
+Sets the background color of the scene. 
+\begin{DoxyParams}{Parameters}
+{\em color} & A vector containing RGB values of the background color. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classEngine_af9fbbc5dac5c83ccb24160874f5f2637}\label{classEngine_af9fbbc5dac5c83ccb24160874f5f2637} 
+\index{Engine@{Engine}!setDisplayCallback@{setDisplayCallback}}
+\index{setDisplayCallback@{setDisplayCallback}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{setDisplayCallback()}{setDisplayCallback()}}
+{\footnotesize\ttfamily void Engine\+::set\+Display\+Callback (\begin{DoxyParamCaption}\item[{Display\+Callback}]{callback }\end{DoxyParamCaption})}
+
+
+
+Sets the callback for rendering display events. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em callback} & The function to call for rendering display events.\\
+\hline
+\end{DoxyParams}
+Sets the display callback function for the engine. 
+\begin{DoxyParams}{Parameters}
+{\em callback} & The function to be called for display updates. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classEngine_adc07ed1508496e760800372d033eecd3}\label{classEngine_adc07ed1508496e760800372d033eecd3} 
+\index{Engine@{Engine}!setIdleCallback@{setIdleCallback}}
+\index{setIdleCallback@{setIdleCallback}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{setIdleCallback()}{setIdleCallback()}}
+{\footnotesize\ttfamily void Engine\+::set\+Idle\+Callback (\begin{DoxyParamCaption}\item[{Idle\+Callback}]{callback }\end{DoxyParamCaption})}
+
+
+
+Sets the idle callback, which is called when the engine is idle. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em callback} & The function to call when the engine is idle.\\
+\hline
+\end{DoxyParams}
+Sets the idle callback function for the engine. 
+\begin{DoxyParams}{Parameters}
+{\em callback} & The function to be called during idle time. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classEngine_ab6f99af8c0c5265ca583c6174f30f9d5}\label{classEngine_ab6f99af8c0c5265ca583c6174f30f9d5} 
+\index{Engine@{Engine}!setKeyCallback@{setKeyCallback}}
+\index{setKeyCallback@{setKeyCallback}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{setKeyCallback()}{setKeyCallback()}}
+{\footnotesize\ttfamily void Engine\+::set\+Key\+Callback (\begin{DoxyParamCaption}\item[{Key\+Callback}]{callback }\end{DoxyParamCaption})}
+
+
+
+Sets the callback for keyboard input events. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em callback} & The function to call on keyboard input events.\\
+\hline
+\end{DoxyParams}
+Sets the keyboard callback function for the engine. 
+\begin{DoxyParams}{Parameters}
+{\em callback} & The function to be called for keyboard events. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classEngine_a815d6c2e6a1d1da008e8a98de7327dc0}\label{classEngine_a815d6c2e6a1d1da008e8a98de7327dc0} 
+\index{Engine@{Engine}!setMouseCallback@{setMouseCallback}}
+\index{setMouseCallback@{setMouseCallback}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{setMouseCallback()}{setMouseCallback()}}
+{\footnotesize\ttfamily void Engine\+::set\+Mouse\+Callback (\begin{DoxyParamCaption}\item[{Mouse\+Callback}]{callback }\end{DoxyParamCaption})}
+
+
+
+Sets the callback for mouse input events. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em callback} & The function to call on mouse input events.\\
+\hline
+\end{DoxyParams}
+Sets the mouse callback function for the engine. 
+\begin{DoxyParams}{Parameters}
+{\em callback} & The function to be called for mouse events. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classEngine_ad708e8fb00cfc5b0f8843c4005d24072}\label{classEngine_ad708e8fb00cfc5b0f8843c4005d24072} 
+\index{Engine@{Engine}!setNextCamera@{setNextCamera}}
+\index{setNextCamera@{setNextCamera}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{setNextCamera()}{setNextCamera()}}
+{\footnotesize\ttfamily int Engine\+::set\+Next\+Camera (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Cycles to the next camera and sets it as active. 
+
+\begin{DoxyReturn}{Returns}
+The index of the newly active camera.
+\end{DoxyReturn}
+Switches to the next available camera. \begin{DoxyReturn}{Returns}
+The index of the newly active camera. 
+\end{DoxyReturn}
+\Hypertarget{classEngine_a8f207821bf6ba312608f57ac804de6c3}\label{classEngine_a8f207821bf6ba312608f57ac804de6c3} 
+\index{Engine@{Engine}!setResizeCallback@{setResizeCallback}}
+\index{setResizeCallback@{setResizeCallback}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{setResizeCallback()}{setResizeCallback()}}
+{\footnotesize\ttfamily void Engine\+::set\+Resize\+Callback (\begin{DoxyParamCaption}\item[{Resize\+Callback}]{callback }\end{DoxyParamCaption})}
+
+
+
+Sets the callback for window resize events. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em callback} & The function to call on window resize events.\\
+\hline
+\end{DoxyParams}
+Sets the resize callback function for the engine. 
+\begin{DoxyParams}{Parameters}
+{\em callback} & The function to be called when the window is resized. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classEngine_a4bbccf668c46064559c99a999f7b9932}\label{classEngine_a4bbccf668c46064559c99a999f7b9932} 
+\index{Engine@{Engine}!shutdown@{shutdown}}
+\index{shutdown@{shutdown}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{shutdown()}{shutdown()}}
+{\footnotesize\ttfamily void Engine\+::shutdown (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Shuts down the engine and releases all resources. 
+
+Shuts down the engine by deinitializing Free\+Image and destroying the window. \Hypertarget{classEngine_ad2ff110d5a86c1cd60b541d65915ac48}\label{classEngine_ad2ff110d5a86c1cd60b541d65915ac48} 
+\index{Engine@{Engine}!update@{update}}
+\index{update@{update}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void Engine\+::update (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Updates the engine state (e.\+g., input, scene graph). 
+
+Updates the engine state, including frame rate calculation and rendering. \Hypertarget{classEngine_abe3b3693fa043a32d580fe93606dd854}\label{classEngine_abe3b3693fa043a32d580fe93606dd854} 
+\index{Engine@{Engine}!updateText@{updateText}}
+\index{updateText@{updateText}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{updateText()}{updateText()}}
+{\footnotesize\ttfamily void Engine\+::update\+Text (\begin{DoxyParamCaption}\item[{int}]{text\+Id,  }\item[{const std\+::string \&}]{new\+Text }\end{DoxyParamCaption})}
+
+
+
+Updates the content of an existing text object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em text\+Id} & The ID of the text object. \\
+\hline
+{\em new\+Text} & The new text content.\\
+\hline
+\end{DoxyParams}
+Updates the text of a specific text element by its ID. 
+\begin{DoxyParams}{Parameters}
+{\em text\+Id} & The ID of the text element to update. \\
+\hline
+{\em new\+Text} & The new text to display. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classEngine_a2996412ace7db7212ed0f5cad4e0b11a}\label{classEngine_a2996412ace7db7212ed0f5cad4e0b11a} 
+\index{Engine@{Engine}!updateTextPosition@{updateTextPosition}}
+\index{updateTextPosition@{updateTextPosition}!Engine@{Engine}}
+\doxysubsubsection{\texorpdfstring{updateTextPosition()}{updateTextPosition()}}
+{\footnotesize\ttfamily void Engine\+::update\+Text\+Position (\begin{DoxyParamCaption}\item[{int}]{text\+Id,  }\item[{glm\+::vec2}]{new\+Pos }\end{DoxyParamCaption})}
+
+
+
+Updates the position of an existing text object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em text\+Id} & The ID of the text object. \\
+\hline
+{\em new\+Pos} & The new position for the text object.\\
+\hline
+\end{DoxyParams}
+Updates the position of a specific text element by its ID. 
+\begin{DoxyParams}{Parameters}
+{\em text\+Id} & The ID of the text element to update. \\
+\hline
+{\em new\+Pos} & The new position of the text element. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/include/engine.\+h\item 
+engine/src/\mbox{\hyperlink{engine_8cpp}{engine.\+cpp}}\end{DoxyCompactItemize}

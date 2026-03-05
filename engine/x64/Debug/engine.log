@@ -1,0 +1,19 @@
+﻿  camera.cpp
+  camera_orthographic.cpp
+  camera_perspective.cpp
+  engine.cpp
+  light.cpp
+  light_directional.cpp
+  light_omnidirectional.cpp
+  light_spot.cpp
+  list.cpp
+  material.cpp
+  mesh.cpp
+  node.cpp
+  object.cpp
+  ovo_reader.cpp
+  shadow.cpp
+  texture.cpp
+  vertex.cpp
+  Generazione del codice in corso...
+LINK : fatal error LNK1104: impossibile aprire il file 'freeglut_static.lib'

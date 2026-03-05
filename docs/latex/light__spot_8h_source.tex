@@ -1,0 +1,33 @@
+\doxysection{light\+\_\+spot.\+h}
+\hypertarget{light__spot_8h_source}{}\label{light__spot_8h_source}\index{engine/include/light\_spot.h@{engine/include/light\_spot.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}light.h"{}}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <glm/vec3.hpp>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <glm/mat4x4.hpp>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}engine\_exports.h"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00022\ \textcolor{keyword}{class\ }ENG\_API\ \mbox{\hyperlink{class_spot_light_a2760a806cb3e3c74748baa5e7f7a2523}{SpotLight}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_light_ac83687c593b84534666787b07802d0de}{Light}}\ \{}
+\DoxyCodeLine{00023\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00035\ \ \ \ \mbox{\hyperlink{class_spot_light_a2760a806cb3e3c74748baa5e7f7a2523}{SpotLight}}(\textcolor{keyword}{const}\ std::string\&\ name,\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_light_a4f249f9a796eaa43648ae03da8071ec6}{lightNumber}},\ \textcolor{keyword}{const}\ glm::vec4\&\ \mbox{\hyperlink{class_light_abcd118cea5b6bb284d218b1df62bbbce}{ambient}},}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ glm::vec4\&\ \mbox{\hyperlink{class_light_af933e4c1087a91fa621fa9f28ccf3e76}{diffuse}},\ \textcolor{keyword}{const}\ glm::vec4\&\ \mbox{\hyperlink{class_light_a083c715bd3f644581975c3d0192ceebb}{specular}},}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ cutoff,\ \textcolor{keyword}{const}\ glm::vec3\&\ direction);}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00046\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_spot_light_aa2744710f5e181ed2e8bec41e064413c}{setDirection}}(\textcolor{keyword}{const}\ glm::vec3\&\ direction)\ \{\ this-\/>direction\ =\ glm::normalize(direction);\ \}}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00055\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_spot_light_ad9ed66ac2660aa22e258287d6106f5bb}{setCutoff}}(\textcolor{keywordtype}{float}\ cutoff)\ \{\ this-\/>cutoff\ =\ cutoff;\ \}}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00062\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_spot_light_ae809e7d8f49e05d44371ba5201c7dd93}{getCutoff}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ cutoff;\ \}}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00072\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_a33bea912798195632f581304983b9a52}{render}}(\textcolor{keyword}{const}\ glm::mat4\&\ view,\ \textcolor{keywordtype}{void}*\ ptr)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00081\ \ \ \ \mbox{\hyperlink{class_node}{Node}}*\ \mbox{\hyperlink{class_node_ae1e518ef19a5ddea3fff4d9a146c4f37}{clone}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00083\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00084\ \ \ \ glm::vec3\ direction;\ }
+\DoxyCodeLine{00085\ \ \ \ \textcolor{keywordtype}{float}\ cutoff;\ }
+\DoxyCodeLine{00086\ \};}
+
+\end{DoxyCode}

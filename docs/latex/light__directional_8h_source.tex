@@ -1,0 +1,30 @@
+\doxysection{light\+\_\+directional.\+h}
+\hypertarget{light__directional_8h_source}{}\label{light__directional_8h_source}\index{engine/include/light\_directional.h@{engine/include/light\_directional.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}light.h"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}engine\_exports.h"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{class\ }ENG\_API\ \mbox{\hyperlink{class_directional_light_a94839c18cf3fe219f21aaa53b7a7897e}{DirectionalLight}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_light_ac83687c593b84534666787b07802d0de}{Light}}\ \{}
+\DoxyCodeLine{00018\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00028\ \ \ \ \mbox{\hyperlink{class_directional_light_a94839c18cf3fe219f21aaa53b7a7897e}{DirectionalLight}}(\textcolor{keyword}{const}\ std::string\&\ name,\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_light_a4f249f9a796eaa43648ae03da8071ec6}{lightNumber}},}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ glm::vec4\&\ \mbox{\hyperlink{class_light_abcd118cea5b6bb284d218b1df62bbbce}{ambient}},\ \textcolor{keyword}{const}\ glm::vec4\&\ \mbox{\hyperlink{class_light_af933e4c1087a91fa621fa9f28ccf3e76}{diffuse}},}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ glm::vec4\&\ \mbox{\hyperlink{class_light_a083c715bd3f644581975c3d0192ceebb}{specular}})}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ :\ \mbox{\hyperlink{class_light_ac83687c593b84534666787b07802d0de}{Light}}(name,\ \mbox{\hyperlink{class_light_a4f249f9a796eaa43648ae03da8071ec6}{lightNumber}},\ \mbox{\hyperlink{class_light_abcd118cea5b6bb284d218b1df62bbbce}{ambient}},\ \mbox{\hyperlink{class_light_af933e4c1087a91fa621fa9f28ccf3e76}{diffuse}},\ \mbox{\hyperlink{class_light_a083c715bd3f644581975c3d0192ceebb}{specular}})\ \{}
+\DoxyCodeLine{00032\ \ \ \ \}}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00037\ \ \ \ \mbox{\hyperlink{class_directional_light_aea6a2c56380faab93b08fc99f0d4adcd}{\string~DirectionalLight}}()\ \textcolor{keyword}{override}\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00042\ \ \ \ \mbox{\hyperlink{class_directional_light_aee4acdc8a2112b11e5f65dfbbb966a08}{DirectionalLight}}(\mbox{\hyperlink{class_directional_light_a94839c18cf3fe219f21aaa53b7a7897e}{DirectionalLight}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00047\ \ \ \ \mbox{\hyperlink{class_directional_light_a94839c18cf3fe219f21aaa53b7a7897e}{DirectionalLight}}\&\ operator=(\mbox{\hyperlink{class_directional_light_a94839c18cf3fe219f21aaa53b7a7897e}{DirectionalLight}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00057\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_directional_light_af564a2294fa2f54dfbca4eba50e698af}{render}}(const\ glm::mat4\&\ view,\ \textcolor{keywordtype}{void}*\ data)\ override;}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00066\ \ \ \ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}*\ \mbox{\hyperlink{class_directional_light_acfb01ccdeb2caf16729b927b6ef5bb05}{clone}}()\ const\ override;}
+\DoxyCodeLine{00067\ \};}
+
+\end{DoxyCode}

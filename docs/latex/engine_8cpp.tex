@@ -1,0 +1,53 @@
+\doxysection{engine/src/engine.cpp File Reference}
+\hypertarget{engine_8cpp}{}\label{engine_8cpp}\index{engine/src/engine.cpp@{engine/src/engine.cpp}}
+
+
+Implementation of the \doxylink{classEngine}{Engine} class, a singleton graphics engine using Open\+GL.  
+
+
+{\ttfamily \#include "{}engine.\+h"{}}\newline
+{\ttfamily \#include $<$GL/freeglut.\+h$>$}\newline
+{\ttfamily \#include $<$Free\+Image.\+h$>$}\newline
+{\ttfamily \#include $<$glm/gtc/matrix\+\_\+transform.\+hpp$>$}\newline
+{\ttfamily \#include $<$glm/gtc/type\+\_\+ptr.\+hpp$>$}\newline
+{\ttfamily \#include $<$glm/gtx/string\+\_\+cast.\+hpp$>$}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include "{}camera.\+h"{}}\newline
+{\ttfamily \#include "{}node.\+h"{}}\newline
+{\ttfamily \#include "{}ovo\+\_\+reader.\+h"{}}\newline
+{\ttfamily \#include "{}list.\+h"{}}\newline
+Include dependency graph for engine.\+cpp\+:
+% FIG 0
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classEngine_1_1Impl}{Engine\+::\+Impl}}
+\begin{DoxyCompactList}\small\item\em Private implementation of the \doxylink{classEngine}{Engine} class (PIMPL idiom) \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structEngine_1_1Impl_1_1TextInfo}{Engine\+::\+Impl\+::\+Text\+Info}}
+\begin{DoxyCompactList}\small\item\em Structure to hold text rendering information. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{engine_8cpp_a61fa11753ee3e90ef3936a497765459b}{print\+Scene\+Graph\+Recursive}} (\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*}node, int depth)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implementation of the \doxylink{classEngine}{Engine} class, a singleton graphics engine using Open\+GL. 
+
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{engine_8cpp_a61fa11753ee3e90ef3936a497765459b}\label{engine_8cpp_a61fa11753ee3e90ef3936a497765459b} 
+\index{engine.cpp@{engine.cpp}!printSceneGraphRecursive@{printSceneGraphRecursive}}
+\index{printSceneGraphRecursive@{printSceneGraphRecursive}!engine.cpp@{engine.cpp}}
+\doxysubsubsection{\texorpdfstring{printSceneGraphRecursive()}{printSceneGraphRecursive()}}
+{\footnotesize\ttfamily void print\+Scene\+Graph\+Recursive (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*}}]{node,  }\item[{int}]{depth }\end{DoxyParamCaption})}
+
+Recursively prints the scene graph. 
+\begin{DoxyParams}{Parameters}
+{\em node} & The current node in the scene graph. \\
+\hline
+{\em depth} & The depth of the current node in the scene graph. \\
+\hline
+\end{DoxyParams}

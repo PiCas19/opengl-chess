@@ -1,0 +1,151 @@
+\doxysection{Vertex Class Reference}
+\hypertarget{classVertex}{}\label{classVertex}\index{Vertex@{Vertex}}
+
+
+Represents a single vertex in 3D space.  
+
+
+
+
+{\ttfamily \#include $<$vertex.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classVertex_a2fae59794b0fe6951f54d3c643306655}{Vertex}} (const glm\+::vec3 \&position, const glm\+::vec3 \&normal)
+\begin{DoxyCompactList}\small\item\em Constructs a \doxylink{classVertex}{Vertex} with a specified position and normal. \end{DoxyCompactList}\item 
+\Hypertarget{classVertex_a3e4594fa3f6e12663e1ab5593bdc2f30}\label{classVertex_a3e4594fa3f6e12663e1ab5593bdc2f30} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Vertex} ()=default
+\begin{DoxyCompactList}\small\item\em Default virtual destructor. \end{DoxyCompactList}\item 
+\Hypertarget{classVertex_a7ad76cd37b3d06ea24212d122763ac0a}\label{classVertex_a7ad76cd37b3d06ea24212d122763ac0a} 
+{\bfseries Vertex} (\mbox{\hyperlink{classVertex}{Vertex}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move constructor (default). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classVertex}{Vertex}} \& \mbox{\hyperlink{classVertex_accd0a40508fdd5e643507c84d7d64bbf}{operator=}} (\mbox{\hyperlink{classVertex}{Vertex}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move assignment operator (default). \end{DoxyCompactList}\item 
+glm\+::vec3 \mbox{\hyperlink{classVertex_a654b4cc607a0215cab5fad50eeff1685}{get\+Position}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the position of the vertex. \end{DoxyCompactList}\item 
+glm\+::vec3 \mbox{\hyperlink{classVertex_a9a7980cd9d0ae7f5ec4c4d5b83c3ce6f}{get\+Normal}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the normal vector of the vertex. \end{DoxyCompactList}\item 
+glm\+::vec2 \mbox{\hyperlink{classVertex_a5749ce522b060a717508d3404c5219c7}{get\+Texture\+Coordinates}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the texture coordinates of the vertex. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classVertex_a87b0a978b314430ebffa636f14a5938b}{set\+Texture\+Coordinates}} (const glm\+::vec2 \&text\+Coord)
+\begin{DoxyCompactList}\small\item\em Sets the texture coordinates of the vertex. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a single vertex in 3D space. 
+
+The {\ttfamily \doxylink{classVertex}{Vertex}} class encapsulates the data associated with a vertex in 3D space, including its position, normal, and texture coordinates. Vertices are fundamental components of 3D models and are used in mesh rendering.
+
+This class provides methods to access and modify vertex properties.
+
+\begin{DoxyAuthor}{Authors}
+Luca Del Curto, Mattia Christen, Pierpaolo Casati 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classVertex_a2fae59794b0fe6951f54d3c643306655}\label{classVertex_a2fae59794b0fe6951f54d3c643306655} 
+\index{Vertex@{Vertex}!Vertex@{Vertex}}
+\index{Vertex@{Vertex}!Vertex@{Vertex}}
+\doxysubsubsection{\texorpdfstring{Vertex()}{Vertex()}}
+{\footnotesize\ttfamily Vertex\+::\+Vertex (\begin{DoxyParamCaption}\item[{const glm\+::vec3 \&}]{position,  }\item[{const glm\+::vec3 \&}]{normal }\end{DoxyParamCaption})}
+
+
+
+Constructs a \doxylink{classVertex}{Vertex} with a specified position and normal. 
+
+Constructs a \doxylink{classVertex}{Vertex} with a specified position and normal vector.
+
+
+\begin{DoxyParams}{Parameters}
+{\em position} & The position of the vertex as a 3D vector. \\
+\hline
+{\em normal} & The normal vector of the vertex, used for lighting calculations.\\
+\hline
+\end{DoxyParams}
+The texture coordinates are initialized to (0.\+0, 0.\+0) by default.
+
+
+\begin{DoxyParams}{Parameters}
+{\em position} & The position of the vertex in 3D space. \\
+\hline
+{\em normal} & The normal vector of the vertex, used for lighting calculations. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classVertex_a9a7980cd9d0ae7f5ec4c4d5b83c3ce6f}\label{classVertex_a9a7980cd9d0ae7f5ec4c4d5b83c3ce6f} 
+\index{Vertex@{Vertex}!getNormal@{getNormal}}
+\index{getNormal@{getNormal}!Vertex@{Vertex}}
+\doxysubsubsection{\texorpdfstring{getNormal()}{getNormal()}}
+{\footnotesize\ttfamily glm\+::vec3 Vertex\+::get\+Normal (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the normal vector of the vertex. 
+
+\begin{DoxyReturn}{Returns}
+The normal vector as a 3D vector. 
+\end{DoxyReturn}
+\Hypertarget{classVertex_a654b4cc607a0215cab5fad50eeff1685}\label{classVertex_a654b4cc607a0215cab5fad50eeff1685} 
+\index{Vertex@{Vertex}!getPosition@{getPosition}}
+\index{getPosition@{getPosition}!Vertex@{Vertex}}
+\doxysubsubsection{\texorpdfstring{getPosition()}{getPosition()}}
+{\footnotesize\ttfamily glm\+::vec3 Vertex\+::get\+Position (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the position of the vertex. 
+
+\begin{DoxyReturn}{Returns}
+The position as a 3D vector. 
+\end{DoxyReturn}
+\Hypertarget{classVertex_a5749ce522b060a717508d3404c5219c7}\label{classVertex_a5749ce522b060a717508d3404c5219c7} 
+\index{Vertex@{Vertex}!getTextureCoordinates@{getTextureCoordinates}}
+\index{getTextureCoordinates@{getTextureCoordinates}!Vertex@{Vertex}}
+\doxysubsubsection{\texorpdfstring{getTextureCoordinates()}{getTextureCoordinates()}}
+{\footnotesize\ttfamily glm\+::vec2 Vertex\+::get\+Texture\+Coordinates (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the texture coordinates of the vertex. 
+
+\begin{DoxyReturn}{Returns}
+The texture coordinates as a 2D vector. 
+\end{DoxyReturn}
+\Hypertarget{classVertex_accd0a40508fdd5e643507c84d7d64bbf}\label{classVertex_accd0a40508fdd5e643507c84d7d64bbf} 
+\index{Vertex@{Vertex}!operator=@{operator=}}
+\index{operator=@{operator=}!Vertex@{Vertex}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classVertex}{Vertex}} \& Vertex\+::operator= (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classVertex}{Vertex}} \&\&}]{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+Move assignment operator (default). 
+
+\begin{DoxyReturn}{Returns}
+A reference to the current \doxylink{classVertex}{Vertex} object. 
+\end{DoxyReturn}
+\Hypertarget{classVertex_a87b0a978b314430ebffa636f14a5938b}\label{classVertex_a87b0a978b314430ebffa636f14a5938b} 
+\index{Vertex@{Vertex}!setTextureCoordinates@{setTextureCoordinates}}
+\index{setTextureCoordinates@{setTextureCoordinates}!Vertex@{Vertex}}
+\doxysubsubsection{\texorpdfstring{setTextureCoordinates()}{setTextureCoordinates()}}
+{\footnotesize\ttfamily void Vertex\+::set\+Texture\+Coordinates (\begin{DoxyParamCaption}\item[{const glm\+::vec2 \&}]{text\+Coord }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the texture coordinates of the vertex. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em text\+Coord} & The new texture coordinates as a 2D vector. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/include/vertex.\+h\item 
+engine/src/vertex.\+cpp\end{DoxyCompactItemize}

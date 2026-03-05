@@ -1,0 +1,110 @@
+\doxysection{Caretaker Class Reference}
+\hypertarget{classCaretaker}{}\label{classCaretaker}\index{Caretaker@{Caretaker}}
+
+
+Manages undo and redo operations using the Memento design pattern.  
+
+
+
+
+{\ttfamily \#include $<$move\+\_\+caretaker.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classCaretaker_a8b324778651480d1761e9688e07606cb}{save\+Move}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classMoveMemento}{Move\+Memento}} $>$ move)
+\begin{DoxyCompactList}\small\item\em Saves a move into the undo stack. \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classMoveMemento}{Move\+Memento}} $>$ \mbox{\hyperlink{classCaretaker_a6381de6b541e2f59f79154519c246854}{undo}} ()
+\begin{DoxyCompactList}\small\item\em Undoes the last move. \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classMoveMemento}{Move\+Memento}} $>$ \mbox{\hyperlink{classCaretaker_a411e1749db76d01dba8f19e807d5f0bd}{redo}} ()
+\begin{DoxyCompactList}\small\item\em Redoes the last undone move. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classCaretaker_a3ede3a704ea63a0f7b7779e159908af7}{can\+Undo}} () const
+\begin{DoxyCompactList}\small\item\em Checks if an undo operation is possible. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classCaretaker_a2a58bfa57440cba0b97e6b75ae9b9f3f}{can\+Redo}} () const
+\begin{DoxyCompactList}\small\item\em Checks if a redo operation is possible. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Manages undo and redo operations using the Memento design pattern. 
+
+The \doxylink{classCaretaker}{Caretaker} stores a history of moves (mementos) and allows navigation through this history to undo and redo actions. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classCaretaker_a2a58bfa57440cba0b97e6b75ae9b9f3f}\label{classCaretaker_a2a58bfa57440cba0b97e6b75ae9b9f3f} 
+\index{Caretaker@{Caretaker}!canRedo@{canRedo}}
+\index{canRedo@{canRedo}!Caretaker@{Caretaker}}
+\doxysubsubsection{\texorpdfstring{canRedo()}{canRedo()}}
+{\footnotesize\ttfamily bool Caretaker\+::can\+Redo (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Checks if a redo operation is possible. 
+
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the redo stack is not empty, {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+\Hypertarget{classCaretaker_a3ede3a704ea63a0f7b7779e159908af7}\label{classCaretaker_a3ede3a704ea63a0f7b7779e159908af7} 
+\index{Caretaker@{Caretaker}!canUndo@{canUndo}}
+\index{canUndo@{canUndo}!Caretaker@{Caretaker}}
+\doxysubsubsection{\texorpdfstring{canUndo()}{canUndo()}}
+{\footnotesize\ttfamily bool Caretaker\+::can\+Undo (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Checks if an undo operation is possible. 
+
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the undo stack is not empty, {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+\Hypertarget{classCaretaker_a411e1749db76d01dba8f19e807d5f0bd}\label{classCaretaker_a411e1749db76d01dba8f19e807d5f0bd} 
+\index{Caretaker@{Caretaker}!redo@{redo}}
+\index{redo@{redo}!Caretaker@{Caretaker}}
+\doxysubsubsection{\texorpdfstring{redo()}{redo()}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classMoveMemento}{Move\+Memento}} $>$ Caretaker\+::redo (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Redoes the last undone move. 
+
+Transfers the last move from the redo stack back to the undo stack.
+
+\begin{DoxyReturn}{Returns}
+A unique pointer to the redone \doxylink{classMoveMemento}{Move\+Memento}, or {\ttfamily nullptr} if no moves are available. 
+\end{DoxyReturn}
+\Hypertarget{classCaretaker_a8b324778651480d1761e9688e07606cb}\label{classCaretaker_a8b324778651480d1761e9688e07606cb} 
+\index{Caretaker@{Caretaker}!saveMove@{saveMove}}
+\index{saveMove@{saveMove}!Caretaker@{Caretaker}}
+\doxysubsubsection{\texorpdfstring{saveMove()}{saveMove()}}
+{\footnotesize\ttfamily void Caretaker\+::save\+Move (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classMoveMemento}{Move\+Memento}} $>$}]{move }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Saves a move into the undo stack. 
+
+Adds a new move memento to the undo stack and clears the redo stack.
+
+
+\begin{DoxyParams}{Parameters}
+{\em move} & A unique pointer to the \doxylink{classMoveMemento}{Move\+Memento} to save. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classCaretaker_a6381de6b541e2f59f79154519c246854}\label{classCaretaker_a6381de6b541e2f59f79154519c246854} 
+\index{Caretaker@{Caretaker}!undo@{undo}}
+\index{undo@{undo}!Caretaker@{Caretaker}}
+\doxysubsubsection{\texorpdfstring{undo()}{undo()}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classMoveMemento}{Move\+Memento}} $>$ Caretaker\+::undo (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Undoes the last move. 
+
+Transfers the last move from the undo stack to the redo stack.
+
+\begin{DoxyReturn}{Returns}
+A unique pointer to the undone \doxylink{classMoveMemento}{Move\+Memento}, or {\ttfamily nullptr} if no moves are available. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+client/include/move\+\_\+caretaker.\+h\end{DoxyCompactItemize}

@@ -1,0 +1,36 @@
+\doxysection{camera\+\_\+perspective.\+h}
+\hypertarget{camera__perspective_8h_source}{}\label{camera__perspective_8h_source}\index{engine/include/camera\_perspective.h@{engine/include/camera\_perspective.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}camera.h"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}engine\_exports.h"{}}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00015\ \textcolor{keyword}{class\ }ENG\_API\ \mbox{\hyperlink{class_perspective_camera_a8ae644224e841cf2f546ef243617e90a}{PerspectiveCamera}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_camera_a01f94c3543f56ede7af49dc778f19331}{Camera}}\ \{}
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00025\ \ \ \ \mbox{\hyperlink{class_perspective_camera_a8ae644224e841cf2f546ef243617e90a}{PerspectiveCamera}}(\textcolor{keywordtype}{float}\ fov,\ \textcolor{keywordtype}{float}\ aspectRatio,\ \textcolor{keywordtype}{float}\ nearPlane,\ \textcolor{keywordtype}{float}\ farPlane);}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00030\ \ \ \ \mbox{\hyperlink{class_perspective_camera_ac29b4184fe9d27358c27128241d5ddd1}{\string~PerspectiveCamera}}()\ \textcolor{keyword}{override}\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00035\ \ \ \ \mbox{\hyperlink{class_perspective_camera_a312d2e1a6b662ce2a9d067525c750996}{PerspectiveCamera}}(\mbox{\hyperlink{class_perspective_camera_a8ae644224e841cf2f546ef243617e90a}{PerspectiveCamera}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00040\ \ \ \ \mbox{\hyperlink{class_perspective_camera_a8ae644224e841cf2f546ef243617e90a}{PerspectiveCamera}}\&\ operator=(\mbox{\hyperlink{class_perspective_camera_a8ae644224e841cf2f546ef243617e90a}{PerspectiveCamera}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00047\ \ \ \ inline\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_perspective_camera_a81794f9a76b03bc6c203773830697dee}{getFov}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ fov;\ \}}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00054\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_perspective_camera_ad1c94e4b4120869e359f875dca685de5}{getAspectRatio}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ aspectRatio;\ \}}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00063\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_perspective_camera_a8c278e02bd6a824f8ca0184030c25782}{setFov}}(\textcolor{keywordtype}{float}\ fov)\ \{\ this-\/>fov\ =\ fov;\ \mbox{\hyperlink{class_camera_a318d230c7bc4760aa53a0d2182ae1e04}{updateProjection}}();\ \}}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00072\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_perspective_camera_aadb8aa079e80457259b038c8ed1d23b0}{setAspectRatio}}(\textcolor{keywordtype}{float}\ aspectRatio)\ \{\ this-\/>aspectRatio\ =\ aspectRatio;\ \mbox{\hyperlink{class_camera_a318d230c7bc4760aa53a0d2182ae1e04}{updateProjection}}();\ \}}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00080\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_camera_a318d230c7bc4760aa53a0d2182ae1e04}{updateProjection}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00090\ \ \ \ \mbox{\hyperlink{class_node}{Node}}*\ \mbox{\hyperlink{class_camera_a94aed57bd4b7289ac48278f12034bf75}{clone}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00091\ }
+\DoxyCodeLine{00092\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00093\ \ \ \ \textcolor{keywordtype}{float}\ fov;\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00094\ \ \ \ \textcolor{keywordtype}{float}\ aspectRatio;\ \ }
+\DoxyCodeLine{00095\ \};}
+
+\end{DoxyCode}

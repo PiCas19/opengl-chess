@@ -1,0 +1,46 @@
+\doxysection{camera.\+h}
+\hypertarget{camera_8h_source}{}\label{camera_8h_source}\index{engine/include/camera.h@{engine/include/camera.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}engine\_exports.h"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}node.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00018\ \textcolor{keyword}{class\ }ENG\_API\ \mbox{\hyperlink{class_camera_a01f94c3543f56ede7af49dc778f19331}{Camera}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}\ \{}
+\DoxyCodeLine{00019\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00023\ \ \ \ \ \mbox{\hyperlink{class_camera_a01f94c3543f56ede7af49dc778f19331}{Camera}}();}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{class_camera_ad3ed0c5e02c46f73ba92673598e40514}{\string~Camera}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00033\ \ \ \ \ \mbox{\hyperlink{class_camera_a5163488970a560719e9231f1b74e2db2}{Camera}}(\mbox{\hyperlink{class_camera_a01f94c3543f56ede7af49dc778f19331}{Camera}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00038\ \ \ \ \ \mbox{\hyperlink{class_camera_a01f94c3543f56ede7af49dc778f19331}{Camera}}\&\ operator=(\mbox{\hyperlink{class_camera_a01f94c3543f56ede7af49dc778f19331}{Camera}}\&\&)\ noexcept\ =\ default;}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00045\ \ \ \ \ virtual\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_camera_a318d230c7bc4760aa53a0d2182ae1e04}{updateProjection}}()\ =\ 0;}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00052\ \ \ \ \ inline\ glm::mat4\ \mbox{\hyperlink{class_camera_a5890b40d92902a1b15624c268aab1c53}{getProjection}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ projectionMatrix;\ \}}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_camera_a06c0abe6144c4b19aa68935134d15c5c}{getNearPlane}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ nearPlane;\ \}}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_camera_ae3582b9b0a37d8d3351f6a1fc5a9b45c}{getFarPlane}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ farPlane;\ \}}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00073\ \ \ \ \ \textcolor{keyword}{inline}\ glm::mat4\ \mbox{\hyperlink{class_camera_ac6b765e0e691b26bd6dda8744c678167}{getInverseCameraMat}}()\ \{\ \textcolor{keywordflow}{return}\ glm::inverse(\mbox{\hyperlink{class_node_a3556d0ec8cd06e589d90f04b348bddd4}{getFinalMatrix}}());\ \}}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_camera_a3dc4347422345940f68f3abb6dd1f2c7}{setProjectionMatrix}}(\textcolor{keyword}{const}\ glm::mat4\&\ projectionMatrix)\ \{\ this-\/>projectionMatrix\ =\ projectionMatrix;\ \}}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00089\ \ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_camera_abe0f47f060c64202161071a611937837}{setNearPlane}}(\textcolor{keywordtype}{float}\ nearPlane)\ \{\ this-\/>nearPlane\ =\ nearPlane;\ \mbox{\hyperlink{class_camera_a318d230c7bc4760aa53a0d2182ae1e04}{updateProjection}}();\ \}}
+\DoxyCodeLine{00090\ }
+\DoxyCodeLine{00098\ \ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_camera_a3aeba74f7563e005bde0050a2cfd66c7}{setFarPlane}}(\textcolor{keywordtype}{float}\ farPlane)\ \{\ this-\/>farPlane\ =\ farPlane;\ \mbox{\hyperlink{class_camera_a318d230c7bc4760aa53a0d2182ae1e04}{updateProjection}}();\ \}}
+\DoxyCodeLine{00099\ }
+\DoxyCodeLine{00107\ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}*\ \mbox{\hyperlink{class_camera_a94aed57bd4b7289ac48278f12034bf75}{clone}}()\ \textcolor{keyword}{const\ override}\ =\ 0;}
+\DoxyCodeLine{00108\ }
+\DoxyCodeLine{00109\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00110\ \ \ \ \ glm::mat4\ projectionMatrix;\ }
+\DoxyCodeLine{00111\ \ \ \ \ \textcolor{keywordtype}{float}\ nearPlane;\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00112\ \ \ \ \ \textcolor{keywordtype}{float}\ farPlane;\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00113\ \};}
+
+\end{DoxyCode}

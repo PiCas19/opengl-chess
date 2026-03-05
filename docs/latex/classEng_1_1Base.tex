@@ -1,0 +1,84 @@
+\doxysection{Eng\+::Base Class Reference}
+\hypertarget{classEng_1_1Base}{}\label{classEng_1_1Base}\index{Eng::Base@{Eng::Base}}
+
+
+\doxylink{classEng_1_1Base}{Base} engine main class. This class is a singleton.  
+
+
+
+
+{\ttfamily \#include $<$engine.\+h$>$}
+
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structEng_1_1Base_1_1Reserved}{Reserved}}
+\begin{DoxyCompactList}\small\item\em \doxylink{classEng_1_1Base}{Base} class reserved structure (using PIMPL/\+Bridge design pattern \href{https://en.wikipedia.org/wiki/Opaque_pointer}{\texttt{ https\+://en.\+wikipedia.\+org/wiki/\+Opaque\+\_\+pointer}}). \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classEng_1_1Base_ac9bc36f2293d517cc6f1b2ab348d4f69}\label{classEng_1_1Base_ac9bc36f2293d517cc6f1b2ab348d4f69} 
+{\bfseries Base} (\mbox{\hyperlink{classEng_1_1Base}{Base}} const \&)=delete
+\item 
+\mbox{\hyperlink{classEng_1_1Base_ae0700f06fa814dd024290dcd2b1a3157}{\texorpdfstring{$\sim$}{\string~}\+Base}} ()
+\item 
+\Hypertarget{classEng_1_1Base_ac4eb1f66179273abba59260a6b4c5cbd}\label{classEng_1_1Base_ac4eb1f66179273abba59260a6b4c5cbd} 
+void {\bfseries operator=} (\mbox{\hyperlink{classEng_1_1Base}{Base}} const \&)=delete
+\item 
+bool \mbox{\hyperlink{classEng_1_1Base_a90edbcc7768cba11d81687bdcf7c10f5}{init}} ()
+\item 
+bool \mbox{\hyperlink{classEng_1_1Base_afd7e1923deb411907695c0b27114f62a}{free}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classEng_1_1Base}{Base}} \& \mbox{\hyperlink{classEng_1_1Base_a3c21bcd7bace09d5913ced6de5b15518}{get\+Instance}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{classEng_1_1Base}{Base} engine main class. This class is a singleton. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classEng_1_1Base_ae0700f06fa814dd024290dcd2b1a3157}\label{classEng_1_1Base_ae0700f06fa814dd024290dcd2b1a3157} 
+\index{Eng::Base@{Eng::Base}!````~Base@{\texorpdfstring{$\sim$}{\string~}Base}}
+\index{````~Base@{\texorpdfstring{$\sim$}{\string~}Base}!Eng::Base@{Eng::Base}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Base()}{\string~Base()}}
+{\footnotesize\ttfamily ENG\+\_\+\+API Eng\+::\+Base\+::\texorpdfstring{$\sim$}{\string~}\+Base (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Destructor. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classEng_1_1Base_afd7e1923deb411907695c0b27114f62a}\label{classEng_1_1Base_afd7e1923deb411907695c0b27114f62a} 
+\index{Eng::Base@{Eng::Base}!free@{free}}
+\index{free@{free}!Eng::Base@{Eng::Base}}
+\doxysubsubsection{\texorpdfstring{free()}{free()}}
+{\footnotesize\ttfamily bool ENG\+\_\+\+API Eng\+::\+Base\+::free (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Free internal components. \begin{DoxyReturn}{Returns}
+TF 
+\end{DoxyReturn}
+\Hypertarget{classEng_1_1Base_a3c21bcd7bace09d5913ced6de5b15518}\label{classEng_1_1Base_a3c21bcd7bace09d5913ced6de5b15518} 
+\index{Eng::Base@{Eng::Base}!getInstance@{getInstance}}
+\index{getInstance@{getInstance}!Eng::Base@{Eng::Base}}
+\doxysubsubsection{\texorpdfstring{getInstance()}{getInstance()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classEng_1_1Base}{Eng\+::\+Base}} ENG\+\_\+\+API \& Eng\+::\+Base\+::get\+Instance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Gets a reference to the (unique) singleton instance. \begin{DoxyReturn}{Returns}
+reference to singleton instance 
+\end{DoxyReturn}
+\Hypertarget{classEng_1_1Base_a90edbcc7768cba11d81687bdcf7c10f5}\label{classEng_1_1Base_a90edbcc7768cba11d81687bdcf7c10f5} 
+\index{Eng::Base@{Eng::Base}!init@{init}}
+\index{init@{init}!Eng::Base@{Eng::Base}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}}
+{\footnotesize\ttfamily bool ENG\+\_\+\+API Eng\+::\+Base\+::init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Init internal components. \begin{DoxyReturn}{Returns}
+TF 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/\mbox{\hyperlink{engine_8h}{engine.\+h}}\item 
+engine/\mbox{\hyperlink{engine_8cpp}{engine.\+cpp}}\end{DoxyCompactItemize}

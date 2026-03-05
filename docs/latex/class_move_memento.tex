@@ -1,0 +1,96 @@
+\doxysection{Move\+Memento Class Reference}
+\hypertarget{class_move_memento}{}\label{class_move_memento}\index{MoveMemento@{MoveMemento}}
+
+
+Stores the state of a chess move for undo and redo operations.  
+
+
+
+
+{\ttfamily \#include $<$move\+\_\+memento.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_move_memento_a97ab81bc1ae70acba56e2290c7131fd0}{Move\+Memento}} (\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}piece, \mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}source, \mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}destination)
+\begin{DoxyCompactList}\small\item\em Constructs a \doxylink{class_move_memento}{Move\+Memento} with the specified move details. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_move_memento_a255313f78e5d0bd3fec830375d0c4659}{get\+Piece}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the piece involved in the move. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_move_memento_a5a2aacdd5c574dc90af8c171be4838f5}{get\+Source}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the source node of the move. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_move_memento_a61577ca27a93b861c8987510bd8a74e7}{get\+Destination}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the destination node of the move. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Stores the state of a chess move for undo and redo operations. 
+
+The {\ttfamily \doxylink{class_move_memento}{Move\+Memento}} class is used to capture and store the state of a move, including the piece being moved, its source node, and its destination node. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_move_memento_a97ab81bc1ae70acba56e2290c7131fd0}\index{MoveMemento@{MoveMemento}!MoveMemento@{MoveMemento}}
+\index{MoveMemento@{MoveMemento}!MoveMemento@{MoveMemento}}
+\doxysubsubsection{\texorpdfstring{MoveMemento()}{MoveMemento()}}
+{\footnotesize\ttfamily \label{class_move_memento_a97ab81bc1ae70acba56e2290c7131fd0} 
+Move\+Memento\+::\+Move\+Memento (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}}]{piece}{, }\item[{\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}}]{source}{, }\item[{\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}}]{destination}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructs a \doxylink{class_move_memento}{Move\+Memento} with the specified move details. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em piece} & Pointer to the piece being moved. \\
+\hline
+{\em source} & Pointer to the source node of the move. \\
+\hline
+{\em destination} & Pointer to the destination node of the move. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_move_memento_a61577ca27a93b861c8987510bd8a74e7}\index{MoveMemento@{MoveMemento}!getDestination@{getDestination}}
+\index{getDestination@{getDestination}!MoveMemento@{MoveMemento}}
+\doxysubsubsection{\texorpdfstring{getDestination()}{getDestination()}}
+{\footnotesize\ttfamily \label{class_move_memento_a61577ca27a93b861c8987510bd8a74e7} 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} Move\+Memento\+::get\+Destination (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the destination node of the move. 
+
+\begin{DoxyReturn}{Returns}
+A pointer to the destination node. 
+\end{DoxyReturn}
+\Hypertarget{class_move_memento_a255313f78e5d0bd3fec830375d0c4659}\index{MoveMemento@{MoveMemento}!getPiece@{getPiece}}
+\index{getPiece@{getPiece}!MoveMemento@{MoveMemento}}
+\doxysubsubsection{\texorpdfstring{getPiece()}{getPiece()}}
+{\footnotesize\ttfamily \label{class_move_memento_a255313f78e5d0bd3fec830375d0c4659} 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} Move\+Memento\+::get\+Piece (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the piece involved in the move. 
+
+\begin{DoxyReturn}{Returns}
+A pointer to the piece being moved. 
+\end{DoxyReturn}
+\Hypertarget{class_move_memento_a5a2aacdd5c574dc90af8c171be4838f5}\index{MoveMemento@{MoveMemento}!getSource@{getSource}}
+\index{getSource@{getSource}!MoveMemento@{MoveMemento}}
+\doxysubsubsection{\texorpdfstring{getSource()}{getSource()}}
+{\footnotesize\ttfamily \label{class_move_memento_a5a2aacdd5c574dc90af8c171be4838f5} 
+\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*} Move\+Memento\+::get\+Source (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the source node of the move. 
+
+\begin{DoxyReturn}{Returns}
+A pointer to the source node. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+client/include/move\+\_\+memento.\+h\end{DoxyCompactItemize}

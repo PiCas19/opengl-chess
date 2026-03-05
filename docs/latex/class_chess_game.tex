@@ -1,0 +1,62 @@
+\doxysection{Chess\+Game Class Reference}
+\hypertarget{class_chess_game}{}\label{class_chess_game}\index{ChessGame@{ChessGame}}
+
+
+Manages the initialization, logic, and rendering of a chess game.  
+
+
+
+
+{\ttfamily \#include $<$chessgame.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_chess_game_a7fdf1004118dd0e23387069e7a7952ef}{Chess\+Game}} (int window\+Width=800, int window\+Height=600)
+\begin{DoxyCompactList}\small\item\em Constructs a \doxylink{class_chess_game}{Chess\+Game} instance with specified window dimensions. \end{DoxyCompactList}\item 
+\Hypertarget{class_chess_game_a6231f1ea6101d54326761b0a30c467cf}\label{class_chess_game_a6231f1ea6101d54326761b0a30c467cf} 
+void {\bfseries initialize} ()
+\begin{DoxyCompactList}\small\item\em Initializes the game, including cameras, lights, and callbacks. \end{DoxyCompactList}\item 
+\Hypertarget{class_chess_game_a41326a2329fc78ad73d4628305fef6ec}\label{class_chess_game_a41326a2329fc78ad73d4628305fef6ec} 
+void {\bfseries run} ()
+\begin{DoxyCompactList}\small\item\em Runs the main game loop. \end{DoxyCompactList}\item 
+\Hypertarget{class_chess_game_aa15ffcb874d40fd1991926027b5b5af1}\label{class_chess_game_aa15ffcb874d40fd1991926027b5b5af1} 
+void {\bfseries shutdown} ()
+\begin{DoxyCompactList}\small\item\em Shuts down the game and releases resources. \end{DoxyCompactList}\item 
+\Hypertarget{class_chess_game_aaad77cd9c728a449a291dffcff23adeb}\label{class_chess_game_aaad77cd9c728a449a291dffcff23adeb} 
+void {\bfseries undo\+Move} ()
+\begin{DoxyCompactList}\small\item\em Undoes the last move using the undo/redo manager. \end{DoxyCompactList}\item 
+\Hypertarget{class_chess_game_a7af98868bae632ff1268706997f23882}\label{class_chess_game_a7af98868bae632ff1268706997f23882} 
+void {\bfseries redo\+Move} ()
+\begin{DoxyCompactList}\small\item\em Redoes the last undone move using the undo/redo manager. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Manages the initialization, logic, and rendering of a chess game. 
+
+The {\ttfamily \doxylink{class_chess_game}{Chess\+Game}} class integrates various components of the engine, including cameras, lights, and user input handling, to create an interactive chess game. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_chess_game_a7fdf1004118dd0e23387069e7a7952ef}\index{ChessGame@{ChessGame}!ChessGame@{ChessGame}}
+\index{ChessGame@{ChessGame}!ChessGame@{ChessGame}}
+\doxysubsubsection{\texorpdfstring{ChessGame()}{ChessGame()}}
+{\footnotesize\ttfamily \label{class_chess_game_a7fdf1004118dd0e23387069e7a7952ef} 
+Chess\+Game\+::\+Chess\+Game (\begin{DoxyParamCaption}\item[{int}]{window\+Width}{ = {\ttfamily 800}, }\item[{int}]{window\+Height}{ = {\ttfamily 600}}\end{DoxyParamCaption})}
+
+
+
+Constructs a \doxylink{class_chess_game}{Chess\+Game} instance with specified window dimensions. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window\+Width} & The width of the game window (default\+: 800). \\
+\hline
+{\em window\+Height} & The height of the game window (default\+: 600). \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+client/include/chessgame.\+h\item 
+client/src/chessgame.\+cpp\end{DoxyCompactItemize}

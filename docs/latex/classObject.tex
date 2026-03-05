@@ -1,0 +1,160 @@
+\doxysection{Object Class Reference}
+\hypertarget{classObject}{}\label{classObject}\index{Object@{Object}}
+
+
+Represents a base class for all objects in the engine.  
+
+
+
+
+{\ttfamily \#include $<$object.\+h$>$}
+
+
+
+Inheritance diagram for Object\+:
+% FIG 0
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classObject_a40860402e64d8008fb42329df7097cdb}{Object}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor for the \doxylink{classObject}{Object} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classObject_ab60845eb4ea161252a187106da1e0d0c}{Object}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Constructs an \doxylink{classObject}{Object} with a specified name. \end{DoxyCompactList}\item 
+\Hypertarget{classObject_a226f2ae2af766b77d83c09a4d766b725}\label{classObject_a226f2ae2af766b77d83c09a4d766b725} 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Object} ()=default
+\begin{DoxyCompactList}\small\item\em Virtual destructor for the \doxylink{classObject}{Object} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classObject_aa20df9b729a0fa3161fbaf981d7cac95}{Object}} (const \mbox{\hyperlink{classObject}{Object}} \&)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classObject}{Object}} \& \mbox{\hyperlink{classObject_a952b21b70315bbd70333893926c5ca16}{operator=}} (const \mbox{\hyperlink{classObject}{Object}} \&)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy assignment operator. \end{DoxyCompactList}\item 
+\Hypertarget{classObject_ae90e6c293b2bb93ea0837e53eb8af19c}\label{classObject_ae90e6c293b2bb93ea0837e53eb8af19c} 
+{\bfseries Object} (\mbox{\hyperlink{classObject}{Object}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move constructor (default). \end{DoxyCompactList}\item 
+\Hypertarget{classObject_abf0730a14fbd8ea65ce0ba0e8cd6d86b}\label{classObject_abf0730a14fbd8ea65ce0ba0e8cd6d86b} 
+\mbox{\hyperlink{classObject}{Object}} \& {\bfseries operator=} (\mbox{\hyperlink{classObject}{Object}} \&\&) noexcept=default
+\begin{DoxyCompactList}\small\item\em Move assignment operator (default). \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{classObject_ace6903473ab7ca31cd6817a0d7b2aa2e}{get\+Id}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the unique ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classObject_acb9b466607cb80beaaa30ece2f7f570a}{get\+Name}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classObject_a488db73f551e91c1c982c14b17527ca8}{set\+Name}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a base class for all objects in the engine. 
+
+The {\ttfamily \doxylink{classObject}{Object}} class provides fundamental properties such as a unique ID and a name. All objects in the engine inherit from this class to ensure consistent identification and naming.
+
+This class is designed to be non-\/copyable to enforce unique IDs for each object.
+
+\begin{DoxyAuthor}{Authors}
+Luca Del Curto, Mattia Christen, Pierpaolo Casati 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classObject_a40860402e64d8008fb42329df7097cdb}\label{classObject_a40860402e64d8008fb42329df7097cdb} 
+\index{Object@{Object}!Object@{Object}}
+\index{Object@{Object}!Object@{Object}}
+\doxysubsubsection{\texorpdfstring{Object()}{Object()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily Object\+::\+Object (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Default constructor for the \doxylink{classObject}{Object} class. 
+
+Automatically generates a unique ID for the object.
+
+Automatically generates a unique ID for the object using the static counter. \Hypertarget{classObject_ab60845eb4ea161252a187106da1e0d0c}\label{classObject_ab60845eb4ea161252a187106da1e0d0c} 
+\index{Object@{Object}!Object@{Object}}
+\index{Object@{Object}!Object@{Object}}
+\doxysubsubsection{\texorpdfstring{Object()}{Object()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily Object\+::\+Object (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name }\end{DoxyParamCaption})}
+
+
+
+Constructs an \doxylink{classObject}{Object} with a specified name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the object.\\
+\hline
+\end{DoxyParams}
+This constructor assigns a name to the object and generates a unique ID.
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the object. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classObject_aa20df9b729a0fa3161fbaf981d7cac95}\label{classObject_aa20df9b729a0fa3161fbaf981d7cac95} 
+\index{Object@{Object}!Object@{Object}}
+\index{Object@{Object}!Object@{Object}}
+\doxysubsubsection{\texorpdfstring{Object()}{Object()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily Object\+::\+Object (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classObject}{Object}} \&}]{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+
+
+Deleted copy constructor. 
+
+Ensures that objects cannot be copied to maintain unique IDs. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classObject_ace6903473ab7ca31cd6817a0d7b2aa2e}\label{classObject_ace6903473ab7ca31cd6817a0d7b2aa2e} 
+\index{Object@{Object}!getId@{getId}}
+\index{getId@{getId}!Object@{Object}}
+\doxysubsubsection{\texorpdfstring{getId()}{getId()}}
+{\footnotesize\ttfamily unsigned int Object\+::get\+Id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the unique ID of the object. 
+
+\begin{DoxyReturn}{Returns}
+The unique ID as an unsigned integer. 
+\end{DoxyReturn}
+\Hypertarget{classObject_acb9b466607cb80beaaa30ece2f7f570a}\label{classObject_acb9b466607cb80beaaa30ece2f7f570a} 
+\index{Object@{Object}!getName@{getName}}
+\index{getName@{getName}!Object@{Object}}
+\doxysubsubsection{\texorpdfstring{getName()}{getName()}}
+{\footnotesize\ttfamily std\+::string Object\+::get\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the name of the object. 
+
+\begin{DoxyReturn}{Returns}
+The name of the object as a string. 
+\end{DoxyReturn}
+\Hypertarget{classObject_a952b21b70315bbd70333893926c5ca16}\label{classObject_a952b21b70315bbd70333893926c5ca16} 
+\index{Object@{Object}!operator=@{operator=}}
+\index{operator=@{operator=}!Object@{Object}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classObject}{Object}} \& Object\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classObject}{Object}} \&}]{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+
+
+Deleted copy assignment operator. 
+
+Ensures that objects cannot be copied to maintain unique IDs. \Hypertarget{classObject_a488db73f551e91c1c982c14b17527ca8}\label{classObject_a488db73f551e91c1c982c14b17527ca8} 
+\index{Object@{Object}!setName@{setName}}
+\index{setName@{setName}!Object@{Object}}
+\doxysubsubsection{\texorpdfstring{setName()}{setName()}}
+{\footnotesize\ttfamily void Object\+::set\+Name (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the name of the object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The new name of the object. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/include/object.\+h\item 
+engine/src/object.\+cpp\end{DoxyCompactItemize}

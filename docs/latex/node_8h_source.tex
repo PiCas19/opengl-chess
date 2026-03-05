@@ -1,0 +1,64 @@
+\doxysection{node.\+h}
+\hypertarget{node_8h_source}{}\label{node_8h_source}\index{engine/include/node.h@{engine/include/node.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}object.h"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}engine\_exports.h"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00022\ \textcolor{keyword}{class\ }ENG\_API\ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_object_a40860402e64d8008fb42329df7097cdb}{Object}}\ \{}
+\DoxyCodeLine{00023\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00027\ \ \ \ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}();}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00034\ \ \ \ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}(\textcolor{keyword}{const}\ std::string\&\ name);}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00039\ \ \ \ \mbox{\hyperlink{class_node_a5d129d27d74d8d16302ca48624135407}{\string~Node}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00046\ \ \ \ \mbox{\hyperlink{class_node_adaef5bb41fe75640fedade02edbc592d}{Node}}(\mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}\&\&)\ noexcept;}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00055\ \ \ \ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}\&\ operator=(\mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}\&\&)\ noexcept;}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00062\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_node_aedc9761f7ba6b37a57fcd6b52aeac695}{addChild}}(std::unique\_ptr<\mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}>\ child);}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00070\ \ \ \ std::unique\_ptr<\mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}>\ \mbox{\hyperlink{class_node_a55c2ca68850702d76f29561345ee0796}{removeChild}}(\mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}*\ child);}
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00078\ \ \ \ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}*\ \mbox{\hyperlink{class_node_a490ac8bf280942aed09daab6aabda29c}{findById}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id});}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00086\ \ \ \ std::vector<\mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}*>\ \mbox{\hyperlink{class_node_a433823ec3e0e383cd2de76273cf01eb7}{findByName}}(const\ std::\textcolor{keywordtype}{string}\&\ name);}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00095\ \ \ \ virtual\ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}*\ \mbox{\hyperlink{class_node_ae1e518ef19a5ddea3fff4d9a146c4f37}{clone}}()\ const;}
+\DoxyCodeLine{00096\ }
+\DoxyCodeLine{00102\ \ \ \ inline\ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}*\ \mbox{\hyperlink{class_node_a3cad655320d50751c43c5cec9356dcf3}{getParent}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ parent;\ \}}
+\DoxyCodeLine{00103\ }
+\DoxyCodeLine{00109\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keyword}{const}\ std::vector<std::unique\_ptr<Node>>\&\ \mbox{\hyperlink{class_node_ae097b274301f280354ae19c666a4f77d}{getChildren}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ children;\ \}}
+\DoxyCodeLine{00110\ }
+\DoxyCodeLine{00116\ \ \ \ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_node_a87c127bd813aa45d5de207f763b17a0b}{getNumberOfChildren}}()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00117\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{static\_cast<}\textcolor{keywordtype}{int}\textcolor{keyword}{>}(children.size());}
+\DoxyCodeLine{00118\ \ \ \ \}}
+\DoxyCodeLine{00119\ }
+\DoxyCodeLine{00126\ \ \ \ \textcolor{keyword}{inline}\ \mbox{\hyperlink{class_node_ad7a34779cad45d997bfd6d3d8043c75f}{Node}}*\ \mbox{\hyperlink{class_node_aea2a9708735315ca9514eb82c1e6e8d7}{getChildAt}}(\textcolor{keywordtype}{int}\ index)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00127\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ (index\ >=\ 0\ \&\&\ index\ <\ \textcolor{keyword}{static\_cast<}\textcolor{keywordtype}{int}\textcolor{keyword}{>}(children.size()))\ ?\ children[index].get()\ :\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00128\ \ \ \ \}}
+\DoxyCodeLine{00129\ }
+\DoxyCodeLine{00135\ \ \ \ glm::mat4\ getLocalMatrix()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00136\ }
+\DoxyCodeLine{00145\ \ \ \ glm::mat4\ getFinalMatrix();}
+\DoxyCodeLine{00146\ }
+\DoxyCodeLine{00152\ \ \ \ \textcolor{keywordtype}{void}\ setParent(\mbox{\hyperlink{class_node}{Node}}*\ newParent);}
+\DoxyCodeLine{00153\ }
+\DoxyCodeLine{00159\ \ \ \ \textcolor{keywordtype}{void}\ setLocalMatrix(\textcolor{keyword}{const}\ glm::mat4\&\ matrix);}
+\DoxyCodeLine{00160\ }
+\DoxyCodeLine{00161\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00162\ \ \ \ glm::mat4\ localMatrix\{1.0f\};\ }
+\DoxyCodeLine{00163\ \ \ \ Node*\ parent\{\textcolor{keyword}{nullptr}\};\ }
+\DoxyCodeLine{00164\ \ \ \ std::vector<std::unique\_ptr<Node>>\ children;\ }
+\DoxyCodeLine{00165\ }
+\DoxyCodeLine{00166\ \ \ \ \textcolor{keyword}{class\ }Impl;\ }
+\DoxyCodeLine{00167\ \ \ \ std::unique\_ptr<Impl>\ pImpl;\ }
+\DoxyCodeLine{00168\ \};}
+
+\end{DoxyCode}

@@ -1,0 +1,197 @@
+\doxysection{List\+::Impl Class Reference}
+\hypertarget{classList_1_1Impl}{}\label{classList_1_1Impl}\index{List::Impl@{List::Impl}}
+
+
+Internal implementation of the {\ttfamily \doxylink{classList}{List}} class using the Pimpl idiom.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classList_1_1Impl_a54c5529b1c10289e058ef3c11f104340}{add\+Entry}} (\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*}root)
+\begin{DoxyCompactList}\small\item\em Adds a node and its children to the list. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classList_1_1Impl_aff993439239b5b524e5583f4721d4ff0}{get\+Object\+By\+Name}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Retrieves a node by its name. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classList_1_1Impl_ae15e87c0622839b17bd69b1f793dcb99}{get\+Objects\+By\+Name\+Containing}} (const std\+::string \&name) const
+\begin{DoxyCompactList}\small\item\em Retrieves all nodes whose names contain a specific substring. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classList_1_1Impl_a488e7d4c1adf7cd8e12feedb47ae7b2e}{remove\+Entry\+By\+Id}} (int id)
+\begin{DoxyCompactList}\small\item\em Removes a node by its ID. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classList_1_1Impl_a1d3f55a7b64860d0f75bc499c83f89f0}{render}} (glm\+::mat4 view, void \texorpdfstring{$\ast$}{*}ptr)
+\begin{DoxyCompactList}\small\item\em Renders all nodes in the list. \end{DoxyCompactList}\item 
+\Hypertarget{classList_1_1Impl_a43d8dd0edef4946b4070542a4ce625a2}\label{classList_1_1Impl_a43d8dd0edef4946b4070542a4ce625a2} 
+void {\bfseries clear} ()
+\begin{DoxyCompactList}\small\item\em Clears all nodes from the list. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classList_1_1Impl_abd190272f2944ff4841b76d9304a4fec}{get\+Object}} (int index)
+\begin{DoxyCompactList}\small\item\em Retrieves a node by its index. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classList_1_1Impl_a8ef06ca3991d365acf39313d67c23e14}{get\+Object\+By\+Id}} (int id)
+\begin{DoxyCompactList}\small\item\em Retrieves a node by its ID. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classList_1_1Impl_a8865a3d3adfc2a003960fe5139499c7a}{size}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the size of the list. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::list$<$ \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classList_1_1Impl_a430b2d2f322e3b308ef49693f52ea95d}{objects\+List}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Internal implementation of the {\ttfamily \doxylink{classList}{List}} class using the Pimpl idiom. 
+
+This class manages a list of {\ttfamily \doxylink{classNode}{Node}} objects, providing functionality for adding, removing, rendering, and searching for nodes in the list. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classList_1_1Impl_a54c5529b1c10289e058ef3c11f104340}\label{classList_1_1Impl_a54c5529b1c10289e058ef3c11f104340} 
+\index{List::Impl@{List::Impl}!addEntry@{addEntry}}
+\index{addEntry@{addEntry}!List::Impl@{List::Impl}}
+\doxysubsubsection{\texorpdfstring{addEntry()}{addEntry()}}
+{\footnotesize\ttfamily void List\+::\+Impl\+::add\+Entry (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*}}]{root }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Adds a node and its children to the list. 
+
+Lights are prioritized by being added to the front of the list if their light number is within the range of Open\+GL light slots ({\ttfamily GL\+\_\+\+LIGHT0} to {\ttfamily GL\+\_\+\+LIGHT7}).
+
+
+\begin{DoxyParams}{Parameters}
+{\em root} & The root node to add. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classList_1_1Impl_abd190272f2944ff4841b76d9304a4fec}\label{classList_1_1Impl_abd190272f2944ff4841b76d9304a4fec} 
+\index{List::Impl@{List::Impl}!getObject@{getObject}}
+\index{getObject@{getObject}!List::Impl@{List::Impl}}
+\doxysubsubsection{\texorpdfstring{getObject()}{getObject()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} List\+::\+Impl\+::get\+Object (\begin{DoxyParamCaption}\item[{int}]{index }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves a node by its index. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em index} & The index of the node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the node, or {\ttfamily nullptr} if the index is out of bounds. 
+\end{DoxyReturn}
+\Hypertarget{classList_1_1Impl_a8ef06ca3991d365acf39313d67c23e14}\label{classList_1_1Impl_a8ef06ca3991d365acf39313d67c23e14} 
+\index{List::Impl@{List::Impl}!getObjectById@{getObjectById}}
+\index{getObjectById@{getObjectById}!List::Impl@{List::Impl}}
+\doxysubsubsection{\texorpdfstring{getObjectById()}{getObjectById()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} List\+::\+Impl\+::get\+Object\+By\+Id (\begin{DoxyParamCaption}\item[{int}]{id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves a node by its ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The ID of the node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the node, or {\ttfamily nullptr} if not found. 
+\end{DoxyReturn}
+\Hypertarget{classList_1_1Impl_aff993439239b5b524e5583f4721d4ff0}\label{classList_1_1Impl_aff993439239b5b524e5583f4721d4ff0} 
+\index{List::Impl@{List::Impl}!getObjectByName@{getObjectByName}}
+\index{getObjectByName@{getObjectByName}!List::Impl@{List::Impl}}
+\doxysubsubsection{\texorpdfstring{getObjectByName()}{getObjectByName()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} List\+::\+Impl\+::get\+Object\+By\+Name (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves a node by its name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name to search for. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the node if found, or {\ttfamily nullptr} otherwise. 
+\end{DoxyReturn}
+\Hypertarget{classList_1_1Impl_ae15e87c0622839b17bd69b1f793dcb99}\label{classList_1_1Impl_ae15e87c0622839b17bd69b1f793dcb99} 
+\index{List::Impl@{List::Impl}!getObjectsByNameContaining@{getObjectsByNameContaining}}
+\index{getObjectsByNameContaining@{getObjectsByNameContaining}!List::Impl@{List::Impl}}
+\doxysubsubsection{\texorpdfstring{getObjectsByNameContaining()}{getObjectsByNameContaining()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} $>$ List\+::\+Impl\+::get\+Objects\+By\+Name\+Containing (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves all nodes whose names contain a specific substring. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The substring to search for. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A vector of pointers to matching nodes. 
+\end{DoxyReturn}
+\Hypertarget{classList_1_1Impl_a488e7d4c1adf7cd8e12feedb47ae7b2e}\label{classList_1_1Impl_a488e7d4c1adf7cd8e12feedb47ae7b2e} 
+\index{List::Impl@{List::Impl}!removeEntryById@{removeEntryById}}
+\index{removeEntryById@{removeEntryById}!List::Impl@{List::Impl}}
+\doxysubsubsection{\texorpdfstring{removeEntryById()}{removeEntryById()}}
+{\footnotesize\ttfamily bool List\+::\+Impl\+::remove\+Entry\+By\+Id (\begin{DoxyParamCaption}\item[{int}]{id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Removes a node by its ID. 
+
+If the node is a {\ttfamily \doxylink{classLight}{Light}}, it is properly deleted to free resources.
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The ID of the node to remove. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the node was removed, {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+\Hypertarget{classList_1_1Impl_a1d3f55a7b64860d0f75bc499c83f89f0}\label{classList_1_1Impl_a1d3f55a7b64860d0f75bc499c83f89f0} 
+\index{List::Impl@{List::Impl}!render@{render}}
+\index{render@{render}!List::Impl@{List::Impl}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily void List\+::\+Impl\+::render (\begin{DoxyParamCaption}\item[{glm\+::mat4}]{view,  }\item[{void \texorpdfstring{$\ast$}{*}}]{ptr }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Renders all nodes in the list. 
+
+Opaque objects are rendered first, followed by transparent objects.
+
+
+\begin{DoxyParams}{Parameters}
+{\em view} & The view matrix used for rendering. \\
+\hline
+{\em ptr} & Optional additional rendering data. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classList_1_1Impl_a8865a3d3adfc2a003960fe5139499c7a}\label{classList_1_1Impl_a8865a3d3adfc2a003960fe5139499c7a} 
+\index{List::Impl@{List::Impl}!size@{size}}
+\index{size@{size}!List::Impl@{List::Impl}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily int List\+::\+Impl\+::size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the size of the list. 
+
+\begin{DoxyReturn}{Returns}
+The number of nodes in the list. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classList_1_1Impl_a430b2d2f322e3b308ef49693f52ea95d}\label{classList_1_1Impl_a430b2d2f322e3b308ef49693f52ea95d} 
+\index{List::Impl@{List::Impl}!objectsList@{objectsList}}
+\index{objectsList@{objectsList}!List::Impl@{List::Impl}}
+\doxysubsubsection{\texorpdfstring{objectsList}{objectsList}}
+{\footnotesize\ttfamily std\+::list$<$\mbox{\hyperlink{classNode}{Node}}\texorpdfstring{$\ast$}{*}$>$ List\+::\+Impl\+::objects\+List}
+
+Container for all {\ttfamily \doxylink{classNode}{Node}} objects. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+engine/src/list.\+cpp\end{DoxyCompactItemize}

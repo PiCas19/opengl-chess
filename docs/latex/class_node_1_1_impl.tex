@@ -1,0 +1,81 @@
+\doxysection{Node\+::Impl Class Reference}
+\hypertarget{class_node_1_1_impl}{}\label{class_node_1_1_impl}\index{Node::Impl@{Node::Impl}}
+
+
+Internal implementation for the \doxylink{class_node}{Node} class using the Pimpl idiom.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_node_1_1_impl_af62c22c7a98c3ef949b69afca466c01e}{Impl}} (\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}owner)
+\begin{DoxyCompactList}\small\item\em Constructs the internal implementation for a \doxylink{class_node}{Node}. \end{DoxyCompactList}\item 
+\Hypertarget{class_node_1_1_impl_a1377fe01bbe5b2f3bd0441a8c1541531}\label{class_node_1_1_impl_a1377fe01bbe5b2f3bd0441a8c1541531} 
+void {\bfseries set\+Dirty} ()
+\begin{DoxyCompactList}\small\item\em Marks the final matrix as dirty, requiring an update. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_node_1_1_impl_a7fb31c1b8a50ac3e3747a6447f023b7e}{get\+Local\+Matrix}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the local transformation matrix of the \doxylink{class_node}{Node}. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_node_1_1_impl_af8cb673c7d9d59e366250bd06a1ab858}{get\+Final\+Matrix}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the final transformation matrix of the \doxylink{class_node}{Node}. \end{DoxyCompactList}\item 
+\Hypertarget{class_node_1_1_impl_a3861f3c3072c6fc9f6f4d8c6111255a2}\label{class_node_1_1_impl_a3861f3c3072c6fc9f6f4d8c6111255a2} 
+void {\bfseries notify\+Children} ()
+\begin{DoxyCompactList}\small\item\em Notifies all child nodes of a change, marking them as dirty. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Internal implementation for the \doxylink{class_node}{Node} class using the Pimpl idiom. 
+
+This class manages the internal state of a \doxylink{class_node}{Node}, including caching and updating the final transformation matrix, and notifying children of changes. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_node_1_1_impl_af62c22c7a98c3ef949b69afca466c01e}\index{Node::Impl@{Node::Impl}!Impl@{Impl}}
+\index{Impl@{Impl}!Node::Impl@{Node::Impl}}
+\doxysubsubsection{\texorpdfstring{Impl()}{Impl()}}
+{\footnotesize\ttfamily \label{class_node_1_1_impl_af62c22c7a98c3ef949b69afca466c01e} 
+Node\+::\+Impl\+::\+Impl (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_node}{Node}} \texorpdfstring{$\ast$}{*}}]{owner}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructs the internal implementation for a \doxylink{class_node}{Node}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em owner} & Pointer to the owning \doxylink{class_node}{Node} object. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_node_1_1_impl_af8cb673c7d9d59e366250bd06a1ab858}\index{Node::Impl@{Node::Impl}!getFinalMatrix@{getFinalMatrix}}
+\index{getFinalMatrix@{getFinalMatrix}!Node::Impl@{Node::Impl}}
+\doxysubsubsection{\texorpdfstring{getFinalMatrix()}{getFinalMatrix()}}
+{\footnotesize\ttfamily \label{class_node_1_1_impl_af8cb673c7d9d59e366250bd06a1ab858} 
+glm\+::mat4 Node\+::\+Impl\+::get\+Final\+Matrix (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the final transformation matrix of the \doxylink{class_node}{Node}. 
+
+This matrix combines the local transformation with all parent transformations.
+
+\begin{DoxyReturn}{Returns}
+The final transformation matrix as a {\ttfamily glm\+::mat4}. 
+\end{DoxyReturn}
+\Hypertarget{class_node_1_1_impl_a7fb31c1b8a50ac3e3747a6447f023b7e}\index{Node::Impl@{Node::Impl}!getLocalMatrix@{getLocalMatrix}}
+\index{getLocalMatrix@{getLocalMatrix}!Node::Impl@{Node::Impl}}
+\doxysubsubsection{\texorpdfstring{getLocalMatrix()}{getLocalMatrix()}}
+{\footnotesize\ttfamily \label{class_node_1_1_impl_a7fb31c1b8a50ac3e3747a6447f023b7e} 
+glm\+::mat4 Node\+::\+Impl\+::get\+Local\+Matrix (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves the local transformation matrix of the \doxylink{class_node}{Node}. 
+
+\begin{DoxyReturn}{Returns}
+The local transformation matrix as a {\ttfamily glm\+::mat4}. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+engine/src/node.\+cpp\end{DoxyCompactItemize}

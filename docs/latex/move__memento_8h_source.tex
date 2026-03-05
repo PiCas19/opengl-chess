@@ -1,0 +1,25 @@
+\doxysection{move\+\_\+memento.\+h}
+\hypertarget{move__memento_8h_source}{}\label{move__memento_8h_source}\index{client/include/move\_memento.h@{client/include/move\_memento.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}node.h"{}}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_move_memento_a97ab81bc1ae70acba56e2290c7131fd0}{MoveMemento}}\ \{}
+\DoxyCodeLine{00012\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00020\ \ \ \ \mbox{\hyperlink{class_move_memento_a97ab81bc1ae70acba56e2290c7131fd0}{MoveMemento}}(\mbox{\hyperlink{class_node}{Node}}*\ piece,\ \mbox{\hyperlink{class_node}{Node}}*\ source,\ \mbox{\hyperlink{class_node}{Node}}*\ destination)}
+\DoxyCodeLine{00021\ \ \ \ \ \ \ :\ piece(piece),\ source(source),\ destination(destination)\ \{\}}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00028\ \ \ \ \mbox{\hyperlink{class_node}{Node}}*\ \mbox{\hyperlink{class_move_memento_a255313f78e5d0bd3fec830375d0c4659}{getPiece}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ piece;\ \}}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00035\ \ \ \ \mbox{\hyperlink{class_node}{Node}}*\ \mbox{\hyperlink{class_move_memento_a5a2aacdd5c574dc90af8c171be4838f5}{getSource}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ source;\ \}}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00042\ \ \ \ \mbox{\hyperlink{class_node}{Node}}*\ \mbox{\hyperlink{class_move_memento_a61577ca27a93b861c8987510bd8a74e7}{getDestination}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ destination;\ \}}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00045\ \ \ \ \mbox{\hyperlink{class_node}{Node}}*\ piece;\ \ \ \ \ \ \ }
+\DoxyCodeLine{00046\ \ \ \ \mbox{\hyperlink{class_node}{Node}}*\ source;\ \ \ \ \ \ }
+\DoxyCodeLine{00047\ \ \ \ \mbox{\hyperlink{class_node}{Node}}*\ destination;\ }
+\DoxyCodeLine{00048\ \};}
+
+\end{DoxyCode}

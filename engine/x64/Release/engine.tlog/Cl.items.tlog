@@ -1,0 +1,17 @@
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\camera.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\camera.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\camera_orthographic.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\camera_orthographic.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\camera_perspective.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\camera_perspective.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\engine.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\engine.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\light.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\light.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\light_directional.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\light_directional.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\light_omnidirectional.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\light_omnidirectional.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\light_spot.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\light_spot.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\list.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\list.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\material.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\material.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\mesh.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\mesh.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\node.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\node.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\object.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\object.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\ovo_reader.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\ovo_reader.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\shadow.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\shadow.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\texture.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\texture.obj
+C:\Users\lucad\Desktop\Grafica\cg\engine\src\vertex.cpp;C:\Users\lucad\Desktop\Grafica\cg\engine\x64\Release\vertex.obj

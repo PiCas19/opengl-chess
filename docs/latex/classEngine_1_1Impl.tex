@@ -1,0 +1,216 @@
+\doxysection{Engine\+::Impl Class Reference}
+\hypertarget{classEngine_1_1Impl}{}\label{classEngine_1_1Impl}\index{Engine::Impl@{Engine::Impl}}
+
+
+Private implementation of the \doxylink{classEngine}{Engine} class (PIMPL idiom)  
+
+
+
+
+Collaboration diagram for Engine\+::Impl\+:
+% FIG 0
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structEngine_1_1Impl_1_1TextInfo}{Text\+Info}}
+\begin{DoxyCompactList}\small\item\em Structure to hold text rendering information. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classEngine_1_1Impl_a6f0dc11613d19ec7cced10b5605cad30}{ensure\+Root}} ()
+\begin{DoxyCompactList}\small\item\em Ensures the scene root node exists. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classCamera}{Camera}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classEngine_1_1Impl_a269f54fe2ed379e1365a3c0b4fb28d31}{get\+Active\+Camera}} ()
+\begin{DoxyCompactList}\small\item\em Gets the currently active camera. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_a68aa8069ac4e37dae622d039b7487c5a}\label{classEngine_1_1Impl_a68aa8069ac4e37dae622d039b7487c5a} 
+void {\bfseries render} ()
+\begin{DoxyCompactList}\small\item\em Renders the scene. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEngine_1_1Impl_aeb67b88f5c3ead9398159db2424d7f20}{render\+Texts}} ()
+\begin{DoxyCompactList}\small\item\em Renders all text elements. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_ad6b45e5b14089d6a5a87c1074b48d0f9}\label{classEngine_1_1Impl_ad6b45e5b14089d6a5a87c1074b48d0f9} 
+void {\bfseries render\+Frame} ()
+\begin{DoxyCompactList}\small\item\em Renders a complete frame. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classEngine_1_1Impl_a5ec4b63b53699552b32dec55b731fdb7}{get\+Object\+By\+Id}} (int id)
+\begin{DoxyCompactList}\small\item\em Retrieves a node by its ID. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classEngine_1_1Impl_ad1936d95161421b2fae449bc57140d9e}{get\+Object\+By\+Name}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Retrieves a node by its name. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classEngine_1_1Impl_a7164c50fbdf74e051c89a09976ab519f}{get\+Objects\+By\+Name\+Containing}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Retrieves all nodes whose names contain the specified string. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classEngine_1_1Impl_a9e204729d34bc7b5ddfeca68667ecdef}\label{classEngine_1_1Impl_a9e204729d34bc7b5ddfeca68667ecdef} 
+bool {\bfseries initialized} = false
+\begin{DoxyCompactList}\small\item\em Flag indicating if the engine is initialized. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_a69cc0609e47e0eba0b05f4261158d5b4}\label{classEngine_1_1Impl_a69cc0609e47e0eba0b05f4261158d5b4} 
+int {\bfseries window\+Id} = 0
+\begin{DoxyCompactList}\small\item\em GLUT window identifier. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_ab2cefd8a427ea9843b4e9da08557363d}\label{classEngine_1_1Impl_ab2cefd8a427ea9843b4e9da08557363d} 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classNode}{Node}} $>$ {\bfseries scene\+Root}
+\begin{DoxyCompactList}\small\item\em Root node of the scene graph. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_aa707fc3e121976169c6c8118549aec89}\label{classEngine_1_1Impl_aa707fc3e121976169c6c8118549aec89} 
+std\+::vector$<$ \mbox{\hyperlink{classCamera}{Camera}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries cameras}
+\begin{DoxyCompactList}\small\item\em \doxylink{classList}{List} of cameras in the scene. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_a83ef92fb88f2e31ee3c73052c9544030}\label{classEngine_1_1Impl_a83ef92fb88f2e31ee3c73052c9544030} 
+int {\bfseries active\+Camera\+Index} = 0
+\begin{DoxyCompactList}\small\item\em Index of the currently active camera. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_a74238907baef5d4d99292554f85e8a96}\label{classEngine_1_1Impl_a74238907baef5d4d99292554f85e8a96} 
+\begin{tabbing}
+xx\=xx\=xx\=xx\=xx\=xx\=xx\=xx\=xx\=\kill
+struct \{\\
+\>float {\bfseries r} = 0.0f\\
+\>\>{\em Red component. }\\
+\>float {\bfseries g} = 0.0f\\
+\>\>{\em Green component. }\\
+\>float {\bfseries b} = 0.0f\\
+\>\>{\em Blue component. }\\
+\>float {\bfseries a} = 1.0f\\
+\>\>{\em Alpha component. }\\
+\} {\bfseries backgroundColor}\\
+
+\end{tabbing}\begin{DoxyCompactList}\small\item\em Background color structure. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_ae6ce29b352b0cb9190567d4b6ad45653}\label{classEngine_1_1Impl_ae6ce29b352b0cb9190567d4b6ad45653} 
+glm\+::mat4 {\bfseries perspective} \{ 1.\+0f \}
+\begin{DoxyCompactList}\small\item\em Perspective projection matrix. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_aa0a6abb5ed9331ebee1c0db774586f20}\label{classEngine_1_1Impl_aa0a6abb5ed9331ebee1c0db774586f20} 
+glm\+::mat4 {\bfseries ortho} \{ 1.\+0f \}
+\begin{DoxyCompactList}\small\item\em Orthographic projection matrix. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_a82b6ca720ec451af51606f3116e6b0ea}\label{classEngine_1_1Impl_a82b6ca720ec451af51606f3116e6b0ea} 
+Mouse\+Callback {\bfseries mouse\+Callback} = nullptr
+\begin{DoxyCompactList}\small\item\em Mouse event callback. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_a5d2c0afc2177fec26e09f5eefdeff925}\label{classEngine_1_1Impl_a5d2c0afc2177fec26e09f5eefdeff925} 
+Key\+Callback {\bfseries key\+Callback} = nullptr
+\begin{DoxyCompactList}\small\item\em Keyboard event callback. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_a3ab1b68c489897586e577ffe53d6dced}\label{classEngine_1_1Impl_a3ab1b68c489897586e577ffe53d6dced} 
+Resize\+Callback {\bfseries resize\+Callback} = nullptr
+\begin{DoxyCompactList}\small\item\em Window resize callback. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_a987f3add1ebf43622fa02bd4802858be}\label{classEngine_1_1Impl_a987f3add1ebf43622fa02bd4802858be} 
+Idle\+Callback {\bfseries idle\+Callback} = nullptr
+\begin{DoxyCompactList}\small\item\em Idle callback. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_ab6ac9fb961672ccb700fdb02d65c1356}\label{classEngine_1_1Impl_ab6ac9fb961672ccb700fdb02d65c1356} 
+Display\+Callback {\bfseries display\+Callback} = nullptr
+\begin{DoxyCompactList}\small\item\em Display callback. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_ae257ef9945744f9af745c6e7ee301900}\label{classEngine_1_1Impl_ae257ef9945744f9af745c6e7ee301900} 
+\mbox{\hyperlink{classList}{List}} {\bfseries render\+List}
+\begin{DoxyCompactList}\small\item\em \doxylink{classList}{List} of renderable objects. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_ac9b1be0fc38b45a50af67c6d0b3175f3}\label{classEngine_1_1Impl_ac9b1be0fc38b45a50af67c6d0b3175f3} 
+\mbox{\hyperlink{classOvoReader}{Ovo\+Reader}} {\bfseries reader}
+\begin{DoxyCompactList}\small\item\em OVO file format reader. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_a8a6f44fb1131f7c50b9ff0eacecd4b55}\label{classEngine_1_1Impl_a8a6f44fb1131f7c50b9ff0eacecd4b55} 
+bool {\bfseries picking\+Mode} = false
+\begin{DoxyCompactList}\small\item\em Flag for object picking mode. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_af008ad602df1784b8027c11ee9ff5f3c}\label{classEngine_1_1Impl_af008ad602df1784b8027c11ee9ff5f3c} 
+double {\bfseries last\+Time} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Time of last FPS update. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_afaa689ad6b3a7b868a01e5b39ae55a26}\label{classEngine_1_1Impl_afaa689ad6b3a7b868a01e5b39ae55a26} 
+int {\bfseries frame\+Count} = 0
+\begin{DoxyCompactList}\small\item\em Frame counter for FPS calculation. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_abd5a97fcbc6f24d2837dff88e98feefd}\label{classEngine_1_1Impl_abd5a97fcbc6f24d2837dff88e98feefd} 
+float {\bfseries fps} = 0.\+0f
+\begin{DoxyCompactList}\small\item\em Current frames per second. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_a25ef87d53614a7e96cbd47fe7e898526}\label{classEngine_1_1Impl_a25ef87d53614a7e96cbd47fe7e898526} 
+int {\bfseries next\+Text\+Id} = 1
+\begin{DoxyCompactList}\small\item\em Counter for generating unique text IDs. \end{DoxyCompactList}\item 
+\Hypertarget{classEngine_1_1Impl_a424cfa6401cea862e8e31bbde6de2f9a}\label{classEngine_1_1Impl_a424cfa6401cea862e8e31bbde6de2f9a} 
+std\+::vector$<$ \mbox{\hyperlink{structEngine_1_1Impl_1_1TextInfo}{Text\+Info}} $>$ {\bfseries texts\+To\+Render}
+\begin{DoxyCompactList}\small\item\em Collection of texts to render. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Private implementation of the \doxylink{classEngine}{Engine} class (PIMPL idiom) 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classEngine_1_1Impl_a6f0dc11613d19ec7cced10b5605cad30}\label{classEngine_1_1Impl_a6f0dc11613d19ec7cced10b5605cad30} 
+\index{Engine::Impl@{Engine::Impl}!ensureRoot@{ensureRoot}}
+\index{ensureRoot@{ensureRoot}!Engine::Impl@{Engine::Impl}}
+\doxysubsubsection{\texorpdfstring{ensureRoot()}{ensureRoot()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} Engine\+::\+Impl\+::ensure\+Root (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Ensures the scene root node exists. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the root node 
+\end{DoxyReturn}
+\Hypertarget{classEngine_1_1Impl_a269f54fe2ed379e1365a3c0b4fb28d31}\label{classEngine_1_1Impl_a269f54fe2ed379e1365a3c0b4fb28d31} 
+\index{Engine::Impl@{Engine::Impl}!getActiveCamera@{getActiveCamera}}
+\index{getActiveCamera@{getActiveCamera}!Engine::Impl@{Engine::Impl}}
+\doxysubsubsection{\texorpdfstring{getActiveCamera()}{getActiveCamera()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classCamera}{Camera}} \texorpdfstring{$\ast$}{*} Engine\+::\+Impl\+::get\+Active\+Camera (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the currently active camera. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the active camera 
+\end{DoxyReturn}
+\Hypertarget{classEngine_1_1Impl_a5ec4b63b53699552b32dec55b731fdb7}\label{classEngine_1_1Impl_a5ec4b63b53699552b32dec55b731fdb7} 
+\index{Engine::Impl@{Engine::Impl}!getObjectById@{getObjectById}}
+\index{getObjectById@{getObjectById}!Engine::Impl@{Engine::Impl}}
+\doxysubsubsection{\texorpdfstring{getObjectById()}{getObjectById()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} Engine\+::\+Impl\+::get\+Object\+By\+Id (\begin{DoxyParamCaption}\item[{int}]{id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves a node by its ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The ID of the node to find \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Pointer to the found node, or nullptr if not found 
+\end{DoxyReturn}
+\Hypertarget{classEngine_1_1Impl_ad1936d95161421b2fae449bc57140d9e}\label{classEngine_1_1Impl_ad1936d95161421b2fae449bc57140d9e} 
+\index{Engine::Impl@{Engine::Impl}!getObjectByName@{getObjectByName}}
+\index{getObjectByName@{getObjectByName}!Engine::Impl@{Engine::Impl}}
+\doxysubsubsection{\texorpdfstring{getObjectByName()}{getObjectByName()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} Engine\+::\+Impl\+::get\+Object\+By\+Name (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves a node by its name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the node to find \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Pointer to the found node, or nullptr if not found 
+\end{DoxyReturn}
+\Hypertarget{classEngine_1_1Impl_a7164c50fbdf74e051c89a09976ab519f}\label{classEngine_1_1Impl_a7164c50fbdf74e051c89a09976ab519f} 
+\index{Engine::Impl@{Engine::Impl}!getObjectsByNameContaining@{getObjectsByNameContaining}}
+\index{getObjectsByNameContaining@{getObjectsByNameContaining}!Engine::Impl@{Engine::Impl}}
+\doxysubsubsection{\texorpdfstring{getObjectsByNameContaining()}{getObjectsByNameContaining()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classNode}{Node}} \texorpdfstring{$\ast$}{*} $>$ Engine\+::\+Impl\+::get\+Objects\+By\+Name\+Containing (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retrieves all nodes whose names contain the specified string. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The string to search for in node names \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Vector of pointers to matching nodes 
+\end{DoxyReturn}
+\Hypertarget{classEngine_1_1Impl_aeb67b88f5c3ead9398159db2424d7f20}\label{classEngine_1_1Impl_aeb67b88f5c3ead9398159db2424d7f20} 
+\index{Engine::Impl@{Engine::Impl}!renderTexts@{renderTexts}}
+\index{renderTexts@{renderTexts}!Engine::Impl@{Engine::Impl}}
+\doxysubsubsection{\texorpdfstring{renderTexts()}{renderTexts()}}
+{\footnotesize\ttfamily void Engine\+::\+Impl\+::render\+Texts (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Renders all text elements. 
+
+Renders text elements in the scene. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+engine/src/\mbox{\hyperlink{engine_8cpp}{engine.\+cpp}}\end{DoxyCompactItemize}
